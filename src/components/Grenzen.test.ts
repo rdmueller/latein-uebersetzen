@@ -55,7 +55,7 @@ test("describe, show and the tutor table", () => {
   const task = generate(1, props);
   expect(describe(task, props, "de")).toEqual({
     task: "Setze die Pausen. Arīōn ◦ in ◦ nāve ◦ cantābat. ◦ Nautae ◦ audiēbant.",
-    solution: "Arīōn in nāve | cantābat. ‖ Nautae audiēbant. Eine kurze Pause ist auch erlaubt: nach „Arīōn“.",
+    solution: "Arīōn in nāve | cantābat. ‖ Nautae audiēbant. Eine kurze Pause ist auch möglich: nach „Arīōn“.",
   });
   expect(show([0, 0, 1, 2, 0], task)).toBe("Arīōn in nāve | cantābat. ‖ Nautae audiēbant.");
   expect(template(props, "de")).toBe("Setze die Pausen. {Text}");
@@ -70,6 +70,29 @@ test("x needs a boundary of either kind", () => {
   expect(check(task, [2])).toBe(true);
   expect(check(task, [0])).toBe(false);
   expect(reason(task, [0], props)).toBe("F");
+});
+
+test("several right structures: optional gaps, at least n boundaries, the proposal as solution", () => {
+  const p = {
+    ...props,
+    stufen: 1,
+    aufgaben: [{ teile: ["1", "2", "3", "4", "5"], plan: "-ooo", mindestens: 2, vorschlag: [1, 3] }],
+  };
+  const task = generate(1, p);
+  expect(solution(task)).toEqual([0, 1, 0, 1]);
+  expect(check(task, [0, 1, 1, 0])).toBe(true);
+  expect(check(task, [0, 0, 0, 1])).toBe(false);
+  expect(reason(task, [0, 0, 0, 1], p)).toBe("F");
+  expect(reason(task, [1, 1, 0, 0], p)).toBe("G");
+  expect(check(task, wrong(task))).toBe(false);
+  for (const m of mistakes(task)) if (m !== undefined) expect(check(task, m)).toBe(false);
+});
+
+test("a plan without a needed boundary needs mindestens, and the proposal must fit", () => {
+  expect(() => generate(1, { ...props, aufgaben: [{ teile: ["a", "b"], plan: "o" }] })).toThrow();
+  expect(() =>
+    generate(1, { ...props, aufgaben: [{ teile: ["a", "b", "c"], plan: "-o", mindestens: 1, vorschlag: [0] }] }),
+  ).toThrow();
 });
 
 test("a plan of the wrong length is an error", () => {

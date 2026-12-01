@@ -23,20 +23,21 @@ blocks:
       - type: text
         text: |
           Kapitel 3 ist Station 3: Der Text ist übersetzt. Jetzt fragst du, wie er gebaut ist. Du beginnst mit einer
-          Geschichte, die du kennst.
+          Geschichte, die du kennst: Arion aus Kapitel 1. Die Sätze sind hier nummeriert; jeder Punkt, jedes
+          Ausrufezeichen beendet einen Satz.
 
           Nach dieser Seite kannst du einen Text in Abschnitte mit Überschriften gliedern und seinen Inhalt mit
-          eigenen Worten wiedergeben. Du brauchst dazu die Hinweise aus Station 1, etwa Namen und Sachfelder.
+          eigenen Worten wiedergeben. Du brauchst dazu Zeitangaben wie tum und subitō, die du schon kennst.
       - type: single-choice
         id: gliedern-einstieg
-        text: "Erinnerst du dich an Arion? Satz 3: „Tum cum nautīs Corinthum nāvigāre cupīvit.“ Satz 4: „Sed in mediō marī nautae pecūniam Arīonis cupiēbant.“ Satz 6: „Arīōn timuit, sed nautās ōrāvit …“ Mit welchem Satz beginnt die Gefahr für Arion?"
+        text: "Erinnerst du dich an Arion? Satz 3: „Tum cum nautīs Corinthum nāvigāre cupīvit.“ Satz 4: „Sed in mediō marī nautae pecūniam Arīonis cupiēbant.“ Satz 7: „Arīōn timuit, sed nautās ōrāvit …“ Mit welchem Satz beginnt die Gefahr für Arion?"
         options:
           - text: Mit Satz 3
             correct: false
             info: "In Satz 3 will Arion nur nach Hause segeln. Wo zeigt ein Wort, dass sich etwas ändert?"
-          - text: Mit Satz 6
+          - text: Mit Satz 7
             correct: false
-            info: "In Satz 6 hat Arion schon Angst. Wovor? Das steht vorher."
+            info: "In Satz 7 hat Arion schon Angst. Wovor? Das steht vorher."
           - text: Mit Satz 4
             correct: true
             info: "Sed (aber) und in mediō marī (mitten auf dem Meer) zeigen den Wechsel: Die Seeleute wollen sein Geld."
@@ -65,7 +66,8 @@ blocks:
               signal: "Sed in mediō marī"
               saetze:
                 - "Sed in mediō marī nautae pecūniam Arīonis cupiēbant."
-                - "„Dā nōbīs pecūniam!“, clāmāvērunt. „Tum dēsilī in mare!“"
+                - "„Dā nōbīs pecūniam!“, clāmāvērunt."
+                - "„Tum dēsilī in mare!“"
             - titel: Das letzte Lied
               signal: "Arīōn timuit"
               saetze:
@@ -82,12 +84,21 @@ blocks:
             signal: "Signal:"
         nojs: |
           Gliederungsband zum Text über Arion, vier Abschnitte. A „Ein berühmter Sänger will heim“: Sätze 1–3. B „Die
-          Seeleute wollen sein Geld“, Signal sed in mediō marī: Sätze 4–5. C „Das letzte Lied“, Signal Arīōn timuit
-          (Arion reagiert): Sätze 6–8. D „Die Rettung“, Signal subitō: Sätze 9–10.
+          Seeleute wollen sein Geld“, Signal sed in mediō marī: Sätze 4–6. C „Das letzte Lied“, Signal Arīōn timuit
+          (Arion reagiert): Sätze 7–9. D „Die Rettung“, Signal subitō: Sätze 10–11.
+      # reading-text
+      - type: text
+        text: |
+          Übersetzung zum Band: (1) Arion war ein berühmter Sänger. (2) Lange sang er in Italien und erwarb viel
+          Geld. (3) Dann wollte er mit Seeleuten nach Korinth segeln. (4) Aber mitten auf dem Meer wollten die
+          Seeleute Arions Geld. (5) „Gib uns das Geld!“, riefen sie. (6) „Dann spring ins Meer!“ (7) Arion fürchtete
+          sich, aber er bat die Seeleute: „Ich will ein letztes Lied singen.“ (8) Die Seeleute schwiegen, und Arion
+          sang. (9) Dann sprang er ins Meer. (10) Plötzlich tauchte ein Delfin auf und trug Arion an die Küste.
+          (11) Später erzählte Arion König Periander alles.
       - type: text
         text: |
           Jeder Abschnitt hat einen Buchstaben und einen eigenen Rahmen (durchgezogen, gestrichelt, gepunktet,
-          doppelt). Oft sind auch andere Grenzen vertretbar: Wer Satz 8 („Tum in mare dēsiluit“) zur Rettung zählt,
+          doppelt). Oft sind auch andere Grenzen vertretbar: Wer Satz 9 („Tum in mare dēsiluit“) zur Rettung zählt,
           kann das mit dem Signal tum begründen.
 
           **Wiedergeben** heißt: den Inhalt mit eigenen Worten in wenigen Sätzen sagen, nicht Satz für Satz
@@ -174,6 +185,22 @@ blocks:
             source: das Land, die Erde
           - target: post mē
             source: hinter mir
+          - target: cupere, cupiō, cupīvī
+            source: wünschen, wollen
+          - target: clāmāre, clāmō, clāmāvī
+            source: rufen
+          - target: itaque
+            source: deshalb
+          - target: parāre, parō, parāvī
+            source: vorbereiten, herstellen
+          - target: ubi?
+            source: wo?
+          - target: ex
+            source: aus (mit Ablativ)
+          - target: rēx
+            forms: [rēgis]
+            gender: m
+            source: der König
           - target: in mediō caelō
             source: in der Mitte des Himmels
           - target: sī
@@ -236,12 +263,14 @@ blocks:
                 - "(11) Daedalus clāmāvit: „Īcare, ubi es?“"
                 - "(12) Tandem pennās in undīs spectāvit."
                 - "(13) Posteā fīlium sepelīvit et artem suam nōn iam amābat."
-              plan: "-o1oo1oo-o--"
+              plan: "-ooooooo-ooo"
+              mindestens: 2
+              vorschlag: [2, 5, 7]
           stufen: 1
-          anleitung: "Wo beginnt ein neuer Abschnitt? Tippe zwischen zwei Sätze, um eine Grenze zu setzen; noch einmal tippen nimmt sie weg. Mehrere Gliederungen sind möglich."
+          anleitung: "Wo beginnt ein neuer Abschnitt? Tippe zwischen zwei Sätze, um eine Grenze zu setzen; noch einmal tippen nimmt sie weg. Setze mindestens zwei Grenzen. Mehrere Gliederungen sind möglich."
           meldungen:
-            getrennt: "Diese Sätze erzählen denselben Schritt: Ort, Zeit und handelnde Person bleiben gleich. Wo hast du einen Schritt zerschnitten?"
-            fehlt: "Ein neuer Abschnitt beginnt, wo ein Signal wie tum einen neuen Schritt zeigt oder die Handlung an einen neuen Ort wechselt. Wo fehlt noch eine Grenze?"
+            getrennt: "Manche Sätze gehören zu einem Schritt: Der zweite schließt direkt an den ersten an. Wo hast du einen Schritt zerschnitten?"
+            fehlt: "Die Geschichte hat mehrere Schritte: Wo ändern sich Ort, Zeit oder Handlung, wo steht ein Signal wie tum, mox oder tandem? Setze mindestens zwei Grenzen."
             ende: "Wo fehlt noch eine Grenze?"
             stufe: "Setze nur eine Art von Grenze."
           texte:
@@ -253,12 +282,12 @@ blocks:
           untereinander: true
         examples:
           accepted:
-            - { answer: [0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0], seed: 1 }
-            - { answer: [0, 0, 1, 0, 0, 1, 0, 1, 0, 1, 0, 0], seed: 1 }
-            - { answer: [0, 1, 1, 0, 0, 1, 0, 0, 0, 1, 0, 0], seed: 1 }
+            - { answer: [0, 0, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0], seed: 1 }
+            - { answer: [0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 1], seed: 1 }
+            - { answer: [0, 0, 0, 0, 1, 0, 0, 1, 0, 1, 0, 0], seed: 1 }
           rejected:
             - { answer: [1, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0], seed: 1 }
-            - { answer: [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0], seed: 1 }
+            - { answer: [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0], seed: 1 }
       - type: matching
         id: gliedern-ueberschriften
         text: "Ein mögliches Gliederungsband teilt den Text in vier Abschnitte. Ordne jedem Abschnitt eine Überschrift zu."
@@ -325,11 +354,19 @@ blocks:
           Der Übersetzungsweg: Station 1 hat vier Werkzeuge, Station 2 vier. Station 3 „Nach dem Übersetzen“ (hier
           bist du) hat neu: „Gliederungsband“ (nach dem Übersetzen: Abschnitte mit Überschriften zeigen, wie die
           Geschichte gebaut ist).
-      - type: true-false
+      - type: single-choice
         id: gliedern-werkzeug
-        text: "Für eine Wiedergabe schreibst du die Übersetzung noch einmal ab, Satz für Satz."
-        answer: false
-        hint: "Das Gliederungsband hat dir Abschnitte gegeben. Wie viele Sätze brauchst du dann für jeden?"
+        text: Du sollst eine Geschichte wiedergeben. Wie gehst du vor?
+        options:
+          - text: Ich schreibe die Übersetzung noch einmal ab, Satz für Satz.
+            correct: false
+            info: "Eine Wiedergabe ist kürzer als der Text. Was hilft dir, ihn zusammenzufassen?"
+          - text: Ich nehme das Gliederungsband und schreibe zu jedem Abschnitt einen Satz mit eigenen Worten.
+            correct: true
+            info: "So wird die Wiedergabe kurz und folgt dem Aufbau des Textes."
+          - text: Ich zähle alle Namen auf, die im Text vorkommen.
+            correct: false
+            info: "Namen sagen, wer vorkommt, aber nicht, was geschieht. Was gehört noch in eine Wiedergabe?"
         explanation: "Eine Wiedergabe sagt den Inhalt kurz mit eigenen Worten, etwa einen Satz pro Abschnitt."
       - type: text
         text: |

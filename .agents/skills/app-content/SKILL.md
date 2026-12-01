@@ -47,6 +47,20 @@ Später: Kap. 4 `lineares-dekodieren`, `uebersetzungen-vergleichen`; Kap. 5 `woe
 `lektuerewortschatz`, `originaltext-mit-hilfen`.
 
 Die Exercise-ids jeder Seite beginnen mit dem Seitennamen (`textsorten-…`), damit sie app-weit eindeutig sind.
+Jede Seite hat: `<seite>-einstieg` (single-choice im Einstieg), 4–5 Übungen in `uebung`, `<seite>-werkzeug` im
+Abschnitt `werkzeugkasten`. Übungen wie gebaut:
+
+| Seite | Übungen (Typ) |
+|---|---|
+| `textsorten` | zuordnen (matching), thema (true-false), rede (multiple-choice), ganzer-text (single-choice), werkzeug (single-choice) |
+| `vorerschliessen` | sachfeld (multiple-choice), hinweise (matching), schritte (ordering), pruefen (single-choice mit Text als material), werkzeug (matching) |
+| `vorlesen` | betonung (single-choice), praeposition (true-false), pausen (Komponente `Grenzen`, 3 Aufgaben), fassung (single-choice), werkzeug (single-choice) |
+| `konstruieren` | reihenfolge (ordering), subjekt (single-choice), satzglieder (matching), uebersetzen (language-task Latein → Deutsch), werkzeug (single-choice) |
+| `satzbild` | bau (matching), aci-frage (single-choice), infinitiv (true-false), einruecken (single-choice), uebersetzen (language-task), werkzeug (matching) |
+| `zielsprachengerecht` | umbau (matching), fassung (single-choice), sinn (true-false), spur2 (language-task mit `cue` = Latein + Spur 1), werkzeug (single-choice) |
+| `pruefen` | punkt (single-choice), fehler (multiple-choice), deutsch (true-false), verbessern (language-task mit `cue` = Latein + fehlerhafte Übersetzung), werkzeug (matching) |
+| `gliedern` | grenzen (Komponente `Grenzen`, Sätze untereinander), ueberschriften (matching), signal (single-choice), wiedergeben (open-task), werkzeug (single-choice) |
+| `deuten` | belege (multiple-choice), zuordnen (matching), musterantwort (true-false), ikarus (open-task mit zwei Beispielantworten), werkzeug (matching) |
 
 ## Content structure
 
@@ -64,8 +78,17 @@ Die Exercise-ids jeder Seite beginnen mit dem Seitennamen (`textsorten-…`), da
     in der Provinz Africa, flieht vor Schlägen in die Wüste, versteckt sich in einer Höhle; ein Löwe kommt mit
     verletzter Pfote; Androclus zieht einen großen Splitter heraus (kein „Dorn“); drei Jahre leben beide in der
     Höhle; Androclus wird von Soldaten gefangen, nach Rom gebracht, zu den Tieren verurteilt; im Circus Maximus
-    erkennt ihn der Löwe; das Volk erreicht seine Freilassung, er bekommt den Löwen geschenkt.
-  - Kap. 3 Daedalus und Ikarus – frei nach Ovid, Metamorphosen 8,183–235 (vor dem Schreiben prüfen).
+    erkennt ihn der Löwe, der langsam und sanft auf ihn zugeht; das Volk erreicht seine Freilassung und schenkt ihm
+    den Löwen (suffrāgiīs populī).
+  - Kap. 3 „Daedalus et Īcarus“ – frei nach Ovid, Metamorphosen 8,183–235 (geprüft in thelatinlibrary.com,
+    ovid.met8). Fakten: Daedalus lebt in der Verbannung auf Kreta und will heim; Minos beherrscht Land und Meer,
+    nicht die Luft; Flügel aus Federn, Faden und Wachs; Warnung, die Mitte zu halten und ihm zu folgen; Ikarus
+    fliegt aus Freude höher, die Sonne macht das Wachs weich, er stürzt ins Meer; „Īcare, ubi es?“; der Vater sieht
+    die Federn auf den Wellen, verflucht seine Kunst und begräbt ihn. Der Text hat 13 nummerierte Sätze und steht
+    auf `gliedern` (Abschnitt `text`) mit einer möglichen Übersetzung; `deuten` zitiert ihn mit Satznummern.
+- Die Lehrtexte im Wortlaut: Arion auf `vorerschliessen` (Übung `vorerschliessen-pruefen`, 10 Sätze), Androclus
+  verteilt auf die Seiten von Kapitel 2 (konstruieren: Flucht, Höhle, Löwe; satzbild: Pflege, drei Jahre;
+  zielsprachengerecht: Soldaten, Rom, Urteil, Circus; pruefen: Wiedererkennen, Freilassung, Spaziergang).
 - Keine Rahmenfiguren aus der Gegenwart; die antiken Figuren tragen die Szenen. Jede Seite sagt am Anfang, wo die
   Geschichte steht, und endet mit dem nächsten Schritt.
 - Seite (Abschnitts-ids fest): `einstieg` (Szene + Einstiegsaufgabe, nicht per Augenschein lösbar; Titel nach der
@@ -124,15 +147,34 @@ Die Exercise-ids jeder Seite beginnen mit dem Seitennamen (`textsorten-…`), da
 
 ## Figures
 
-- `Uebersetzungsweg` (Anzeige): Props `werkzeuge` (`{ data: werkzeuge }`), `stationen` (`{ data: stationen }`),
-  `bis` (Nummer des letzten gezeigten Werkzeugs), `neu` (Nummern, hervorgehoben mit Rahmen und „★ neu“), `aktiv`
-  (Station, hervorgehoben mit dickem Rahmen und „◀ hier“), `texte`. Ein Werkzeug pro Datensatz in
-  `src/data/werkzeuge.yaml` (`nr`, `station`, `name`, `wann`); Kap. 4–5 fügen nur Datensätze an. Mobil untereinander.
-- `Satzbild` (Anzeige): aus #532 übernommen (MIT, derselbe Urheber), Rollen in `src/data/rollen.yaml`. AcI wie in
-  #534: Gruppe `rolle: akkobjekt` mit `nebensatz`, `texte.nebensatz` = „AcI“.
-- Weitere geplante Komponenten: `Werkbank`, `Gliederungsband` (Anzeige), `Grenzen` (Übung).
-- Jede Markierung steht in der Legende mit Farbe **und** Linie/Form. Bilder als eigene SVG (Quelle „eigene
-  Zeichnung“, Lizenz CC-BY-4.0), große Schrift; unten 50 px frei.
+- `Uebersetzungsweg` (Anzeige, jede Seite im Abschnitt `werkzeugkasten`, auf `textsorten` auch leer in der
+  Erklärung): Props `werkzeuge` (`{ data: werkzeuge }`), `stationen` (`{ data: stationen }`), `bis` (Nummer des
+  letzten gezeigten Werkzeugs), `neu` (Nummern, gestrichelter Rahmen und „★ neu“ mit „Wann hilft es?“), `aktiv`
+  (Station: dicker Rahmen, gefüllte Nummer, „◀ Du bist hier“), `texte` (station, neu, hier, leer, kasten, wann).
+  Jede Station zeigt einen beschrifteten Kasten „🧰 Werkzeugkasten“, leer mit „noch leer“. Werkzeuge 1–4 Station
+  `vor`, 5–8 `beim`, 9–10 `nach`; Seite n zeigt `bis` = Nummer ihres Werkzeugs.
+- `Satzbild` (Anzeige): aus #532 übernommen (MIT, derselbe Urheber), Rollen in `src/data/rollen.yaml` (Farbe **und**
+  Linie). Props `rollen`, `satz` (Gruppen mit `text`, `rolle`, optional `an`, `frage`, `verborgen`, `nebensatz`),
+  `deutsch`, `texte` (kern „Kern:“, deutsch „Deutsch:“, legende, nebensatz „Nebensatz“ oder „AcI“). AcI wie in #534:
+  Gruppe `rolle: akkobjekt` mit `nebensatz: [Subjektsakkusativ als subjekt, Infinitiv als praedikat]`. Nur Erklärsätze,
+  nie ein Übungssatz derselben Seite; im Nebensatz keine Attribute.
+- `Werkbank` (Anzeige, `zielsprachengerecht`, `pruefen`): Props `latein` (Gruppen mit `nr` ab 1), `spuren` (Name und
+  Teile mit `nr` der lateinischen Gruppe; `nr: 0` = Wort, das nur das Deutsche braucht, mit „+“), `pruefliste`
+  (`punkt`, `ergebnis`, `ok`: ✓ passt / ✗ hakt), `texte`. Nummern statt Linien, damit es bei 360 px lesbar bleibt.
+  Kap. 4 fügt eine dritte Spur „fremde Übersetzung“ hinzu (nur ein weiterer Eintrag in `spuren`).
+- `Gliederungsband` (Anzeige, `gliedern`): Props `abschnitte` (`titel`, `saetze`, `signal`), `texte`. Abschnitte mit
+  Buchstabe A, B, … und eigener Rahmenlinie (durchgezogen, gestrichelt, gepunktet, doppelt); Sätze fortlaufend
+  nummeriert. Erklärt am Arion-Text, damit die Übung am Daedalus-Text nichts verrät.
+- `Grenzen` (Übung, `vorlesen`, `gliedern`): Props `aufgaben` (`teile`, `plan`: je Lücke `-` keine Grenze erlaubt,
+  `1` kurze Grenze nötig, `2` lange nötig, `o` kurze erlaubt, `x` kurz oder lang nötig), `stufen` (2: | und ‖; 1:
+  Abschnittsgrenze), `anleitung`, `meldungen` (getrennt, fehlt, ende, stufe: je Regel + Frage), `texte`,
+  `untereinander` (Sätze untereinander). Optionale Lücken (`o`) halten mehrere vertretbare Lösungen offen; pro
+  Aufgabe optional `mindestens` (so viele Grenzen nötig) und `vorschlag` (Lücken einer richtigen Gliederung, als
+  Lösung gezeigt). Jede Aufgabe braucht eine nötige Grenze (`1`, `2`, `x`) oder `mindestens` > 0. Auf `gliedern`:
+  Plan `-ooooooo-ooo`, mindestens 2, Vorschlag nach Satz 3, 6, 8 – keine Gliederung ist die einzig richtige.
+- Bild `src/images/arion-schiff.svg` (eigene Zeichnung, CC-BY-4.0, ohne Text): Mann mit Leier hinten auf einem
+  Segelschiff, zwei Seeleute, ein Delfin im Wasser.
+- Jede Markierung steht in der Legende oder im Text mit Farbe **und** Linie/Form.
 
 ## Sources
 
@@ -147,7 +189,20 @@ Die Exercise-ids jeder Seite beginnen mit dem Seitennamen (`textsorten-…`), da
 - Erlaubt ohne Glosse: Formen und Wörter aus #529 Kap. 1–3, #530 Kap. 1, #531 Kap. 1–2 (Perfekt nur v- und
   u-Perfekt), #532 (5-6), #533 Kap. 1, AcI aus #534 Kap. 1 (nur Seite `satzbild`). Bedeutungen wie dort.
 - Alles andere mit Glosse in Klammern beim ersten Vorkommen und im `vocabulary`-Block.
-- Lemma-Liste mit geprüften Längen: wird pro Seite ergänzt.
+- Glossierte Wörter (Längen in Wiktionary geprüft), mit den Bedeutungen der App: salūtem dīcere grüßen; valē leb
+  wohl; audīre hören; cupere, cupiō, cupīvī wünschen, wollen; cista Kiste; sine ohne; nunc jetzt; Arīōn, Arīonis;
+  Periandrus; delphīnus Delfin; Sicilia Sizilien; cantor, cantōris Sänger; clārus berühmt; comparāre erwerben;
+  Corinthum nach Korinth; in mediō marī mitten auf dem Meer; dēsilīre, dēsiluī hinabspringen; ōrāre bitten;
+  ultimus der letzte; carmen, carminis Lied; omnia alles; Androclus; dominus Herr; leō, leōnis Löwe; pēs, pedis
+  Fuß/Pfote; aeger krank, verletzt; itaque deshalb; spēlunca Höhle; ingēns riesig; nōn iam nicht mehr; cibus
+  Futter, Essen; cūrāre pflegen; dolēre Schmerzen haben; tandem endlich; mīles, mīlitis Soldat; Rōmam nach Rom;
+  īrātus zornig; bēstia (wildes) Tier; ad bēstiās damnāre zum Kampf gegen die Tiere verurteilen; in circō maximō im
+  Circus Maximus; Caesar der Kaiser; causa Grund; rogāre fragen; valdē sehr, laut; līberāre befreien, freilassen;
+  dōnāre schenken; per urbem durch die Stadt; ambulāre gehen; Daedalus; Īcarus; Mīnōs, Mīnōis; Crēta; patria
+  Heimat; tenēre beherrschen; caelum Himmel; āla Flügel; penna Feder; cēra Wachs; monēre, monuī warnen; volāre
+  fliegen; sōl, sōlis Sonne; dēlēre zerstören; mox bald; mollīre, mollīvī weich machen; praecipitāre stürzen; unda
+  Welle; sepelīre, sepelīvī begraben; ars, artis Kunst; post mē hinter mir.
+- Italia ohne Makron (Wiktionary: Ī̆ schwankend).
 
 ## Adding a chapter or round
 
@@ -173,4 +228,15 @@ Die Exercise-ids jeder Seite beginnen mit dem Seitennamen (`textsorten-…`), da
 - subitō nicht mit einem Zustand im Imperfekt (subitō … erat).
 - Jede Meldung einer falschen Option: ein Satz zur Regel + eine Frage.
 - Auch Dialoge und Übungsstücke, die nicht in der Quelle stehen, als erfunden kennzeichnen.
-- Kein Präsens für Zukunft (crās … nāvigō): Futur ist nicht im erlaubten Bestand.
+- Kein Präsens für Zukunft (crās … nāvigō): Futur ist nicht im erlaubten Bestand (außer im Realis mit sī).
+- Keine Regel „Fall, Zahl und Zeit bleiben“: Gutes Deutsch ändert oft den Fall (auf Androclus warten). Richtig:
+  „Wer was wem tut, Singular oder Plural, Gegenwart oder Vergangenheit bleiben.“
+- Fakten der Quelle vor jedem Satz prüfen: Der Löwe geht bei Gellius langsam auf Androclus zu (nicht eilen); den
+  Löwen schenkt das Volk.
+- Der Einstiegssatz einer Seite ist nie ein Erklärbeispiel derselben Seite, Übungssätze sind keine Abwandlungen davon.
+- Ein Wort, das auf einer Seite glossiert ist, wird auf jeder Seite glossiert, auf der es in einer Übung steht;
+  jeder lateinische Text einer Seite hat dort eine Übersetzung oder alle Wörter im Wortblock.
+- Keine Rahmenfiguren („ein Kind übersetzt …“): „Wer Wort für Wort übersetzt, schreibt vielleicht …“.
+- Die Werkzeug-Übung wechselt zwischen single-choice und matching.
+- Mehrere vertretbare Gliederungen in `Grenzen` mit `mindestens` statt einer Pflichtgrenze an fester Stelle.
+- In `accepted` keine `(a|b)`-Varianten: Sie werden dort nicht aufgelöst; jede Variante als ganzer Satz.

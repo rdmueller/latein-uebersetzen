@@ -194,7 +194,7 @@ blocks:
             gender: m
             source: der Wind
           - target: timēre, timeō
-            source: sich fürchten
+            source: fürchten, sich fürchten
           - target: spectāre, spectō
             source: anschauen
           - target: vidēre, videō
@@ -305,5 +305,5 @@ blocks:
         explanation: "Die Textsorte sagt dir vorab, welche Formen kommen."
       - type: text
         text: |
-          Auf der nächsten Seite bekommst du die ganze Geschichte von Arion – aber zuerst nur ihre Überschrift,
-          ein Bild und die Namen. Was wird wohl auf dem Schiff passieren?
+          Auf der nächsten Seite bekommst du die ganze Geschichte von Arion – aber zuerst nur einzelne
+          Wörter daraus, dann Überschrift, Bild und Namen. Was wird wohl auf dem Schiff passieren?

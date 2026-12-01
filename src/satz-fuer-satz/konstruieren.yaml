@@ -21,14 +21,14 @@ blocks:
       - type: text
         text: |
           Kapitel 2 erzählt von Androclus. Er war Sklave eines römischen Statthalters in der Provinz Africa, im
-          Norden Afrikas. Der Römer Gellius hat seine Geschichte aufgeschrieben; die lateinischen Sätze hier sind
-          frei danach geschrieben. Ein Kind übersetzt den ersten Satz Wort für Wort von links.
+          Norden Afrikas. Sein Herr schlug ihn oft, darum floh Androclus in die Wüste. Der Römer Gellius hat die
+          Geschichte aufgeschrieben; die lateinischen Sätze hier sind frei danach geschrieben.
 
           Nach dieser Seite kannst du einen Satz mit der Konstruktionsmethode übersetzen: erst das Prädikat, dann das
           Subjekt, dann die übrigen Satzglieder. Du brauchst dazu die Fälle und die Objekte aus der Wiederholung.
       - type: single-choice
         id: konstruieren-einstieg
-        text: "Der Satz heißt „Dominum Androclus timēbat.“ (dominus: der Herr). Das Kind schreibt: „Den Herrn Androclus fürchtete.“ Wer fürchtet hier wen?"
+        text: "Der erste Satz heißt „Dominum Androclus timēbat.“ (dominus: der Herr). Wer Wort für Wort von links übersetzt, schreibt vielleicht: „Den Herrn Androclus fürchtete.“ Wer fürchtet hier wen?"
         options:
           - text: Der Herr fürchtet Androclus.
             correct: false
@@ -91,7 +91,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              Fang nie beim ersten Wort an, sondern beim Prädikat. Das erste Wort kann ein Objekt sein, und das
+              Fang nicht einfach beim ersten Wort an, sondern beim Prädikat. Das erste Wort kann ein Objekt sein, und das
               Subjekt kann ganz fehlen, weil es in der Endung steckt.
   - type: section
     id: woerter
@@ -110,7 +110,7 @@ blocks:
             gender: m
             source: der Herr
           - target: timēre, timeō, timuī
-            source: fürchten
+            source: fürchten, sich fürchten
           - target: leō
             forms: [leōnis]
             gender: m
@@ -140,6 +140,10 @@ blocks:
             source: erscheinen, auftauchen
           - target: nōn iam
             source: nicht mehr
+          - target: mīles
+            forms: [mīlitis]
+            gender: m
+            source: der Soldat
           - target: cibus
             forms: [cibī]
             gender: m
@@ -163,15 +167,15 @@ blocks:
         id: konstruieren-subjekt
         text: "„Itaque in spēluncam properāvit.“ Wo steckt das Subjekt?"
         options:
+          - text: "In der Endung -t von properāvit"
+            correct: true
+            info: "Kein Nominativ steht da: Die Endung -t heißt er, sie, es. Gemeint ist Androclus."
           - text: "In in spēluncam"
             correct: false
             info: "spēluncam ist ein Akkusativ nach in: Wohin eilte er? Steht ein Subjekt im Akkusativ?"
           - text: "In itaque"
             correct: false
             info: "itaque heißt deshalb und verbindet den Satz mit dem davor. Kann es auf „Wer oder was?“ antworten?"
-          - text: "In der Endung -t von properāvit"
-            correct: true
-            info: "Kein Nominativ steht da: Die Endung -t heißt er, sie, es. Gemeint ist Androclus."
         explanation: "Steht kein passender Nominativ im Satz, steckt das Subjekt in der Personalendung des Prädikats."
       - type: matching
         id: konstruieren-satzglieder
@@ -198,6 +202,12 @@ blocks:
             accepted:
               - Den Löwen fürchtete Androclus nicht mehr.
               - Androclus hatte vor dem Löwen keine Angst mehr.
+              - Androclus fürchtete sich nicht mehr vor dem Löwen.
+              - Androclus hat sich nicht mehr vor dem Löwen gefürchtet.
+              - Androclus hat vor dem Löwen keine Angst mehr gehabt.
+              - Vor dem Löwen hatte Androclus keine Angst mehr.
+              - Vor dem Löwen fürchtete sich Androclus nicht mehr.
+              - Den Löwen hat Androclus nicht mehr gefürchtet.
             mistakes:
               - answer: Der Löwe fürchtete Androclus nicht mehr.
                 message: "leōnem hat die Akkusativ-Endung -em. Wer fürchtet hier wen?"
@@ -207,10 +217,16 @@ blocks:
               accepted: ["androclus fürchtete den löwen nicht mehr", "Androclus hat den Löwen nicht mehr gefürchtet."]
               rejected: ["Der Löwe fürchtete Androclus nicht mehr."]
           - target: "Cibum leō Androclō portābat."
-            source: "Der Löwe (brachte|trug) (dem |)Androclus (Futter|Essen|Nahrung)."
+            source: "Der Löwe (brachte|trug) (dem |)Androclus (immer |oft |)(Futter|Essen|Nahrung|etwas zu essen)."
             accepted:
-              - Der Löwe brachte Androclus immer Futter.
               - Der Löwe brachte Futter zu Androclus.
+              - Der Löwe brachte Essen zu Androclus.
+              - Der Löwe trug Futter zu Androclus.
+              - Der Löwe hat Androclus Futter gebracht.
+              - Der Löwe hat dem Androclus Futter gebracht.
+              - Der Löwe hat Androclus Essen gebracht.
+              - Futter brachte der Löwe Androclus.
+              - Futter brachte der Löwe dem Androclus.
             mistakes:
               - answer: Androclus brachte dem Löwen Futter.
                 message: "Androclō hat die Dativ-Endung -ō. Wer bringt hier wem etwas?"
@@ -244,12 +260,20 @@ blocks:
           Bild und Namen lesen; Sachfeld sammeln; sinnbetont vorlesen). Station 2 „Beim Übersetzen“ (hier bist du)
           hat neu: „Prädikat zuerst“ (bei jedem Satz: Erst das Prädikat suchen, dann nach Subjekt, Objekten und dem
           Rest fragen). Station 3 ist noch leer.
-      - type: true-false
+      - type: single-choice
         id: konstruieren-werkzeug
-        text: "Ein Satz beginnt mit einem Akkusativ, etwa Mīlitem … (den Soldaten …). Dann ist dieser Akkusativ das Subjekt, weil er vorne steht."
-        answer: false
-        hint: "Das Subjekt steht im Nominativ. Womit fängst du bei der Konstruktionsmethode an?"
-        explanation: "Mit dem Werkzeug „Prädikat zuerst“ suchst du erst die Verbform, dann den Nominativ. Ein Akkusativ vorne ist ein Objekt."
+        text: "Ein neuer Satz beginnt mit Mīlitem … (den Soldaten …). Was tust du zuerst?"
+        options:
+          - text: "Ich übersetze Mīlitem als Subjekt: „Der Soldat …“"
+            correct: false
+            info: "Das Subjekt steht im Nominativ. Welcher Fall ist mīlitem?"
+          - text: "Ich suche das Prädikat, die Verbform mit Personalendung."
+            correct: true
+            info: "Erst das Prädikat, dann fragst du: Wer oder was? Wen oder was?"
+          - text: "Ich übersetze weiter von links, Wort für Wort."
+            correct: false
+            info: "Von links übersetzt, vertauschst du leicht Subjekt und Objekt. Womit beginnt die Konstruktionsmethode?"
+        explanation: "Ein Akkusativ ist nie das Subjekt des Satzes; meist ist er ein Objekt. Das Werkzeug „Prädikat zuerst“ schützt dich vor dem Fehler."
       - type: text
         text: |
           Androclus und der Löwe sind sich begegnet. Auf der nächsten Seite werden die Sätze länger: mit einem

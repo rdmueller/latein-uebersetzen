@@ -26,7 +26,8 @@ blocks:
           darüber: War Ikarus selbst schuld? Bevor du antwortest, schau in den Text.
 
           Nach dieser Seite kannst du zu einer Aussage eines lateinischen Textes begründet Stellung nehmen und sie mit
-          heute vergleichen. Du brauchst dazu den Text und die Gliederung von der Seite davor.
+          heute vergleichen. Du brauchst dazu den Text von der Seite davor; er steht unten noch einmal mit seinen
+          Satznummern.
       - type: single-choice
         id: deuten-einstieg
         text: "Welcher Satz zeigt, dass Daedalus seinen Sohn vor der Gefahr gewarnt hat?"
@@ -114,9 +115,58 @@ blocks:
           - target: nōn iam
             source: nicht mehr
           - target: timēre, timeō, timuī
-            source: Angst haben
+            source: fürchten, sich fürchten
+          - target: cupere, cupiō
+            source: wünschen, wollen
+          - target: vidēre, videō
+            source: sehen
+          - target: rēx
+            forms: [rēgis]
+            gender: m
+            source: der König
+          - target: Mīnōs
+            forms: [Mīnōis]
+            gender: m
+            source: Minos (König von Kreta)
+          - target: terra
+            forms: [terrae]
+            gender: f
+            source: das Land
+          - target: tenēre, teneō
+            source: halten, beherrschen
+          - target: mox
+            source: bald
+          - target: Īcarus
+            forms: [Īcarī]
+            gender: m
+            source: Ikarus
+          - target: itaque
+            source: deshalb
+          - target: pater
+            forms: [patris]
+            gender: m
+            source: der Vater
+          - target: per caelum
+            source: durch den Himmel
           - target: ōrāre, ōrō, ōrāvī
             source: bitten
+  - type: section
+    id: text
+    title: "Der Text mit Satznummern"
+    blocks:
+      # reading-text
+      - type: text
+        text: |
+          **Daedalus et Īcarus** (frei nach Ovid, Metamorphosen 8,183–235; Übersetzung auf der
+          [Seite davor](/nach-dem-uebersetzen/gliedern/#text))
+
+          (1) Daedalus cum fīliō Īcarō in īnsulā Crētā habitābat. (2) Sed patriam suam vidēre cupiēbat. (3) Rēx
+          Mīnōs terram et mare tenēbat. (4) Tum Daedalus clāmāvit: „Mīnōs caelum nōn tenet!“ (5) Itaque ālās ex
+          pennīs et cērā parāvit. (6) Tum fīlium monuit: „Volā post mē in mediō caelō! Sī ad sōlem volās, sōl ālās
+          tuās dēlet.“ (7) Pater et fīlius per caelum volābant. (8) Mox Īcarus, quod volāre amābat, ad sōlem
+          volāvit. (9) Sōl cēram ālārum mollīvit. (10) Īcarus in undās praecipitāvit. (11) Daedalus clāmāvit:
+          „Īcare, ubi es?“ (12) Tandem pennās in undīs spectāvit. (13) Posteā fīlium sepelīvit et artem suam nōn iam
+          amābat.
   - type: section
     id: uebung
     title: Übung
@@ -142,7 +192,7 @@ blocks:
         id: deuten-zuordnen
         text: Ordne jeder Aussage den Satz zu, der sie belegt.
         pairs:
-          - left: Daedalus fühlt sich mitschuldig.
+          - left: Nach dem Unglück hat Daedalus keine Freude mehr an seiner Kunst.
             right: "Satz 13: artem suam nōn iam amābat"
           - left: Daedalus will nach Hause.
             right: "Satz 2: patriam suam vidēre cupiēbat"
@@ -164,7 +214,7 @@ blocks:
           - text: Eine klare Meinung zur Frage (ja, nein oder teils).
             kind: form
           - text: Mindestens ein Textbeleg, der die Meinung wirklich stützt, mit Satznummer und lateinischem Wortlaut.
-            source: /nach-dem-uebersetzen/deuten/#erklaerung
+            source: /nach-dem-uebersetzen/deuten/#text
           - text: Ein Vergleich mit heute, zum Beispiel mit Warnungen von Eltern oder mit gefährlichen Erfindungen.
             source: /nach-dem-uebersetzen/deuten/#erklaerung
           - text: Ganze Sätze mit einer Begründung (denn …, weil …).
@@ -174,7 +224,11 @@ blocks:
 
           Ja: „Ikarus war selbst schuld. Denn sein Vater hat ihn gewarnt (Satz 6: Tum fīlium monuit), und trotzdem
           flog er zur Sonne, weil er das Fliegen liebte (Satz 8: quod volāre amābat). Heute sagen Eltern auch oft:
-          Pass auf! Wer nicht hört, trägt einen Teil der Schuld.“
+          Pass auf! Wer nicht hört, ist selbst verantwortlich.“
+
+          Nein: „Ikarus war nicht schuld. Sein Vater hat die gefährlichen Flügel gebaut (Satz 5: ālās … parāvit) und
+          ist mit ihm losgeflogen (Satz 7: Pater et fīlius per caelum volābant). Heute sind Eltern verantwortlich,
+          wenn sie Kinder etwas Gefährliches tun lassen.“
 
           Teils: „Ikarus war nur teilweise schuld. Er flog zwar gegen die Warnung zur Sonne (Satz 8), aber sein Vater
           hat die gefährlichen Flügel gebaut (Satz 5: ālās … parāvit) und liebt danach seine Kunst nicht mehr

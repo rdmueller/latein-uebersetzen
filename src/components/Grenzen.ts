@@ -13,6 +13,10 @@ export interface Aufgabe {
   teile: string[];
   /** @verbatim One character per gap: "-", "1", "2", "o" or "x". */
   plan: string;
+  /** At least this many boundaries (for a text with several right structures); default 0. */
+  mindestens?: number;
+  /** The gaps (from 0) of one right structure, shown as the solution besides the needed ones. */
+  vorschlag?: number[];
 }
 
 /** The props the logic needs. */
@@ -32,6 +36,8 @@ export interface Task {
   teile: string[];
   plan: string;
   stufen: number;
+  mindestens: number;
+  vorschlag: number[];
 }
 
 export type Answer = number[];
@@ -44,7 +50,14 @@ export function generate(seed: number, props: Props): Task {
   if (a.plan.length !== a.teile.length - 1) {
     throw new Error(`Grenzen: Der Plan „${a.plan}“ braucht ${a.teile.length - 1} Zeichen.`);
   }
-  return { nummer: index + 1, teile: [...a.teile], plan: a.plan, stufen: props.stufen };
+  const mindestens = a.mindestens ?? 0;
+  const vorschlag = [...(a.vorschlag ?? [])];
+  if (!/[12x]/.test(a.plan) && mindestens === 0) {
+    throw new Error(`Grenzen: Der Plan „${a.plan}“ braucht eine nötige Grenze oder mindestens > 0.`);
+  }
+  const task = { nummer: index + 1, teile: [...a.teile], plan: a.plan, stufen: props.stufen, mindestens, vorschlag };
+  if (!check(task, solution(task))) throw new Error(`Grenzen: Der Vorschlag passt nicht zum Plan „${a.plan}“.`);
+  return task;
 }
 
 const erlaubt = (zeichen: string, stufe: number): boolean =>
@@ -56,14 +69,22 @@ const erlaubt = (zeichen: string, stufe: number): boolean =>
         ? stufe > 0
         : stufe === Number(zeichen);
 
-/** Whether every gap has a level its plan allows. */
+const anzahl = (answer: Answer) => answer.filter((s) => s > 0).length;
+
+/** Whether every gap has a level its plan allows, and there are enough boundaries. */
 export function check(task: Task, answer: Answer): boolean {
-  return answer.length === task.plan.length && [...task.plan].every((z, i) => erlaubt(z, answer[i] ?? 0));
+  return (
+    answer.length === task.plan.length &&
+    [...task.plan].every((z, i) => erlaubt(z, answer[i] ?? 0)) &&
+    anzahl(answer) >= task.mindestens
+  );
 }
 
 /** The right answer: the boundaries needed, none of the optional ones. */
 export function solution(task: Task): Answer {
-  return [...task.plan].map((z) => (z === "1" || z === "x" ? 1 : z === "2" ? 2 : 0));
+  return [...task.plan].map((z, i) =>
+    z === "1" || z === "x" ? 1 : z === "2" ? 2 : z === "o" && task.vorschlag.includes(i) ? 1 : 0,
+  );
 }
 
 /** A wrong answer: no boundary at all (every task needs one). */
@@ -78,6 +99,7 @@ export function fehler(task: Task, answer: Answer): keyof Props["meldungen"] | u
   if (plan.some((z, i) => z === "-" && stufe(i) > 0)) return "getrennt";
   if (plan.some((z, i) => z === "2" && stufe(i) === 0)) return "ende";
   if (plan.some((z, i) => (z === "1" || z === "x") && stufe(i) === 0)) return "fehlt";
+  if (anzahl(answer) < task.mindestens) return "fehlt";
   if (plan.some((z, i) => !erlaubt(z, stufe(i)))) return "stufe";
   return undefined;
 }
@@ -107,7 +129,8 @@ export function show(answer: Answer, task?: Task, _props?: Props, _lang?: string
 /** The task as a learner sees it, and its solution. */
 export function describe(task: Task, props: Props, _lang: string): { task: string; solution: string } {
   const optional = [...task.plan].map((z, i) => (z === "o" ? `nach „${task.teile[i]}“` : "")).filter((t) => t !== "");
-  const extra = optional.length > 0 ? ` Eine kurze Pause ist auch erlaubt: ${optional.join(", ")}.` : "";
+  const art = task.stufen >= 2 ? "Eine kurze Pause" : "Eine Grenze";
+  const extra = optional.length > 0 ? ` ${art} ist auch möglich: ${optional.join(", ")}.` : "";
   return {
     task: `${props.anleitung} ${task.teile.join(" ◦ ")}`,
     solution: `${show(solution(task), task)}${extra}`,
@@ -130,11 +153,12 @@ export function mistakes(task: Task, _props?: Props): (Answer | undefined)[] {
   const getrennt = [...task.plan].findIndex((z) => z === "-");
   const ende = [...task.plan].findIndex((z) => z === "2");
   const kurz = [...task.plan].findIndex((z) => z === "1" || z === "x");
+  const leer = task.plan.split("").map(() => 0);
   const mit = (i: number, s: number) => richtig.map((x, j) => (j === i ? s : x));
   return [
     getrennt < 0 ? undefined : mit(getrennt, 1),
     ende < 0 ? undefined : mit(ende, 0),
-    kurz < 0 ? undefined : mit(kurz, 0),
+    kurz < 0 ? (task.mindestens > 0 ? leer : undefined) : mit(kurz, 0),
   ];
 }
 

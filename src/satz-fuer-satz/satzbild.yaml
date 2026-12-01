@@ -27,17 +27,17 @@ blocks:
           darstellen. Du brauchst dazu die Konstruktionsmethode und die Wiederholung zu Nebensatz und AcI.
       - type: single-choice
         id: satzbild-einstieg
-        text: "„Postquam Androclus leōnem cūrāvit, leō laetus erat.“ (cūrāre: pflegen) Wie viele Verbformen mit Personalendung hat der Satz?"
+        text: "„Postquam leō Androclum spectāvit, pedem mōnstrāvit.“ (spectāre: anschauen; mōnstrāre: zeigen) Wie viele Verbformen mit Personalendung hat der Satz?"
         options:
           - text: Eine
             correct: false
             info: "Prüf jedes Wort auf eine Personalendung wie -t. Wie viele findest du?"
           - text: Drei
             correct: false
-            info: "leōnem und laetus sind keine Verbformen. Welche Wörter haben eine Personalendung?"
+            info: "leō, Androclum und pedem sind keine Verbformen. Welche Wörter haben eine Personalendung?"
           - text: Zwei
             correct: true
-            info: "cūrāvit und erat haben die Endung -t: Der Satz besteht aus zwei Sätzen."
+            info: "spectāvit und mōnstrāvit haben die Endung -t: Der Satz besteht aus zwei Sätzen."
         explanation: "Jede Verbform mit Personalendung ist das Prädikat eines eigenen Satzes."
   - type: section
     id: erklaerung
@@ -107,6 +107,9 @@ blocks:
           sagt, wer Schmerzen hat.
       - type: text
         text: |
+          Im ersten Bild gehört laetus (froh) als Prädikatsnomen zum Kern: Was ist der Löwe? Froh. Im zweiten Bild
+          dockt der AcI wie ein Akkusativobjekt an: Wen oder was sah Androclus?
+
           Bei der **Einrückmethode** schreibst du den Hauptsatz links und rückst den Nebensatz eine Stufe ein. So
           siehst du ohne Bild, was wovon abhängt.
       - type: table
@@ -127,7 +130,13 @@ blocks:
           - target: cūrāre, cūrō, cūrāvī
             source: pflegen
           - target: dolēre, doleō
-            source: Schmerzen haben
+            source: "Schmerzen haben; (Körperteil) wehtun"
+          - target: nōn iam
+            source: nicht mehr
+          - target: spectāre, spectō, spectāvī
+            source: anschauen
+          - target: mōnstrāre, mōnstrō, mōnstrāvī
+            source: zeigen
           - target: laetus, laeta, laetum
             source: froh
           - target: postquam
@@ -151,7 +160,7 @@ blocks:
           - target: clāmāre, clāmō
             source: schreien, laut rufen
           - target: timēre, timeō
-            source: sich fürchten
+            source: fürchten, sich fürchten
           - target: audīre, audiō
             source: hören
           - target: venīre, veniō
@@ -220,28 +229,38 @@ blocks:
         task: "Übersetze. Gliedere zuerst: Wo ist der Hauptsatz, wo der Nebensatz oder der AcI? Groß- und Kleinschreibung und Satzzeichen zählen nicht."
         form: { case: ok, punctuation: ok }
         items:
-          - target: "Androclus leōnem in spēluncā dormīre vidēbat."
-            source: "Androclus sah, (dass der Löwe in der Höhle schlief|der Löwe schlief in der Höhle)."
+          - target: "Leō Androclum in spēluncā dormīre vidēbat."
+            source: "Der Löwe sah, (dass Androclus in der Höhle schlief|wie Androclus in der Höhle schlief|Androclus schlief in der Höhle)."
             accepted:
-              - Androclus sah den Löwen in der Höhle schlafen.
+              - Der Löwe sah Androclus in der Höhle schlafen.
+              - Der Löwe sah in der Höhle Androclus schlafen.
+              - Der Löwe sah in der Höhle, dass Androclus schlief.
+              - Der Löwe sah in der Höhle, wie Androclus schlief.
+              - In der Höhle sah der Löwe, dass Androclus schlief.
+              - In der Höhle sah der Löwe Androclus schlafen.
             mistakes:
-              - answer: Der Löwe sah, dass Androclus in der Höhle schlief.
-                message: "leōnem ist der Subjektsakkusativ des AcI. Wer schläft, und wer sieht?"
-              - answer: Androclus sah den Löwen und schlief in der Höhle.
-                message: "leōnem und dormīre gehören zusammen: ein Satz im Satz. Wer schläft also?"
+              - answer: Androclus sah, dass der Löwe in der Höhle schlief.
+                message: "Androclum ist der Subjektsakkusativ des AcI. Wer schläft, und wer sieht?"
+              - answer: Der Löwe sah Androclus und schlief in der Höhle.
+                message: "Androclum und dormīre gehören zusammen: ein Satz im Satz. Wer schläft also?"
             examples:
-              accepted: ["androclus sah, dass der löwe in der höhle schlief"]
-              rejected: ["Der Löwe sah, dass Androclus in der Höhle schlief."]
-          - target: "Leō laetus erat, quod Androclus eum cūrāvit."
-            source: "Der Löwe war froh, weil Androclus ihn (gepflegt hatte|gepflegt hat|pflegte)."
+              accepted: ["der löwe sah, dass androclus in der höhle schlief"]
+              rejected: ["Androclus sah, dass der Löwe in der Höhle schlief."]
+          - target: "Androclus laetus erat, quod leō nōn iam dolēbat."
+            source: "Androclus (war froh|war fröhlich|freute sich), (weil|da) der Löwe keine Schmerzen mehr hatte."
+            accepted:
+              - Weil der Löwe keine Schmerzen mehr hatte, war Androclus froh.
+              - Weil der Löwe keine Schmerzen mehr hatte, freute sich Androclus.
+              - Da der Löwe keine Schmerzen mehr hatte, war Androclus froh.
+              - Da der Löwe keine Schmerzen mehr hatte, freute sich Androclus.
             mistakes:
-              - answer: Der Löwe war froh, weil er Androclus gepflegt hatte.
-                message: "Im Nebensatz ist Androclus das Subjekt, eum (ihn) das Objekt. Wer pflegt wen?"
-              - answer: Der Löwe war froh und Androclus pflegte ihn.
+              - answer: Der Löwe war froh, weil Androclus keine Schmerzen mehr hatte.
+                message: "Im Hauptsatz ist Androclus das Subjekt, im Nebensatz leō. Wer ist froh, und wer hat Schmerzen?"
+              - answer: Androclus war froh und der Löwe hatte keine Schmerzen mehr.
                 message: "quod ist eine Subjunktion, kein und. Was heißt quod?"
             examples:
-              accepted: ["Der Löwe war froh, weil Androclus ihn gepflegt hatte"]
-              rejected: ["Der Löwe war froh, weil er Androclus gepflegt hatte."]
+              accepted: ["Androclus war froh, weil der Löwe keine Schmerzen mehr hatte"]
+              rejected: ["Der Löwe war froh, weil Androclus keine Schmerzen mehr hatte."]
         explanation: "Erst gliedern, dann jeden Teil konstruieren."
   - type: section
     id: werkzeugkasten
@@ -266,20 +285,17 @@ blocks:
           Der Übersetzungsweg: Station 1 hat vier Werkzeuge. Station 2 „Beim Übersetzen“ (hier bist du) hat
           „Prädikat zuerst“ und neu: „Satzbild und Einrückmethode“ (bei langen Sätzen: Du siehst, was Hauptsatz ist
           und was als Baustein andockt). Station 3 ist noch leer.
-      - type: single-choice
+      - type: matching
         id: satzbild-werkzeug
-        text: "Ein Satz hat drei Verbformen, darunter einen Infinitiv, und ein quod. Welches Werkzeug nimmst du, bevor du übersetzt?"
-        options:
-          - text: Sachfeld sammeln
-            correct: false
-            info: "Ein Sachfeld verrät das Thema. Trennt es Sätze?"
-          - text: Satzbild und Einrückmethode
-            correct: true
-            info: "Damit trennst du Hauptsatz, Nebensatz und AcI und siehst ihre Kerne."
-          - text: Textsorte bestimmen
-            correct: false
-            info: "Die Textsorte gilt für den ganzen Text. Was brauchst du für einen einzelnen langen Satz?"
-        explanation: "Erst gliedern, dann konstruieren."
+        text: Welches Werkzeug nimmst du zuerst? Ordne zu.
+        pairs:
+          - left: "Ein Satz hat zwei Verbformen mit Personalendung und ein quod."
+            right: Satzbild und Einrückmethode
+          - left: "Ein kurzer Satz beginnt mit einem Akkusativ."
+            right: Prädikat zuerst
+          - left: "In einem neuen Text gehören viele Wörter zum Thema Tiere."
+            right: Sachfeld sammeln
+        explanation: "Bei langen Sätzen gliederst du zuerst; bei jedem Satz suchst du das Prädikat; vor dem Übersetzen hilft das Sachfeld."
       - type: text
         text: |
           Drei Jahre leben Androclus und der Löwe in der Höhle. Dann geht Androclus fort. Auf der nächsten Seite

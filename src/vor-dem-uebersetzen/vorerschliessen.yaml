@@ -27,7 +27,7 @@ blocks:
           Werkzeuge von Station 1.
       - type: single-choice
         id: vorerschliessen-einstieg
-        text: "Die Wörter sind: nautae, mare, nāvigāre, lītus, carmen, cantāre. Wo spielt die Geschichte wohl vor allem?"
+        text: "Die Wörter sind: nautae, mare, nāvigāre, lītus, carmen (Lied), cantāre (singen). Wo spielt die Geschichte wohl vor allem?"
         options:
           - text: Auf einem Schiff auf dem Meer
             correct: true
@@ -61,7 +61,7 @@ blocks:
         rows:
           - [Überschrift, "Arīōn et delphīnus: Ein Delfin spielt neben Arion eine Hauptrolle."]
           - [Bild, "Arion ist Musiker (Leier) und auf einem Schiff mit Seeleuten. Ein Delfin ist nah am Schiff."]
-          - [Namen, "Arīōn, Periandrus (ein König), nautae: Wer handelt?"]
+          - [Namen und Personen, "Arīōn, Periandrus (ein König), nautae: Wer handelt?"]
           - [Sachfeld, "nautae, mare, nāvigāre, lītus: Die Geschichte spielt auf dem Meer."]
       - type: text
         text: |
@@ -126,6 +126,32 @@ blocks:
             source: der Delfin
           - target: cupere, cupiō, cupīvī
             source: wünschen, wollen
+          - target: timēre, timeō, timuī
+            source: fürchten, sich fürchten
+          - target: clāmāre, clāmō, clāmāvī
+            source: rufen, schreien
+          - target: dare, dō
+            source: geben
+          - target: cantāre, cantō, cantāvī
+            source: singen
+          - target: rēx
+            forms: [rēgis]
+            gender: m
+            source: der König
+          - target: sed
+            source: aber
+          - target: subitō
+            source: plötzlich
+          - target: diū
+            source: lange
+          - target: tum
+            source: dann, da
+          - target: pecūnia
+            forms: [pecūniae]
+            gender: f
+            source: das Geld
+          - target: nōbīs
+            source: uns
           - target: forum
             forms: [forī]
             gender: n
@@ -163,29 +189,29 @@ blocks:
             info: "Segeln tut man mit einem Schiff auf dem Wasser."
           - text: "cantor (Sänger)"
             correct: false
-            info: "Ein Sänger gehört zum Sachfeld Musik. Wo singt man?"
+            info: "Ein Sänger gehört zum Sachfeld Musik. Gehört Singen zum Thema Meer und Schiff?"
         explanation: "Ein Sachfeld kann verschiedene Wortarten haben: Nomen wie delphīnus und lītus, Verben wie nāvigāre."
       - type: matching
         id: vorerschliessen-hinweise
         text: Ordne jedem Hinweis die Vermutung zu, die er stützt.
         pairs:
           - left: "Im Bild hält ein Mann eine Leier."
-            right: Arion macht Musik.
-          - left: "Im Text stehen oft pecūnia (Geld) und cupere (wollen)."
-            right: Jemand will Geld haben.
-          - left: "Unter den Namen steht Periandrus, ein König."
-            right: Ein König spielt in der Geschichte mit.
+            right: Arion tritt als Sänger auf.
+          - left: "Im Text stehen oft pecūnia und cupere."
+            right: Jemand ist gierig.
+          - left: "Unter den Namen steht Periandrus."
+            right: Ein Herrscher spielt mit.
           - left: "Die Überschrift heißt Arīōn et delphīnus."
-            right: Ein Delfin ist für Arion wichtig.
+            right: Ein Tier aus dem Meer ist für Arion wichtig.
         explanation: "Jeder Hinweis stützt eine Vermutung. Zusammen ergeben sie ein erstes Bild der Geschichte."
       - type: ordering
         id: vorerschliessen-schritte
-        text: In welcher Reihenfolge gehst du an Station 1 vor? Bring die Schritte in die Reihenfolge dieser Seite.
+        text: In welcher Reihenfolge arbeitest du mit einer Vermutung? Bring die Schritte in die richtige Reihenfolge.
         items:
-          - Überschrift, Bild und Namen ansehen
-          - Wörter eines Sachfelds sammeln
+          - "Hinweise sammeln: Wörter, Überschrift, Bild, Namen"
           - Eine Vermutung aufstellen
-          - Beim Übersetzen die Vermutung prüfen
+          - Den Text Satz für Satz übersetzen
+          - Die Vermutung prüfen und, wenn nötig, ändern
         explanation: "Erst sammelst du Hinweise, dann vermutest du. Geprüft wird beim Übersetzen, Satz für Satz."
       # reading-text
       - type: single-choice
@@ -211,7 +237,7 @@ blocks:
           - text: König Periander fährt mit auf dem Schiff.
             correct: false
             info: "Periander kommt erst im letzten Satz vor. Wann erfährt er von allem?"
-        explanation: "Die Vermutung aus dem Sachfeld Geld (pecūnia, cupere) stimmt. Der Delfin rettet Arion – auch das hatten Überschrift und Bild angedeutet."
+        explanation: "Die Vermutung aus dem Sachfeld Geld (pecūnia; dazu cupere) stimmt. Der Delfin rettet Arion – auch das hatten Überschrift und Bild angedeutet."
   - type: section
     id: werkzeugkasten
     title: Zwei Werkzeuge für Station 1

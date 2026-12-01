@@ -5,11 +5,11 @@ competencies: [uebersetzung-pruefen]
 scope: |
   Letzte Seite von Station 2. Bevor man eine Übersetzung abgibt, vergleicht man sie mit dem lateinischen Text.
   Die Prüfliste hat drei Punkte: Sinn (Passt der Satz zur Geschichte und zum Satz davor?), Grammatik (Stimmen
-  Fall, Zahl und Zeit mit dem Latein überein, also wer was tut, Singular oder Plural, Präsens oder Vergangenheit?)
+  alles mit dem Latein überein: wer was wem tut, Singular oder Plural, Gegenwart oder Vergangenheit?)
   und Deutsch (Klingt der Satz wie gutes Deutsch, Spur 2?). Ein Fehler im Sinn zeigt oft einen Fehler in der
   Grammatik: Dann sucht man die Stelle im Latein, die nicht passt, und verbessert. Nur das Deutsche anzusehen
   reicht nicht. Text: Im Circus Maximus erkennt der Löwe Androclus und tut ihm nichts; der Kaiser fragt nach
-  dem Grund; Androclus erzählt alles; das Volk will seine Freilassung, der Kaiser lässt ihn frei und schenkt ihm
+  dem Grund; Androclus erzählt alles; das Volk will seine Freilassung, der Kaiser lässt ihn frei, das Volk schenkt ihm
   den Löwen; später gehen beide durch Rom (frei nach Gellius 5,14). Nicht hier: fremde Übersetzungen vergleichen
   (Kapitel 4).
 blocks:
@@ -19,21 +19,21 @@ blocks:
     blocks:
       - type: text
         text: |
-          Ein riesiger Löwe läuft auf Androclus zu. Doch dann geschieht etwas Seltsames. Ein Kind hat den Satz dazu
-          übersetzt – mit einem Fehler.
+          Im Circus Maximus sieht auch der Kaiser zu. Ein riesiger Löwe kommt in die Arena – es ist der Löwe aus der
+          Höhle. Hier ist der Satz dazu, übersetzt – mit einem Fehler.
 
           Nach dieser Seite kannst du eine Übersetzung mit dem lateinischen Text vergleichen und Fehler finden und
           verbessern. Du brauchst dazu alles aus diesem Kapitel.
       - type: single-choice
         id: pruefen-einstieg
-        text: "„Leō nōn clāmāvit, sed laetus ad Androclum properāvit.“ Übersetzung: „Die Löwen brüllten nicht, sondern eilten froh zu Androclus.“ Wo hakt es?"
+        text: "„Leō nōn clāmāvit, sed lentē ad Androclum ambulāvit.“ Übersetzung: „Die Löwen brüllten nicht, sondern gingen langsam zu Androclus.“ Wo hakt es?"
         options:
-          - text: "Bei der Zahl: leō und properāvit sind Singular."
+          - text: "Bei der Zahl: Es geht um einen einzigen Löwen."
             correct: true
-            info: "Ein Löwe, -t: Es muss heißen „Der Löwe brüllte nicht …“."
-          - text: "Beim Sinn: Ein Löwe kann nicht froh sein."
+            info: "leō und ambulāvit (-t) sind Singular: Es muss heißen „Der Löwe brüllte nicht …“."
+          - text: "Beim Sinn: Ein Löwe brüllt immer."
             correct: false
-            info: "In dieser Geschichte freut sich der Löwe. Was zeigen die Endungen von leō und properāvit?"
+            info: "Dieser Löwe brüllt nicht, das passt zur Geschichte. Was zeigen die Endungen von leō und ambulāvit?"
           - text: "Beim Deutsch: Den Satz sagt man so nicht."
             correct: false
             info: "Der Satz klingt wie Deutsch. Vergleiche ihn Wort für Wort mit dem Latein: Wie viele Löwen?"
@@ -52,10 +52,7 @@ blocks:
         rowHeaders: true
         rows:
           - [Sinn, "Passt der Satz zur Geschichte und zum Satz davor?"]
-          - [
-              Grammatik,
-              "Stimmen Fall, Zahl und Zeit mit dem Latein überein: Wer tut was? Einer oder viele? Jetzt oder früher?",
-            ]
+          - [Grammatik, "Stimmt alles mit dem Latein überein: Wer tut was wem? Einer oder viele? Jetzt oder früher?"]
           - [Deutsch, "Klingt der Satz wie gutes Deutsch (Spur 2)?"]
       - type: text
         text: |
@@ -114,7 +111,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              Ein Fehler im Sinn ist ein Alarmzeichen. Die Ursache steckt fast immer im Latein: einer Endung, die du
+              Ein Fehler im Sinn ist ein Alarmzeichen. Die Ursache steckt oft im Latein: in einer Endung oder einer Wortbedeutung, die du
               übersehen hast. Darum prüfst du nicht nur das Deutsche, sondern vergleichst immer mit dem Latein.
   - type: section
     id: woerter
@@ -143,7 +140,21 @@ blocks:
           - target: laetus, laeta, laetum
             source: froh
           - target: valdē
-            source: sehr, laut
+            source: "sehr; valdē clāmāre: laut schreien"
+          - target: lentē
+            source: langsam
+          - target: populus
+            forms: [populī]
+            gender: m
+            source: das Volk
+          - target: servus
+            forms: [servī]
+            gender: m
+            source: der Sklave
+          - target: leō
+            forms: [leōnis]
+            gender: m
+            source: der Löwe
           - target: līberāre, līberō, līberāvī
             source: befreien, freilassen
           - target: dōnāre, dōnō, dōnāvī
@@ -184,7 +195,7 @@ blocks:
         explanation: "Die Zeit gehört zum Punkt Grammatik: -ba- zeigt das Imperfekt, also Vergangenheit."
       - type: multiple-choice
         id: pruefen-fehler
-        text: "„Caesar servum līberāvit et eī leōnem dōnāvit.“ Übersetzung: „Der Kaiser befreite die Sklaven und schenkte ihm einen Löwen.“ Welche Aussagen über Fehler stimmen? Wähle alle passenden."
+        text: "„Caesar servum līberāvit, et populus eī leōnem dōnāvit.“ Übersetzung: „Der Kaiser befreite die Sklaven, und das Volk schenkte ihm einen Löwen.“ Welche Aussagen über Fehler stimmen? Wähle alle passenden."
         options:
           - text: "„die Sklaven“ passt nicht: servum ist Singular."
             correct: true
@@ -213,9 +224,14 @@ blocks:
         form: { case: ok, punctuation: ok }
         items:
           - cue: "Posteā Androclus et leō per urbem ambulābant. – Übersetzung: Später gehen Androclus und der Löwe durch die Stadt."
-            source: "Später (gingen|spazierten|liefen) Androclus und der Löwe durch die Stadt."
+            source: "(Später|Danach) (gingen|spazierten|liefen) Androclus und der Löwe durch die Stadt."
             accepted:
               - Androclus und der Löwe gingen später durch die Stadt.
+              - Androclus und der Löwe spazierten später durch die Stadt.
+              - Androclus und der Löwe liefen später durch die Stadt.
+              - Später gingen Androclus und der Löwe durch die Stadt spazieren.
+              - Androclus und der Löwe gingen später durch die Stadt spazieren.
+              - Androclus und der Löwe gingen später in der Stadt spazieren.
               - Später gingen Androclus und der Löwe in der Stadt spazieren.
             mistakes:
               - answer: Später gehen Androclus und der Löwe durch die Stadt.
@@ -229,6 +245,7 @@ blocks:
             source: "Androclus (erzählte alles|hat alles erzählt)."
             accepted:
               - Alles erzählte Androclus.
+              - Alles hat Androclus erzählt.
             mistakes:
               - answer: Alle erzählten Androclus.
                 message: "narrāvit hat -t: Einer erzählt. Wer, und was ist omnia?"

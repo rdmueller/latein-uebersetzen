@@ -19,8 +19,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Zwei Kinder lesen einen Satz aus Arions Geschichte laut vor. Jede senkrechte Linie | ist eine kurze Pause,
-          ‖ eine lange Pause am Satzende.
+          Hier steht ein Satz aus Arions Geschichte in zwei Fassungen zum Vorlesen. Jede senkrechte Linie | ist eine
+          kurze Pause, ‖ eine lange Pause am Satzende.
 
           Nach dieser Seite kannst du einen lateinischen Text so vorlesen, dass man hört, wo Sätze enden und welche
           Wörter zusammengehören. Du brauchst dazu die Paenultima-Regel und den Text von der Seite davor.
@@ -51,7 +51,7 @@ blocks:
           - ["| Pause", "bei einem Komma und vor wörtlicher Rede (meist kurz); zwischen zwei Wortgruppen erlaubt"]
           - [
               "keine Pause",
-              "in einer Wortgruppe: Präposition + Nomen (in Italiā), Nomen + Attribut (cantor clārus), Nomen + Genitiv, et oder sed + was folgt",
+              "in einer Wortgruppe: Präposition + Nomen (in Italiā), Nomen + Attribut (cantor clārus, rēgī Periandrō), Nomen + Genitiv, et oder sed + was folgt",
             ]
       - type: text
         text: |
@@ -86,7 +86,7 @@ blocks:
         languages: { source: de, target: la }
         entries:
           - target: timēre, timeō, timuī
-            source: sich fürchten
+            source: fürchten, sich fürchten
           - target: sed
             source: aber
           - target: ōrāre, ōrō, ōrāvī
@@ -129,6 +129,18 @@ blocks:
             source: alles
           - target: narrāre, narrō, narrāvī
             source: erzählen
+          - target: in mediō marī
+            source: mitten auf dem Meer
+          - target: pecūnia
+            forms: [pecūniae]
+            gender: f
+            source: das Geld
+          - target: tum
+            source: dann, da
+          - target: Periandrus
+            forms: [Periandrī]
+            gender: m
+            source: Periander (König von Korinth)
           - target: puella
             forms: [puellae]
             gender: f
@@ -171,7 +183,7 @@ blocks:
         props:
           aufgaben:
             - teile: ["Arīōn", "timuit,", "sed", "nautās", "ōrāvit:", "„Ultimum", "carmen", "cantāre", "cupiō.“"]
-              plan: "o1-ox-o-"
+              plan: "o1-ox-oo"
             - teile: ["Nautae", "tacuērunt,", "et", "Arīōn", "cantāvit.", "Tum", "in", "mare", "dēsiluit."]
               plan: "o1-o2o-o"
             - teile:
@@ -195,7 +207,7 @@ blocks:
           stufen: 2
           anleitung: "Tippe auf die Lücken und setze die Pausen: einmal tippen | (kurz), zweimal ‖ (lang am Satzende), dreimal wieder keine. Setze nur Pausen, die nötig sind."
           meldungen:
-            getrennt: "Präposition und Nomen, Nomen und Attribut, et oder sed und was folgt bleiben ohne Pause zusammen. Wo hast du eine Wortgruppe zerschnitten?"
+            getrennt: "Präposition und Nomen, Nomen und Attribut (auch rēgī Periandrō), et oder sed und was folgt bleiben ohne Pause zusammen. Wo hast du eine Wortgruppe zerschnitten?"
             fehlt: "Bei einem Komma und vor wörtlicher Rede machst du eine Pause. Hast du an jedem Komma und Doppelpunkt eine gesetzt?"
             ende: "Am Satzende machst du eine lange Pause ‖. Wo steht in der Mitte ein Punkt?"
             stufe: "Die lange Pause ‖ gehört ans Satzende. Steht dort, wo du sie gesetzt hast, ein Punkt?"

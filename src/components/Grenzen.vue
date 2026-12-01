@@ -9,7 +9,7 @@ import { ZEICHEN, generate } from "./Grenzen.ts";
 
 const props = defineProps<{
   /** The tasks: the parts and, per gap, "-" none, "1" short, "2" long, "o" short allowed. */
-  aufgaben: { teile: string[]; plan: string }[];
+  aufgaben: { teile: string[]; plan: string; mindestens?: number; vorschlag?: number[] }[];
   /** How many kinds of boundary: 2 (| and ‖) or 1. */
   stufen: number;
   /** What to do, shown above the parts. */
