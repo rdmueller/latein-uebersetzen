@@ -25,15 +25,81 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ## Goal
 
-<!-- 1–2 sentences: what learners do, what they learn. -->
+Lernende bearbeiten kurze lateinische Lehrtexte auf einem Übersetzungsweg mit drei Stationen – vor dem Übersetzen (erschließen), beim Übersetzen (konstruieren, übersetzen, prüfen), nach dem Übersetzen (gliedern, deuten) – und wissen danach, welches Werkzeug sie wann nehmen.
 
 ## Key decisions
 
-<!-- One line each: decision and reason. Archetype first. Your own choice without the creator: mark "(guess)". -->
+- Archetyp `explainer`: Seiten erklären eine Methode und lassen sie an einem kurzen Text üben; vom Orchestrator vor dem Start gesetzt (creator's words: Bauauftrag #537).
+- Einheiten-App: `subject: latein`, kein `strand`; die Karte sagt `explainerFocus: competency`. Alle 14 Bausteine stehen im Strang `texte` außer `woerterbuch-benutzen` und `lektuerewortschatz` (Strang `wortschatz`, Kap. 5).
+- Erste Version = Kapitel 1–3 (Stufe 5-6, 9 Bausteine). Kap. 4 → `increment/7-8`, Kap. 5 → `increment/9-10`, erst nach Go (creator's words).
+- Kapitelschnitt wie im Auftrag; keine Neuschneidung nötig (guess): die `requires` der Karte passen zur Reihenfolge.
+- Ein Text pro Kapitel, alle selbst geschrieben, „frei nach“ antikem Stoff und so gekennzeichnet (guess für die Stoffwahl): Kap. 1 Arion und der Delfin (frei nach Herodot 1,23–24 und Gellius 16,19), Kap. 2 Androclus und der Löwe (frei nach Gellius 5,14), Kap. 3 Daedalus und Ikarus (frei nach Ovid, Metamorphosen 8,183–235). Grund: Sachfeld Meer/Schiff ist in #532 (Ostia) schon gelernt; die Stoffe tragen eine Deutungsfrage.
+- Keine Rahmenfiguren aus der Gegenwart (guess): Die Lehrtexte sind die Geschichte; der Übersetzungsweg mit dem Werkzeugkasten führt durch die App. Klasse 6/7 liegt zwischen „gezeichnete Kinder“ und „Dialog“; die antiken Figuren tragen die Szenen.
+- Sprache: nur Deutsch, Latein als Zielsprache; keine Audios (keine Stimme für Latein, creator's words); Vorlesen über Textmarkierungen.
+- Deuten über `open-task` (Antwort schreiben, mit Punkten und Musterantwort selbst vergleichen) plus Belegauswahl und Zuordnungen (creator's words). `open-task` hält den Entwurf nur in `sessionStorage` des Tabs, sendet nichts (Befund aus dem Runtime-Code).
+- Komponenten: `Uebersetzungsweg` (Anzeige, Daten `src/data/werkzeuge.yaml`), `Satzbild` (Anzeige, nach #532), `Werkbank` (Anzeige, zwei Spuren + Prüfliste), `Gliederungsband` (Anzeige), `Grenzen` (Übung: Grenzen zwischen Wörtern oder Sätzen setzen). Gründe unter „Content method“ (guess bis zur Bestätigung).
 
 ## Notes
 
-<!-- Strand or subject, competencies by chapter (ids), didactic approach, scope, sources and licences, open questions. -->
+### Fach, Stränge, Quellen
+
+- Einheiten-App Fach `latein` (Karte `map/latein.yaml`, `explainerFocus: competency`, Status draft). Stränge: `texte` (Kap. 1–4, Kap. 5 teilweise), `wortschatz` (Kap. 5).
+- Quellen, geöffnet: Lernlandkarte `lernapps/apps` `map/latein.yaml` (Stand Klon 2026-12-01) mit den Fundstellen HE/BY/NW in den Kommentaren; Live-Seiten der Schwester-Apps #528, #529, #530, #531, #532, #533, #534 (Kapitel, Begriffe, „Wörter für die Übungen“ aller 5-6-Seiten ausgelesen, 266 Lemmata, nur lokal). Kein Lehrplan nötig (App folgt der Karte). Antike Stoffe: Herodot 1,23–24 und Gellius 16,19 (Arion), Gellius 5,14 (Androclus), Ovid met. 8,183–235 (Daedalus) – nur Stoff, eigene Texte; Textstellen vor dem Schreiben in gemeinfreien Ausgaben (The Latin Library / Perseus) prüfen – **noch nicht geprüft**.
+- Noch zu prüfen: alle Lemmata mit Längen in Wiktionary (im Content-Guide gelistet); Auszug aus dem Content-Guide von #532 (Satzbild: Rollen, Farben, Linien, Datenformat) – beim Creator erfragt.
+
+### Bausteine nach Kapiteln (Stufe 5-6, erste Version)
+
+1. **Bevor ich übersetze** (`vor-dem-uebersetzen`)
+   - `textsorten-erkennen` – „Ich kann Erzählung, Dialog, Brief und Rede an ihren Merkmalen unterscheiden.“ (requires: –)
+   - `text-vorerschliessen` – „Ich kann vor dem Übersetzen aus Überschrift, Bildern, Namen und Sachfeldern Vermutungen über den Inhalt eines Textes aufstellen.“ (requires: `wortfelder-und-sachfelder`)
+   - `sinnbetont-vorlesen` – „Ich kann einen lateinischen Text so vorlesen, dass man Sinnabschnitte und Satzgrenzen hört.“ (requires: `aussprache-und-betonung`)
+2. **Satz für Satz** (`satz-fuer-satz`)
+   - `satz-konstruieren` – „… erst das Prädikat, dann das Subjekt, dann die übrigen Satzglieder.“ (requires: `objekte`)
+   - `satzbild-zeichnen` – „Ich kann einen langen Satz in Hauptsatz, Nebensätze und satzwertige Konstruktionen gliedern und als Satzbild darstellen.“ (requires: `hauptsatz-und-nebensatz`, `aci-gleichzeitig`)
+   - `zielsprachengerecht-uebersetzen` – „… eine wörtliche Übersetzung in gutes Deutsch umformen, zum Beispiel durch eine andere Wortstellung oder einen Artikel.“ (requires: `satz-konstruieren`)
+   - `uebersetzung-pruefen` – „… meine Übersetzung mit dem lateinischen Text vergleichen und Fehler finden und verbessern.“ (requires: `zielsprachengerecht-uebersetzen`)
+3. **Nach dem Übersetzen** (`nach-dem-uebersetzen`)
+   - `text-gliedern` – „… in Abschnitte gliedern und seinen Inhalt mit eigenen Worten wiedergeben.“ (requires: `text-vorerschliessen`)
+   - `text-deuten` – „… zu einer Aussage eines lateinischen Textes begründet Stellung nehmen und sie mit heutigen Vorstellungen vergleichen.“ (requires: `text-gliedern`)
+- Später: Kap. 4 (7-8) `lineares-dekodieren`, `uebersetzungen-vergleichen`; Kap. 5 (9-10) `woerterbuch-benutzen`, `lektuerewortschatz`, `originaltext-mit-hilfen`.
+
+### Seiten und Voraussetzungen
+
+| Kapitel/Seite | Baustein | Voraussetzung außerhalb der App → wo |
+|---|---|---|
+| `vor-dem-uebersetzen/das-brauchst-du` | recap | `wortschatz/wortfelder-und-sachfelder` (#528), `wortschatz/aussprache-und-betonung` (#528) |
+| `vor-dem-uebersetzen/textsorten` | textsorten-erkennen | – |
+| `vor-dem-uebersetzen/vorerschliessen` | text-vorerschliessen | Sachfelder → Recap |
+| `vor-dem-uebersetzen/vorlesen` | sinnbetont-vorlesen | Aussprache, Paenultima-Regel → Recap |
+| `satz-fuer-satz/das-brauchst-du` | recap | `satzlehre/objekte` (#532), `satzlehre/hauptsatz-und-nebensatz` (#532), `satzlehre/aci-gleichzeitig` (#534) |
+| `satz-fuer-satz/konstruieren` | satz-konstruieren | Satzglieder → Recap; Satzbild-Lesart → Recap |
+| `satz-fuer-satz/satzbild` | satzbild-zeichnen | Nebensatz, AcI → Recap |
+| `satz-fuer-satz/zielsprachengerecht` | zielsprachengerecht-uebersetzen | – (Konstruieren in der App) |
+| `satz-fuer-satz/pruefen` | uebersetzung-pruefen | – |
+| `nach-dem-uebersetzen/gliedern` | text-gliedern | – (Vorerschließen in Kap. 1) |
+| `nach-dem-uebersetzen/deuten` | text-deuten | – |
+
+- Grammatik wird nicht erklärt, sondern verlinkt (Live-Seiten der Schwester-Apps). Stilmittel, Erzählperspektive, Verse → #538.
+- Bedenken zur Karte (an den Creator, Karte bleibt unverändert): `satzbild-zeichnen` verlangt `aci-gleichzeitig` (#534), der Auftrag begrenzt die Texte aber auf #529–#533. Vorschlag: AcI nur auf der Satzbild-Seite, mit Recap am Kapitelanfang, mit Wörtern aus der Liste.
+
+### Wie Lernende hinkommen und welcher Fehler abgefangen wird
+
+- `textsorten-erkennen`: Vier Mini-Texte zum Arion-Stoff (Erzählung, Dialog, Brief, Rede) vergleichen; Merkmale selbst sammeln (Person der Verben, Anrede/Vokativ, Gruß, Imperativ, Sprecherwechsel). Fehler: Textsorte nach dem Inhalt statt nach der Form bestimmen („Es geht um ein Schiff, also Erzählung“).
+- `text-vorerschliessen`: Erst Überschrift, Bild und Namen ansehen, Sachfeld-Wörter markieren, dann Vermutung wählen; danach am Text prüfen. Fehler: Vermutung aus einem einzigen Wort, oder Vermutung als sicheres Wissen behandeln.
+- `sinnbetont-vorlesen`: Pausen an Satzgrenzen (‖) und Wortgruppengrenzen (|) selbst setzen; Betonung nach der Paenultima-Regel markieren. Fehler: Pause nach jedem Wort oder Grenze mitten in einer Wortgruppe (zwischen Präposition und Nomen, zwischen Nomen und Attribut).
+- `satz-konstruieren`: Die Fragen in fester Reihenfolge stellen (Prädikat → Subjekt, auch in der Endung → Objekte → adverbiale Bestimmungen und Attribute) und daraus die Übersetzung bauen. Fehler: von links Wort für Wort übersetzen, erstes Wort für das Subjekt halten.
+- `satzbild-zeichnen`: Langen Satz in Hauptsatz und Nebensatz/AcI zerlegen, Satzbild mit Kern und Bausteinen ergänzen, Einrückmethode. Fehler: Nebensatz als eigenen Hauptsatz lesen; AcI-Akkusativ für Objekt des Hauptsatzes halten.
+- `zielsprachengerecht-uebersetzen`: Spur 1 (wörtlich) vorgegeben, Spur 2 selbst bauen: Wortstellung, Artikel, Tempus (Perfekt → deutsches Präteritum oder Perfekt), Satzglieder umstellen. Fehler: lateinische Wortstellung behalten („Den Löwen der Sklave sieht“), Artikel weglassen.
+- `uebersetzung-pruefen`: Fremde Übersetzung mit Fehlern mit der Prüfliste (Sinn, Grammatik, Deutsch) durchgehen, den Fehler finden und einordnen, verbessern. Fehler: Fehler nur im Deutschen suchen, nicht am Latein (Kasus, Numerus, Tempus).
+- `text-gliedern`: Abschnittsgrenzen im Gliederungsband setzen (Signale: Ortswechsel, Zeitangabe wie subitō/tandem, neue Person, Wechsel Erzählung/Rede), Überschriften zuordnen, Inhalt wiedergeben. Fehler: Grenze nach Satzzahl statt nach Inhalt; Wiedergabe als Übersetzung Satz für Satz.
+- `text-deuten`: Deutungsfrage, Textbelege auswählen (Mehrfachauswahl), eigene Antwort mit Beleg schreiben und mit Musterantwort vergleichen; Vergleich mit heute. Fehler: Meinung ohne Textbeleg; Beleg, der die Aussage nicht stützt.
+
+### Umfang
+
+- Drin (erste Version): 9 Bausteine der Stufe 5-6 in 3 Kapiteln, 2 Wiederholungsseiten, 3 Lehrtexte (je ca. 6–9 Sätze) plus kurze Übungstexte zum selben Stoff.
+- Draußen: Grammatik (Links auf #529–#536), Stilmittel/Erzählperspektive/Verse (#538), Wörterbuch, lineares Dekodieren, Übersetzungsvergleich (Kap. 4–5), Aufnahme/Vorlesen mit Stimme, Bewertung freier Texte.
+- Wortschatz: nur Formen und Wörter aus #529 Kap. 1–3, #530 Kap. 1, #531 Kap. 1–2, #532 (5-6), #533 Kap. 1; alles andere glossiert. Textsorten: genau die vier der Karte (Erzählung, Dialog, Brief, Rede). Sachfelder: nur, wie #528 sie einführt, an den Texten der App gezeigt.
+- Sprachen: Deutsch; Latein mit Makrons.
 
 ## Explore
 
@@ -44,35 +110,35 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Tasks
 
-- [ ] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
+- [x] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
       was not started with `init`), and `git branch --show-current` prints `work` (else `git switch -c work`).
-- [ ] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live: at
+- [x] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live: at
       their own address, free and public, and once listed as a copy on lernapps.net. Say that the technical part
       (GitHub) comes at the end and that you do it.
-- [ ] Interview: ask the topics "Goal" and "Learners" of "Answers".
-- [ ] Load skill `lernapps-map-assignment` and read the learning map of the subject as it says. The creator brings
+- [x] Interview: ask the topics "Goal" and "Learners" of "Answers".
+- [x] Load skill `lernapps-map-assignment` and read the learning map of the subject as it says. The creator brings
       the content themselves (material, a word list, the pages): note under "Notes" which competencies of the map it
       covers. Else write the skill's assignment, with its story; the creator's yes answers the topics Content and
       Amount. A subject without a map: skip this task and say so.
-- [ ] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
+- [x] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
       will practise what the goal names.
-- [ ] Choose the archetype as skill `lernapps-app` says: read the README of each archetype in question, then tell the
+- [x] Choose the archetype as skill `lernapps-app` says: read the README of each archetype in question, then tell the
       creator in plain words what the chosen one can and cannot do. Write the archetype and its reason under "Key
       decisions".
-- [ ] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
+- [x] (skipped: Archetyp vom Orchestrator vor dem Start gesetzt) Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
       skills and adds the archetype's tasks to this plan.
-- [ ] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
+- [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
       archetype" under the topic "Look and feel" of "Answers".
-- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
 - [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
@@ -80,19 +146,16 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Answers
 
-<!-- The interview: per topic the creator's answer, in their words. Keep the topics. -->
-
-- Goal: what learners do in the app, what they learn.
-- Learners: subject, school year, prior knowledge.
-- Model and focus: an app of the catalog (https://lernapps.net/apps/llms.txt) as model; what matters most (exercises,
-  visualisations, game feel).
-- Hurdles: misconceptions and mistakes of the learners; the creator's examples and experiments.
-- Content: who writes it (creator, you, from sources); own material (worksheets, tests).
-- Amount: how much content in the first version; what comes later.
-- Languages: German only, or German and English. Never English only.
-- Look and feel: calm like a worksheet, or like a game (colours, praise, effects); dark mode.
-- Terms: the creator's words for the main things in the app, used everywhere.
-- Finding the app: what teachers and parents would search for.
+- Goal: „Ich kann einen lateinischen Text in drei Stationen bearbeiten – erschließen, übersetzen, deuten – und weiß, welches Werkzeug ich wann nehme.“ (Bauauftrag #537, Leitidee)
+- Learners: „Latein ist die 2. Fremdsprache; 5-6 = 1. und 2. Lernjahr. Reflexionssprache Deutsch.“ „Lernende: Klasse 6/7.“ Vorwissen: die Formen und Wörter aus #529 Kap. 1–3, #530 Kap. 1, #531 Kap. 1–2, #532 5-6, #533 Kap. 1. (Bauauftrag)
+- Model and focus: die Schwester-Apps #528–#534 als Vorbild (gleicher Seitenaufbau, Satzbild von #532); Schwerpunkt Übungen am kurzen Text und die wachsenden Bilder Werkzeugkasten, Werkbank, Gliederungsband. (Bauauftrag, „Didaktik“)
+- Hurdles: aus dem Bauauftrag abgeleitet (guess): Wort-für-Wort von links übersetzen statt das Prädikat zu suchen; erstes Wort = Subjekt; wörtliche Übersetzung als fertiges Deutsch abgeben; Grenzen von Wortgruppen nicht sehen; Deutung ohne Textbeleg. Keine weiteren Beispiele des Creators.
+- Content: „kurze, selbst geschriebene oder frei nach antiken Stoffen bearbeitete Lehrtexte (als solche gekennzeichnet), keine Schulbuchtexte“; Musterübersetzungen „eigene, mit allen gleichwertigen Varianten“. Ich schreibe alles. (Bauauftrag)
+- Amount: „Erste Version = Kapitel 1–3 (5-6).“ Kap. 4 als `increment/7-8`, Kap. 5 als `increment/9-10`. (Bauauftrag)
+- Languages: Deutsch (Reflexionssprache), Latein als Zielsprache. (Bauauftrag)
+- Look and feel: fixed by the archetype.
+- Terms: Übersetzungsweg, Station (vor / beim / nach dem Übersetzen), Werkzeugkasten, Werkzeug, Übersetzungswerkbank mit zwei Spuren (wörtlich / zielsprachengerecht), Prüfliste (Sinn, Grammatik, Deutsch), Gliederungsband; Satzbild mit Kern, Baustein, andocken (#532). (Bauauftrag, gemeinsame Regeln)
+- Finding the app: (guess) „Latein übersetzen lernen“, „Texterschließung Latein“, „Konstruktionsmethode“, „Satzbild Latein“, „Übersetzung prüfen“, „Latein Text deuten“, Klasse 6–8. Wird im Entwurf des Katalogeintrags bestätigt.
 
 ## Plan
 
@@ -120,11 +183,53 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+**Muster (pro Baustein)**
+
+- Textsorte bestimmen (`textsorten-erkennen`): `matching` Mini-Text → Textsorte; `multiple-choice` Merkmale; `single-choice` „Woran erkennst du …“; `true-false` mit `hint`.
+- Vorerschließen (`text-vorerschliessen`): `multiple-choice` Sachfeld-Wörter im Text; `single-choice` Vermutung aus Überschrift+Bild+Namen; `matching` Name → Rolle; `ordering` Schritte der Station 1.
+- Grenzen setzen (`sinnbetont-vorlesen`, `text-gliedern`): Komponente `Grenzen` (Übung); dazu `single-choice` Betonung (welche Silbe), `true-false` Pausenregel.
+- Konstruieren (`satz-konstruieren`): `ordering` der Fragen; `single-choice` „Welches Wort ist das Prädikat?“; `matching` Wort → Satzglied; `language-task` `direction: to-source` (Latein → Deutsch) mit allen Varianten.
+- Satzbild (`satzbild-zeichnen`): `matching` Teil → Hauptsatz/Nebensatz/AcI; `language-task` `choice` im Satzbild-Text; `ordering` Einrückmethode; `single-choice` Andockfrage.
+- Zwei Spuren (`zielsprachengerecht-uebersetzen`): `language-task` `write` Deutsch aus Spur 1 (wörtlich vorgegeben) → Spur 2, `accepted` mit allen Varianten als ganze Sätze, `mistakes` mit lateinischer Wortstellung; `single-choice` beste Spur-2-Fassung; `matching` Umbau → Grund.
+- Prüfliste (`uebersetzung-pruefen`): `single-choice` „Welcher Prüfpunkt schlägt an?“ (Sinn/Grammatik/Deutsch); `multiple-choice` Fehler markieren; `language-task` `write` verbessern.
+- Gliedern (`text-gliedern`): `Grenzen` auf Satzebene; `matching` Abschnitt → Überschrift; `single-choice` Signalwort; `open-task` Inhalt in 3–4 Sätzen wiedergeben.
+- Deuten (`text-deuten`): `multiple-choice` Textbelege zur Aussage; `matching` Aussage → Beleg; `true-false`; `open-task` mit 3 Punkten (Aussage, Beleg, Vergleich mit heute) und Musterantwort.
+- Am Ende jeder Seite Abschnitt „Werkzeugkasten“: `Uebersetzungsweg` zeigt das neue Werkzeug; Übung „Wann hilft es?“ (`single-choice` oder `matching` Situation → Werkzeug), abwechselnd.
+
+**Bilder und Komponenten** (warum kein Block reicht)
+
+- `Uebersetzungsweg` (Anzeige): Weg mit drei Stationen (vor / beim / nach dem Übersetzen), unter jeder Station ihr Werkzeugkasten. Liest `src/data/werkzeuge.yaml` (id, station, name, wannHilft, kapitel). Prop `bis` (Kapitel/Seite) zeigt nur die bisher gelernten Werkzeuge, `neu` hebt das neue hervor (Rahmen **und** Stern „neu“), `aktiv` die Station. Mobil senkrecht, Desktop waagrecht. Kap. 4–5 fügen nur Datensätze an (Spur „fremde Übersetzung“, Wörterbuch, Lektürekartei). Ein `table` kann die drei Stationen nicht als Weg mit wachsendem Inhalt zeigen. Lernhandlung: Die Lernenden sehen, wo sie auf dem Weg stehen und welches Werkzeug dazukommt; danach ordnen sie in der Übung einer Situation das Werkzeug zu.
+- `Satzbild` (Anzeige): nachgebaut nach #532 (Kern im Doppelrahmen, Leiste, Bausteine mit Frage, Linien und Farben je Satzglied, Nebensatz als Baustein mit eigenem Kern, Legende Farbe **und** Linie). Rollen, Farben, Linien und Datenformat übernehme ich aus dem Auszug von #532 (erfragt). Lernhandlung: Satz lesen → Kern finden → Bausteine mit ihren Fragen; die Übungen lassen dieselben Schritte ohne Bild tun.
+- `Werkbank` (Anzeige): Lateinischer Satz oben, darunter Spur 1 „wörtlich“, Spur 2 „zielsprachengerecht“, Verbindungslinien Wort ↔ Wort (zeigt, welches lateinische Wort wohin wandert), rechts/unten die Prüfliste mit drei Punkten (Sinn, Grammatik, Deutsch), je ✓/✗ und Text. Vorbereitet für Spur 3 „fremde Übersetzung“ (Kap. 4). Ein `table` zeigt keine Zuordnungslinien. Lernhandlung: an zwei Beispielen sehen, was sich zwischen den Spuren ändert und warum; danach selbst Spur 2 schreiben.
+- `Gliederungsband` (Anzeige): Sätze des Textes als Band, in Abschnitte geteilt, über jedem Abschnitt die Überschrift, Grenzen mit Signalwort markiert. Mobil gestapelt. Lernhandlung: sehen, woran man eine Grenze erkennt; danach mit `Grenzen` selbst setzen.
+- `Grenzen` (Übung): Wörter (oder Sätze) in einer Zeile, zwischen je zwei eine Tippfläche ≥ 44 px; Tippen wechselt keine Grenze → | → ‖ (Vorlesen) bzw. keine → Grenze (Gliedern). Emittiert die Menge der Grenzen. `check`: alle Pflichtgrenzen gesetzt, keine verbotene (zwischen Wörtern einer Wortgruppe); erlaubte Zusatzgrenzen (z. B. vor einem langen Objekt) zählen nicht als Fehler. `reason`: nennt die Regel, die verletzt ist (z. B. „Präposition und Nomen gehören zusammen“), nicht die Stelle der Lösung. Tastatur: Pfeiltasten wandern zwischen Lücken, Leertaste schaltet; `aria-live` meldet die Zahl gesetzter Grenzen (nicht, ob richtig). Kein Block kann Positionen zwischen Wörtern markieren lassen. Erfährt nicht, dass „Lösung“ gezeigt wurde.
+
+**Daten**
+
+- `src/data/werkzeuge.yaml`: ein Datensatz pro Werkzeug (Feld `bedeutung` statt `de`, falls lateinisch). Lehrtexte stehen auf den Seiten (je Text ein `# reading-text`-Block), Glossen in Klammern bzw. im `vocabulary`-Block.
+
+**Wörter**
+
+- Quelle: die „Wörter für die Übungen“ der Schwester-Apps (5-6-Kapitel wie im Auftrag), dieselben Bedeutungen; neue Wörter nur als Glosse, gelistet im Content-Guide. Jede Seite hat einen `vocabulary`-Block „Wörter für die Übungen“. Kein Hören/Sprechen: Latein hat keine Stimme (creator's words).
+
+**Pro Seite: Einstieg · Wechsel · Belohnung · Geschichte**
+
+- `vor-dem-uebersetzen/das-brauchst-du`: Recap ohne Setting/Figuren/Bild; Sachfelder (Beispiel Meer/Schiff), Aussprache c/v/ae, Paenultima-Regel; 1 Kontrollfrage.
+- `textsorten`: Einstieg: vier kurze Arion-Stücke, „Welches ist ein Brief?“ (Form, nicht Inhalt entscheidet) · Wechsel: lesen → zuordnen → Merkmale sammeln → wahr/falsch · Belohnung: erstes Werkzeug „Textsorte bestimmen“ im Kasten · Geschichte: Arion, Sänger am Hof des Periander, will zurück nach Korinth.
+- `vorerschliessen`: Einstieg: nur Überschrift „Arīōn et delphīnus“ + Bild (eigene SVG) + Namen: „Was wird passieren?“ · Wechsel: Bild ansehen → Sachfeld markieren → Vermutung → am Text prüfen · Belohnung: Werkzeuge „Überschrift, Bild, Namen“, „Sachfeld sammeln“ · Geschichte: die Seeleute wollen Arions Geld.
+- `vorlesen`: Einstieg: derselbe Satz zweimal gesetzt (Pausen falsch/richtig), „Welche Fassung versteht man?“ · Wechsel: Markierungen lesen → Betonung wählen → Grenzen setzen (`Grenzen`) · Belohnung: Werkzeug „sinnbetont vorlesen“, Station 1 komplett · Geschichte: Arion singt ein letztes Lied, springt ins Meer; der Delfin trägt ihn.
+- `satz-fuer-satz/das-brauchst-du`: Recap: Satzglieder mit Fragen, Objekte, Hauptsatz/Nebensatz, AcI (je ein Satzbild-Beispiel ohne Geschichte); Links auf #532/#534.
+- `konstruieren`: Einstieg: „Leōnem servus in silvā videt.“ – Wort-für-Wort-Übersetzung vs. Konstruktion: „Wer sieht wen?“ · Wechsel: Schritte ansehen (Satzbild wächst) → ordnen → Prädikat finden → übersetzen · Belohnung: Werkzeug „Prädikat zuerst“ · Geschichte: Androclus flieht vor seinem Herrn in die Wüste Afrikas und trifft einen verletzten Löwen.
+- `satzbild`: Einstieg: langer Satz mit quod-Satz: „Was kann allein stehen?“ · Wechsel: Satzbild lesen → Teile zuordnen → Einrückmethode ordnen → AcI erkennen · Belohnung: Werkzeug „Satzbild/Einrücken“ · Geschichte: Androclus zieht dem Löwen den Dorn aus der Pfote, lebt mit ihm in der Höhle.
+- `zielsprachengerecht`: Einstieg: zwei deutsche Fassungen, „Welche würdest du in einem Buch lesen?“ · Wechsel: Werkbank ansehen → Umbau begründen → selbst Spur 2 schreiben · Belohnung: Werkbank mit zwei Spuren · Geschichte: Androclus wird gefangen und in Rom zu den Tieren in die Arena geschickt.
+- `pruefen`: Einstieg: Übersetzung mit einem Fehler, „Wo hakt es?“ · Wechsel: Prüfliste lesen → Fehler einordnen → verbessern · Belohnung: Prüfliste im Werkzeugkasten, Station 2 komplett · Geschichte: In der Arena erkennt der Löwe Androclus; Ende der Geschichte.
+- `gliedern`: Einstieg: Daedalus-Text ohne Absätze, „Wo beginnt etwas Neues?“ · Wechsel: Gliederungsband ansehen → Grenzen setzen (`Grenzen`) → Überschriften zuordnen → wiedergeben (`open-task`) · Belohnung: Gliederungsband · Geschichte: Daedalus und Ikarus auf Kreta, die Flügel, der Flug.
+- `deuten`: Einstieg: „War Ikarus selbst schuld?“ – erst Bauchgefühl wählen, am Ende vergleichen · Wechsel: Belege wählen → zuordnen → eigene Antwort schreiben und mit Musterantwort vergleichen (`open-task`) · Belohnung: Weg vollständig, Rückblick auf alle drei Stationen · Geschichte: Warnung des Vaters, Absturz, Trauer des Daedalus.
+
+**Wie ein späteres Kapitel anbaut**
+
+- Kap. 4 (7-8): neue Datensätze in `werkzeuge.yaml` (lineares Dekodieren in Station 2, „Übersetzungen vergleichen“ als Spur 3 der Werkbank, Prop `spuren` erweitert); neuer Text.
+- Kap. 5 (9-10): Werkzeuge „Wörterbuch“ (Station 2), „Lektürekartei“ (Station 1), Originaltext mit Hilfen; Recap für `bedeutung-im-kontext`, `stammformen`, `wortfelder-und-sachfelder` nach Karte.
 
 ## Code
 
