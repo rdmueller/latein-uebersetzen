@@ -308,7 +308,7 @@ Lernende bearbeiten kurze lateinische Lehrtexte auf einem Übersetzungsweg mit d
 
 - [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
-- [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
+- [x] (skipped: Repo, main, gh-pages und work vom Orchestrator angelegt; Pages-Einstellung über den Proxy nicht lesbar) Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
 - [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
 - [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
@@ -326,9 +326,33 @@ Lernende bearbeiten kurze lateinische Lehrtexte auf einem Übersetzungsweg mit d
 
 ### Entry draft
 
-<!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
-
 ```yaml
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+title: "Der Übersetzungsweg: Texte erschließen und übersetzen"
+subject: latein
+grades: [6, 7, 8]
+summary: >-
+  Du bearbeitest kurze lateinische Texte in drei Stationen: vor dem Übersetzen erschließen, beim Übersetzen Satz für
+  Satz konstruieren, in gutes Deutsch bringen und prüfen, nach dem Übersetzen gliedern und deuten. Dein
+  Werkzeugkasten wächst mit jeder Seite – an Geschichten über Arion, Androclus und Daedalus.
+url: https://rdmueller.github.io/latein-uebersetzen/
+keywords:
+  - Latein übersetzen
+  - Texterschließung
+  - Konstruktionsmethode
+  - Satzbild
+  - Übersetzung prüfen
+  - Text deuten
+creator:
+  name: Ralf D. Müller
+  url: https://github.com/rdmueller
+source: https://github.com/rdmueller/latein-uebersetzen
+fitness:
+  account: false
+  install: false
+  storage: device
+  thirdParty: none
+  checked: false
 ```
 
 ## Retrospective
