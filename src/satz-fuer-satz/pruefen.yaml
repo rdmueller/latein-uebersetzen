@@ -1,0 +1,280 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Übersetzung prüfen
+description: "Eine Übersetzung mit der Prüfliste Sinn, Grammatik, Deutsch mit dem lateinischen Text vergleichen, Fehler finden und verbessern."
+competencies: [uebersetzung-pruefen]
+scope: |
+  Letzte Seite von Station 2. Bevor man eine Übersetzung abgibt, vergleicht man sie mit dem lateinischen Text.
+  Die Prüfliste hat drei Punkte: Sinn (Passt der Satz zur Geschichte und zum Satz davor?), Grammatik (Stimmen
+  Fall, Zahl und Zeit mit dem Latein überein, also wer was tut, Singular oder Plural, Präsens oder Vergangenheit?)
+  und Deutsch (Klingt der Satz wie gutes Deutsch, Spur 2?). Ein Fehler im Sinn zeigt oft einen Fehler in der
+  Grammatik: Dann sucht man die Stelle im Latein, die nicht passt, und verbessert. Nur das Deutsche anzusehen
+  reicht nicht. Text: Im Circus Maximus erkennt der Löwe Androclus und tut ihm nichts; der Kaiser fragt nach
+  dem Grund; Androclus erzählt alles; das Volk will seine Freilassung, der Kaiser lässt ihn frei und schenkt ihm
+  den Löwen; später gehen beide durch Rom (frei nach Gellius 5,14). Nicht hier: fremde Übersetzungen vergleichen
+  (Kapitel 4).
+blocks:
+  - type: section
+    id: einstieg
+    title: Im Circus Maximus
+    blocks:
+      - type: text
+        text: |
+          Ein riesiger Löwe läuft auf Androclus zu. Doch dann geschieht etwas Seltsames. Ein Kind hat den Satz dazu
+          übersetzt – mit einem Fehler.
+
+          Nach dieser Seite kannst du eine Übersetzung mit dem lateinischen Text vergleichen und Fehler finden und
+          verbessern. Du brauchst dazu alles aus diesem Kapitel.
+      - type: single-choice
+        id: pruefen-einstieg
+        text: "„Leō nōn clāmāvit, sed laetus ad Androclum properāvit.“ Übersetzung: „Die Löwen brüllten nicht, sondern eilten froh zu Androclus.“ Wo hakt es?"
+        options:
+          - text: "Bei der Zahl: leō und properāvit sind Singular."
+            correct: true
+            info: "Ein Löwe, -t: Es muss heißen „Der Löwe brüllte nicht …“."
+          - text: "Beim Sinn: Ein Löwe kann nicht froh sein."
+            correct: false
+            info: "In dieser Geschichte freut sich der Löwe. Was zeigen die Endungen von leō und properāvit?"
+          - text: "Beim Deutsch: Den Satz sagt man so nicht."
+            correct: false
+            info: "Der Satz klingt wie Deutsch. Vergleiche ihn Wort für Wort mit dem Latein: Wie viele Löwen?"
+        explanation: "Der Fehler steckt im Vergleich mit dem Latein, nicht im Deutschen."
+  - type: section
+    id: erklaerung
+    title: Drei Fragen an jede Übersetzung
+    blocks:
+      - type: text
+        text: |
+          Eine Übersetzung kann gutes Deutsch sein und trotzdem falsch. Darum gehst du jeden Satz mit der
+          **Prüfliste** durch:
+      - type: table
+        caption: Die Prüfliste
+        header: [Punkt, Frage]
+        rowHeaders: true
+        rows:
+          - [Sinn, "Passt der Satz zur Geschichte und zum Satz davor?"]
+          - [
+              Grammatik,
+              "Stimmen Fall, Zahl und Zeit mit dem Latein überein: Wer tut was? Einer oder viele? Jetzt oder früher?",
+            ]
+          - [Deutsch, "Klingt der Satz wie gutes Deutsch (Spur 2)?"]
+      - type: text
+        text: |
+          Hakt ein Punkt, suchst du die Stelle im Latein, die nicht passt. Ein Beispiel auf der Werkbank:
+      - type: vue-component
+        component: Werkbank
+        props:
+          latein:
+            - { text: Caesar, nr: 1 }
+            - { text: Androclum, nr: 2 }
+            - { text: vocāvit, nr: 3 }
+            - { text: et, nr: 4 }
+            - { text: causam, nr: 5 }
+            - { text: rogāvit, nr: 6 }
+          spuren:
+            - name: Übersetzung mit Fehler
+              teile:
+                - { text: Androclus, nr: 2 }
+                - { text: rief, nr: 3 }
+                - { text: den Kaiser, nr: 1 }
+                - { text: und, nr: 4 }
+                - { text: fragte, nr: 6 }
+                - { text: nach dem Grund, nr: 5 }
+            - name: Verbessert
+              teile:
+                - { text: Der Kaiser, nr: 1 }
+                - { text: rief, nr: 3 }
+                - { text: Androclus, nr: 2 }
+                - { text: und, nr: 4 }
+                - { text: fragte, nr: 6 }
+                - { text: nach dem Grund, nr: 5 }
+          pruefliste:
+            - punkt: Sinn
+              ergebnis: "Ein Sklave ruft den Kaiser zu sich? Das passt nicht zur Geschichte."
+              ok: false
+            - punkt: Grammatik
+              ergebnis: "Androclum hat die Akkusativ-Endung -um: Androclus wird gerufen. Caesar ist der Nominativ."
+              ok: false
+            - punkt: Deutsch
+              ergebnis: "Der Satz klingt wie Deutsch."
+              ok: true
+          texte:
+            latein: Latein
+            neu: neu im Deutschen
+            pruefliste: "Prüfliste zur Übersetzung mit Fehler"
+            ok: passt
+            nichtOk: hakt
+        nojs: |
+          Werkbank zu „Caesar Androclum vocāvit et causam rogāvit.“ Latein: Caesar (1) Androclum (2) vocāvit (3) et
+          (4) causam (5) rogāvit (6). Übersetzung mit Fehler: Androclus (2) rief (3) den Kaiser (1) und (4) fragte
+          (6) nach dem Grund (5). Verbessert: Der Kaiser (1) rief (3) Androclus (2) und (4) fragte (6) nach dem Grund
+          (5). Prüfliste zur Übersetzung mit Fehler: Sinn hakt (ein Sklave ruft den Kaiser zu sich? Das passt nicht);
+          Grammatik hakt (Androclum hat die Akkusativ-Endung -um, Caesar ist der Nominativ); Deutsch passt.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Ein Fehler im Sinn ist ein Alarmzeichen. Die Ursache steckt fast immer im Latein: einer Endung, die du
+              übersehen hast. Darum prüfst du nicht nur das Deutsche, sondern vergleichst immer mit dem Latein.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: Caesar
+            forms: [Caesaris]
+            gender: m
+            source: der Kaiser
+          - target: vocāre, vocō, vocāvī
+            source: rufen, zu sich rufen
+          - target: causa
+            forms: [causae]
+            gender: f
+            source: der Grund
+          - target: rogāre, rogō, rogāvī
+            source: fragen, fragen nach
+          - target: clāmāre, clāmō, clāmāvī
+            source: schreien, (beim Löwen) brüllen
+          - target: properāre, properō, properāvī
+            source: eilen
+          - target: laetus, laeta, laetum
+            source: froh
+          - target: valdē
+            source: sehr, laut
+          - target: līberāre, līberō, līberāvī
+            source: befreien, freilassen
+          - target: dōnāre, dōnō, dōnāvī
+            source: schenken
+          - target: eī
+            source: ihm, ihr (Dativ von is, ea)
+          - target: omnia
+            source: alles
+          - target: narrāre, narrō, narrāvī
+            source: erzählen
+          - target: posteā
+            source: später
+          - target: per urbem
+            source: durch die Stadt
+          - target: ambulāre, ambulō
+            source: gehen, spazieren gehen
+          - target: homō
+            forms: [hominis]
+            gender: m
+            source: der Mensch
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: pruefen-punkt
+        text: "„Hominēs valdē clāmābant.“ Übersetzung: „Die Menschen schreien laut.“ Welcher Punkt der Prüfliste hakt?"
+        options:
+          - text: Sinn
+            correct: false
+            info: "Dass die Menschen im Circus schreien, passt zur Geschichte. Vergleiche die Zeit: Was zeigt -bant?"
+          - text: Grammatik
+            correct: true
+            info: "clāmābant ist Imperfekt: Die Menschen schrien laut."
+          - text: Deutsch
+            correct: false
+            info: "Der Satz klingt wie Deutsch. Stimmt die Zeit mit dem Latein überein?"
+        explanation: "Die Zeit gehört zum Punkt Grammatik: -ba- zeigt das Imperfekt, also Vergangenheit."
+      - type: multiple-choice
+        id: pruefen-fehler
+        text: "„Caesar servum līberāvit et eī leōnem dōnāvit.“ Übersetzung: „Der Kaiser befreite die Sklaven und schenkte ihm einen Löwen.“ Welche Aussagen über Fehler stimmen? Wähle alle passenden."
+        options:
+          - text: "„die Sklaven“ passt nicht: servum ist Singular."
+            correct: true
+            info: "-um ist der Akkusativ Singular: den Sklaven."
+          - text: "„befreite“ passt nicht: līberāvit ist Präsens."
+            correct: false
+            info: "līberāvit hat das Perfekt-Zeichen -v-. Welche Zeit zeigt es?"
+          - text: "„ihm“ passt nicht zu „die Sklaven“: So ergibt der Satz keinen Sinn."
+            correct: true
+            info: "Viele Sklaven, dann ein einzelner „ihm“: Der Sinn hakt, weil die Zahl falsch ist."
+          - text: "„einen Löwen“ passt nicht: leōnem ist Nominativ."
+            correct: false
+            info: "leōnem hat die Endung -em. Welcher Fall ist das?"
+        explanation: "Ein Fehler in der Zahl (Grammatik) führt hier auch zu einem Fehler im Sinn."
+      - type: true-false
+        id: pruefen-deutsch
+        text: "Wenn deine Übersetzung gutes Deutsch ist, musst du sie nicht mehr mit dem Latein vergleichen."
+        answer: false
+        hint: "Denk an die Übersetzung „Androclus rief den Kaiser“. War sie gutes Deutsch?"
+        explanation: "Gutes Deutsch ist nur ein Punkt der Prüfliste. Sinn und Grammatik prüfst du am Latein."
+      - type: language-task
+        id: pruefen-verbessern
+        languages: { source: de, target: la }
+        direction: to-source
+        task: "Die Übersetzung hat einen Fehler. Schreib sie verbessert hin. Groß- und Kleinschreibung und Satzzeichen zählen nicht."
+        form: { case: ok, punctuation: ok }
+        items:
+          - cue: "Posteā Androclus et leō per urbem ambulābant. – Übersetzung: Später gehen Androclus und der Löwe durch die Stadt."
+            source: "Später (gingen|spazierten|liefen) Androclus und der Löwe durch die Stadt."
+            accepted:
+              - Androclus und der Löwe gingen später durch die Stadt.
+              - Später gingen Androclus und der Löwe in der Stadt spazieren.
+            mistakes:
+              - answer: Später gehen Androclus und der Löwe durch die Stadt.
+                message: "ambulābant hat -ba-: Welche Zeit ist das?"
+              - answer: Später ging Androclus und der Löwe durch die Stadt.
+                message: "Androclus et leō sind zwei: Das Prädikat steht im Plural, -nt. Wie heißt es im Deutschen?"
+            examples:
+              accepted: ["später gingen androclus und der löwe durch die stadt"]
+              rejected: ["Später gehen Androclus und der Löwe durch die Stadt."]
+          - cue: "Androclus omnia narrāvit. – Übersetzung: Alle erzählten Androclus."
+            source: "Androclus (erzählte alles|hat alles erzählt)."
+            accepted:
+              - Alles erzählte Androclus.
+            mistakes:
+              - answer: Alle erzählten Androclus.
+                message: "narrāvit hat -t: Einer erzählt. Wer, und was ist omnia?"
+              - answer: Androclus erzählte allen.
+                message: "omnia ist ein Akkusativ Plural Neutrum: Was erzählt er?"
+            examples:
+              accepted: ["Androclus hat alles erzählt"]
+              rejected: ["Alle erzählten Androclus."]
+        explanation: "Zeit und Zahl stehen in den Endungen: -ba- zeigt das Imperfekt, -t einen, -nt viele."
+  - type: section
+    id: werkzeugkasten
+    title: Station 2 ist komplett
+    blocks:
+      - type: vue-component
+        component: Uebersetzungsweg
+        props:
+          werkzeuge: { data: werkzeuge }
+          stationen: { data: stationen }
+          bis: 8
+          neu: [8]
+          aktiv: beim
+          texte:
+            station: Station
+            neu: neu
+            hier: Du bist hier
+            leer: noch leer
+            kasten: Werkzeugkasten
+            wann: "Wann hilft es?"
+        nojs: |
+          Der Übersetzungsweg: Station 1 hat vier Werkzeuge. Station 2 „Beim Übersetzen“ (hier bist du) hat „Prädikat
+          zuerst“, „Satzbild und Einrückmethode“, „Werkbank: erst wörtlich, dann gutes Deutsch“ und neu: „Prüfliste:
+          Sinn, Grammatik, Deutsch“ (nach jedem Satz und am Ende: Du findest deine Fehler, bevor andere sie finden).
+          Station 3 ist noch leer.
+      - type: matching
+        id: pruefen-werkzeug
+        text: Welcher Punkt der Prüfliste findet den Fehler?
+        pairs:
+          - left: "„Endlich Soldaten Androclus brachten.“"
+            right: Deutsch
+          - left: "„Der Löwe fraß Androclus.“ Im nächsten Satz gehen beide durch die Stadt."
+            right: Sinn
+          - left: "„Die Soldaten bringt Androclus.“ (mīlitēs … portāvērunt)"
+            right: Grammatik
+        explanation: "Jeder Punkt der Prüfliste findet eine andere Art von Fehler."
+      - type: text
+        text: |
+          Rückblick auf Kapitel 2: Beim Übersetzen suchst du zuerst das Prädikat, gliederst lange Sätze im
+          Satzbild, baust auf der Werkbank aus Spur 1 gutes Deutsch und prüfst jeden Satz mit der Prüfliste.
+          Androclus ist frei. In Kapitel 3 kommst du an Station 3: Was sagt ein Text als Ganzes?

@@ -268,7 +268,7 @@ Lernende bearbeiten kurze lateinische Lehrtexte auf einem Übersetzungsweg mit d
 - [x] Recap satz-fuer-satz/das-brauchst-du, Komponente Satzbild aus #532 mit rollen.yaml und Seite satz-fuer-satz/konstruieren: zeigt die Konstruktionsmethode am Androclus-Text
 - [x] Seite satz-fuer-satz/satzbild: zeigt Hauptsatz, Nebensatz und AcI im Satzbild und die Einrückmethode
 - [x] Komponente Werkbank und Seite satz-fuer-satz/zielsprachengerecht: zeigt Spur 1 und Spur 2 und den Umbau
-- [ ] Seite satz-fuer-satz/pruefen: zeigt die Prüfliste Sinn, Grammatik, Deutsch, Station 2 komplett
+- [x] Seite satz-fuer-satz/pruefen: zeigt die Prüfliste Sinn, Grammatik, Deutsch, Station 2 komplett
 - [ ] Komponente Gliederungsband und Seite nach-dem-uebersetzen/gliedern: zeigt Abschnitte, Überschriften und Wiedergabe am Daedalus-Text
 - [ ] Seite nach-dem-uebersetzen/deuten: zeigt Textbelege und die eigene Deutung mit Musterantwort, Rückblick auf den ganzen Weg
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
