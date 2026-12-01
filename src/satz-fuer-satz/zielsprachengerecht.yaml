@@ -1,0 +1,300 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: In gutes Deutsch übersetzen
+description: "Auf der Übersetzungswerkbank eine wörtliche Übersetzung in gutes Deutsch umbauen: Wortstellung, Artikel, passende Bedeutung."
+competencies: [zielsprachengerecht-uebersetzen]
+scope: |
+  Dritte Seite von Station 2. Auf der Übersetzungswerkbank gibt es zwei Spuren. Spur 1 („wörtlich“) bleibt nah
+  am Latein: Wort für Wort in der lateinischen Reihenfolge; sie zeigt, dass man den Satz verstanden hat. Spur 2
+  („zielsprachengerecht“, gutes Deutsch) baut sie um, ohne den Sinn zu ändern: Im deutschen Hauptsatz steht das
+  Prädikat an zweiter Stelle, im Nebensatz am Ende; das Deutsche braucht oft einen Artikel (der, ein), das Latein
+  hat keinen; ein Wort bekommt die Bedeutung, die im Deutschen passt (portāre bei Menschen: bringen statt tragen);
+  ein Attribut steht vor seinem Nomen (der zornige Herr). Die Nummern auf der Werkbank zeigen, welches lateinische
+  Wort zu welchem deutschen gehört; + markiert ein Wort, das nur das Deutsche braucht. Text: Soldaten bringen
+  Androclus nach Rom zu seinem Herrn; der Herr verurteilt ihn zum Kampf gegen die Tiere; im Circus Maximus
+  warten viele Menschen (frei nach Gellius 5,14). Nicht hier: Übersetzungen prüfen (nächste Seite), fremde
+  Übersetzungen vergleichen (Kapitel 4).
+blocks:
+  - type: section
+    id: einstieg
+    title: Gefangen
+    blocks:
+      - type: text
+        text: |
+          Nach drei Jahren verlässt Androclus die Höhle. Soldaten fangen ihn und bringen ihn nach Rom, zu seinem
+          Herrn. Ein Kind hat einen Satz darüber übersetzt – zweimal.
+
+          Nach dieser Seite kannst du eine wörtliche Übersetzung in gutes Deutsch umbauen. Du brauchst dazu die
+          Konstruktionsmethode: Erst wenn du weißt, wer was tut, kannst du es gut sagen.
+      - type: single-choice
+        id: zielsprachengerecht-einstieg
+        text: "„In circō maximō multī hominēs Androclum spectābant.“ (in circō maximō: im Circus Maximus) Welche Fassung würdest du in einem Buch lesen?"
+        options:
+          - text: "Im Circus Maximus viele Menschen den Androclus anschauten."
+            correct: false
+            info: "Das Prädikat steht hier am Ende, wie im Latein. Wo steht es in einem deutschen Hauptsatz?"
+          - text: "Im Circus Maximus schauten viele Menschen Androclus an."
+            correct: true
+            info: "Das Prädikat schauten steht an zweiter Stelle, so wie man auf Deutsch spricht."
+        explanation: "Beide Fassungen sagen dasselbe. Nur die zweite klingt wie Deutsch."
+  - type: section
+    id: erklaerung
+    title: Zwei Spuren auf der Werkbank
+    blocks:
+      - type: text
+        text: |
+          Auf der **Übersetzungswerkbank** arbeitest du in zwei Spuren. **Spur 1 (wörtlich)** bleibt nah am Latein.
+          Sie zeigt dir, dass du den Satz verstanden hast. **Spur 2 (zielsprachengerecht)** baut daraus gutes
+          Deutsch, ohne den Sinn zu ändern. Die Nummern zeigen, welches lateinische Wort wohin wandert; **+** steht
+          bei einem Wort, das nur das Deutsche braucht.
+      - type: vue-component
+        component: Werkbank
+        props:
+          latein:
+            - { text: Tandem, nr: 1 }
+            - { text: mīlitēs, nr: 2 }
+            - { text: Androclum, nr: 3 }
+            - { text: ad dominum, nr: 4 }
+            - { text: Rōmam, nr: 5 }
+            - { text: portāvērunt, nr: 6 }
+          spuren:
+            - name: "Spur 1: wörtlich"
+              teile:
+                - { text: Endlich, nr: 1 }
+                - { text: Soldaten, nr: 2 }
+                - { text: den Androclus, nr: 3 }
+                - { text: zum Herrn, nr: 4 }
+                - { text: nach Rom, nr: 5 }
+                - { text: trugen, nr: 6 }
+            - name: "Spur 2: gutes Deutsch"
+              teile:
+                - { text: Endlich, nr: 1 }
+                - { text: brachten, nr: 6 }
+                - { text: Soldaten, nr: 2 }
+                - { text: Androclus, nr: 3 }
+                - { text: zu seinem Herrn, nr: 4 }
+                - { text: nach Rom, nr: 5 }
+          pruefliste: []
+          texte:
+            latein: Latein
+            neu: neu im Deutschen
+            pruefliste: Prüfliste
+            ok: passt
+            nichtOk: hakt
+        nojs: |
+          Werkbank zu „Tandem mīlitēs Androclum ad dominum Rōmam portāvērunt.“ Latein: Tandem (1) mīlitēs (2)
+          Androclum (3) ad dominum (4) Rōmam (5) portāvērunt (6). Spur 1, wörtlich: Endlich (1) Soldaten (2) den
+          Androclus (3) zum Herrn (4) nach Rom (5) trugen (6). Spur 2, gutes Deutsch: Endlich (1) brachten (6)
+          Soldaten (2) Androclus (3) zu seinem Herrn (4) nach Rom (5).
+      - type: table
+        caption: Was sich von Spur 1 zu Spur 2 ändert
+        header: [Umbau, Beispiel]
+        rowHeaders: true
+        rows:
+          - [Wortstellung, "Im Hauptsatz steht das Prädikat an zweiter Stelle: Endlich brachten Soldaten …"]
+          - [Bedeutung, "portāre heißt tragen; bei Menschen sagt man auf Deutsch bringen."]
+          - [
+              Artikel und Begleiter,
+              "Latein hat keinen Artikel. Deutsch braucht oft einen oder ein anderes Begleitwort: zu seinem Herrn.",
+            ]
+      - type: vue-component
+        component: Werkbank
+        props:
+          latein:
+            - { text: Dominus, nr: 1 }
+            - { text: īrātus, nr: 2 }
+            - { text: servum, nr: 3 }
+            - { text: ad bēstiās, nr: 4 }
+            - { text: damnāvit, nr: 5 }
+          spuren:
+            - name: "Spur 1: wörtlich"
+              teile:
+                - { text: Herr, nr: 1 }
+                - { text: zorniger, nr: 2 }
+                - { text: Sklaven, nr: 3 }
+                - { text: zu den Tieren, nr: 4 }
+                - { text: verurteilte, nr: 5 }
+            - name: "Spur 2: gutes Deutsch"
+              teile:
+                - { text: Der, nr: 0 }
+                - { text: zornige, nr: 2 }
+                - { text: Herr, nr: 1 }
+                - { text: verurteilte, nr: 5 }
+                - { text: den, nr: 0 }
+                - { text: Sklaven, nr: 3 }
+                - { text: zum Kampf gegen die Tiere, nr: 4 }
+          pruefliste: []
+          texte:
+            latein: Latein
+            neu: neu im Deutschen
+            pruefliste: Prüfliste
+            ok: passt
+            nichtOk: hakt
+        nojs: |
+          Werkbank zu „Dominus īrātus servum ad bēstiās damnāvit.“ Latein: Dominus (1) īrātus (2) servum (3) ad
+          bēstiās (4) damnāvit (5). Spur 1, wörtlich: Herr (1) zorniger (2) Sklaven (3) zu den Tieren (4) verurteilte
+          (5). Spur 2, gutes Deutsch: Der (neu) zornige (2) Herr (1) verurteilte (5) den (neu) Sklaven (3) zum Kampf
+          gegen die Tiere (4).
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Spur 2 darf umstellen, Artikel ergänzen und ein passenderes Wort wählen. Sie darf nichts weglassen und
+              nichts dazuerfinden: Fall, Zahl und Zeit bleiben, wie das Latein sie zeigt.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: tandem
+            source: endlich
+          - target: mīles
+            forms: [mīlitis]
+            gender: m
+            source: der Soldat
+          - target: Rōmam
+            source: nach Rom
+          - target: īrātus, īrāta, īrātum
+            source: zornig
+          - target: bēstia
+            forms: [bēstiae]
+            gender: f
+            source: das (wilde) Tier
+          - target: ad bēstiās damnāre
+            source: zum Kampf gegen die Tiere verurteilen
+          - target: in circō maximō
+            source: im Circus Maximus (Rennbahn in Rom)
+          - target: in circum
+            source: in den Circus
+          - target: homō
+            forms: [hominis]
+            gender: m
+            source: der Mensch
+          - target: multī, multae, multa
+            source: viele
+          - target: spectāre, spectō
+            source: anschauen, zuschauen
+          - target: exspectāre, exspectō
+            source: erwarten, warten auf
+          - target: dūcere, dūcō
+            source: führen
+          - target: ingēns
+            forms: [ingentis]
+            source: riesig
+          - target: timēre, timeō
+            source: sich fürchten, Angst haben
+          - target: vidēre, videō
+            source: sehen
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: zielsprachengerecht-umbau
+        text: Welcher Umbau steckt in jedem Schritt von Spur 1 zu Spur 2?
+        pairs:
+          - left: "„Soldaten den Löwen führten“ → „Soldaten führten den Löwen“"
+            right: Prädikat an die zweite Stelle
+          - left: "„Mensch“ → „ein Mensch“"
+            right: Artikel ergänzt
+          - left: "„er trug die Kinder“ → „er brachte die Kinder“"
+            right: passende Bedeutung gewählt
+          - left: "„Löwe riesiger“ → „ein riesiger Löwe“"
+            right: Attribut vor das Nomen gestellt
+        explanation: "Jeder Umbau macht den Satz deutscher, ohne den Sinn zu ändern."
+      - type: single-choice
+        id: zielsprachengerecht-fassung
+        text: "„Leōnem ingentem mīlitēs in circum dūcēbant.“ Welche Fassung ist gutes Deutsch und hat denselben Sinn?"
+        options:
+          - text: "Ein riesiger Löwe führte die Soldaten in den Circus."
+            correct: false
+            info: "Gutes Deutsch, aber der Sinn stimmt nicht. Welches Wort steht im Akkusativ?"
+          - text: "Den Löwen riesigen Soldaten in den Circus führten."
+            correct: false
+            info: "Das ist noch Spur 1. Wo steht das Prädikat, wo das Attribut?"
+          - text: "Soldaten führten einen riesigen Löwen in den Circus."
+            correct: true
+            info: "Subjekt mīlitēs, Prädikat an zweiter Stelle, Attribut vor dem Nomen."
+        explanation: "Spur 2 klingt wie Deutsch und behält, wer was tut."
+      - type: true-false
+        id: zielsprachengerecht-sinn
+        text: "In Spur 2 darfst du einen Satz anders sagen, auch wenn sich dabei der Sinn etwas ändert – Hauptsache, es klingt gut."
+        answer: false
+        hint: "Spur 2 baut um, damit es deutsch klingt. Was muss dabei gleich bleiben?"
+        explanation: "Fall, Zahl, Zeit und wer was tut bleiben, wie das Latein sie zeigt."
+      - type: language-task
+        id: zielsprachengerecht-spur2
+        languages: { source: de, target: la }
+        direction: to-source
+        task: "Hier steht der lateinische Satz und Spur 1. Schreib Spur 2: gutes Deutsch mit demselben Sinn. Groß- und Kleinschreibung und Satzzeichen zählen nicht."
+        form: { case: ok, punctuation: ok }
+        items:
+          - cue: "Multī hominēs Androclum in circō exspectābant. – Spur 1: Viele Menschen den Androclus im Circus erwarteten."
+            source: "Viele Menschen (erwarteten Androclus im Circus|erwarteten im Circus Androclus|warteten im Circus auf Androclus)."
+            accepted:
+              - Im Circus erwarteten viele Menschen Androclus.
+              - Im Circus warteten viele Menschen auf Androclus.
+              - Viele Menschen warteten auf Androclus im Circus.
+            mistakes:
+              - answer: Viele Menschen Androclus im Circus erwarteten.
+                message: "Im deutschen Hauptsatz steht das Prädikat an zweiter Stelle. Wo steht erwarteten?"
+              - answer: Androclus erwartete viele Menschen im Circus.
+                message: "Androclum ist ein Akkusativ. Wer wartet auf wen?"
+            examples:
+              accepted: ["viele menschen erwarteten androclus im circus"]
+              rejected: ["Viele Menschen den Androclus im Circus erwarteten."]
+          - cue: "Androclus timēbat, quod leōnem ingentem vidēbat. – Spur 1: Androclus fürchtete sich, weil den Löwen riesigen er sah."
+            source: "Androclus (fürchtete sich|hatte Angst), weil er (einen|den) riesigen Löwen sah."
+            mistakes:
+              - answer: Androclus fürchtete sich, weil den riesigen Löwen er sah.
+                message: "Im deutschen Nebensatz steht das Subjekt vorn und das Prädikat am Ende. Wo steht er?"
+              - answer: Androclus fürchtete sich, weil der riesige Löwe ihn sah.
+                message: "leōnem ist ein Akkusativ, das Subjekt steckt in vidēbat. Wer sieht wen?"
+            examples:
+              accepted: ["Androclus hatte Angst, weil er einen riesigen Löwen sah."]
+              rejected: ["Androclus fürchtete sich, weil der riesige Löwe ihn sah."]
+        explanation: "Prädikat im Hauptsatz an die zweite Stelle, im Nebensatz ans Ende; Attribut vor das Nomen; Artikel ergänzen."
+  - type: section
+    id: werkzeugkasten
+    title: Die Werkbank kommt in den Kasten
+    blocks:
+      - type: vue-component
+        component: Uebersetzungsweg
+        props:
+          werkzeuge: { data: werkzeuge }
+          stationen: { data: stationen }
+          bis: 7
+          neu: [7]
+          aktiv: beim
+          texte:
+            station: Station
+            neu: neu
+            hier: Du bist hier
+            leer: noch leer
+            kasten: Werkzeugkasten
+            wann: "Wann hilft es?"
+        nojs: |
+          Der Übersetzungsweg: Station 1 hat vier Werkzeuge. Station 2 „Beim Übersetzen“ (hier bist du) hat „Prädikat
+          zuerst“, „Satzbild und Einrückmethode“ und neu: „Werkbank: erst wörtlich, dann gutes Deutsch“ (wenn die
+          Übersetzung holpert: Spur 1 bleibt nah am Latein, Spur 2 klingt wie Deutsch). Station 3 ist noch leer.
+      - type: single-choice
+        id: zielsprachengerecht-werkzeug
+        text: "Deine Übersetzung lautet: „Die Soldaten den Sklaven zum Herrn brachten.“ Der Sinn stimmt. Was tust du jetzt?"
+        options:
+          - text: "Ich übersetze den Satz noch einmal von links, Wort für Wort."
+            correct: false
+            info: "Wort für Wort von links ergibt wieder Spur 1. Was fehlt noch?"
+          - text: "Ich lasse ihn so: Der Sinn stimmt ja."
+            correct: false
+            info: "Spur 1 zeigt, dass du verstanden hast. Liest sich der Satz schon wie Deutsch?"
+          - text: "Ich baue Spur 2: Das Prädikat brachten kommt an die zweite Stelle."
+            correct: true
+            info: "Die Soldaten brachten den Sklaven zum Herrn: Jetzt ist es gutes Deutsch."
+        explanation: "Die Werkbank hilft, wenn der Sinn stimmt, der Satz aber noch holpert."
+      - type: text
+        text: |
+          Androclus steht im Circus Maximus, und ein riesiger Löwe kommt herein. Auf der nächsten Seite erfährst
+          du, wie die Geschichte ausgeht – und du prüfst Übersetzungen, bevor du sie abgibst.
