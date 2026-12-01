@@ -63,7 +63,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
-- A1: Aufgabe gliedern-grenzen der Seite „Den Text gliedern und wiedergeben“
-- A2: Aufgabe gliedern-signal der Seite „Den Text gliedern und wiedergeben“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A3: Aufgabe deuten-belege der Seite „Den Text deuten“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A4: Aufgabe deuten-zuordnen der Seite „Den Text deuten“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A1: Aufgabe gliedern-signal der Seite „Den Text gliedern und wiedergeben“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A2: Aufgabe gliedern-werkzeug der Seite „Den Text gliedern und wiedergeben“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A3: Aufgabe deuten-musterantwort der Seite „Den Text deuten“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A4: Aufgabe deuten-werkzeug der Seite „Den Text deuten“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

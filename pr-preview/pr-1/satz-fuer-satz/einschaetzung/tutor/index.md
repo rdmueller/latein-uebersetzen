@@ -64,7 +64,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe konstruieren-satzglieder der Seite „Satz für Satz konstruieren“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A2: Aufgabe konstruieren-uebersetzen der Seite „Satz für Satz konstruieren“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A2: Aufgabe konstruieren-reihenfolge der Seite „Satz für Satz konstruieren“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A3: Aufgabe satzbild-bau der Seite „Lange Sätze im Satzbild“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A4: Aufgabe satzbild-aci-frage der Seite „Lange Sätze im Satzbild“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A5: Aufgabe zielsprachengerecht-fassung der Seite „In gutes Deutsch übersetzen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
