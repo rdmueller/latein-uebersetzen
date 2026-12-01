@@ -215,7 +215,9 @@ Abschnitt `werkzeugkasten`. Übungen wie gebaut:
    Satz nach den Regeln unten prüfen.
 4. Seiten nach „Content structure“, Übungen nach „Exercise patterns“; Kapitel in `src/app.yaml`, Seiten in
    `chapter.yaml` eintragen.
-5. `npx vp build`, `npx --no -- lernapps check`, Commit.
+5. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt (jedes
+   Kapitel hat eine; nur Übungen, die ohne ihre Seite verständlich sind).
+6. `npx vp build`, `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
 

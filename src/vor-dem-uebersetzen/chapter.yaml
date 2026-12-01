@@ -4,3 +4,13 @@ summary: >-
   Station 1 des Übersetzungswegs: Textsorte bestimmen, den Text vorerschließen und sinnbetont vorlesen – am Text
   über den Sänger Arion.
 pages: [das-brauchst-du, textsorten, vorerschliessen, vorlesen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /vor-dem-uebersetzen/textsorten/#textsorten-zuordnen
+        - /vor-dem-uebersetzen/textsorten/#textsorten-ganzer-text
+        - /vor-dem-uebersetzen/vorerschliessen/#vorerschliessen-sachfeld
+    - exercises:
+        - /vor-dem-uebersetzen/vorerschliessen/#vorerschliessen-schritte
+        - /vor-dem-uebersetzen/vorlesen/#vorlesen-betonung
+        - /vor-dem-uebersetzen/vorlesen/#vorlesen-pausen

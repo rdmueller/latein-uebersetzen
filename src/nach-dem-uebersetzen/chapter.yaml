@@ -4,3 +4,11 @@ summary: >-
   Station 3 des Übersetzungswegs: den Text in Abschnitte mit Überschriften gliedern, ihn mit eigenen Worten
   wiedergeben und ihn mit Textbelegen deuten – am Text über Daedalus und Ikarus.
 pages: [gliedern, deuten]
+selfAssessment:
+  pages:
+    - exercises:
+        - /nach-dem-uebersetzen/gliedern/#gliedern-grenzen
+        - /nach-dem-uebersetzen/gliedern/#gliedern-signal
+    - exercises:
+        - /nach-dem-uebersetzen/deuten/#deuten-belege
+        - /nach-dem-uebersetzen/deuten/#deuten-zuordnen
