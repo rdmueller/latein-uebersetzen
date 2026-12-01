@@ -321,9 +321,10 @@ Lernende bearbeiten kurze lateinische Lehrtexte auf einem Übersetzungsweg mit d
       "Finding the app".
 - [x] Fill the retrospective.
 - [x] Commit this plan on `main` and push it: the listing check and the review read it there.
-- [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
+- [x] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Eintrag im Fork bereit, Listing-Prüfung bestanden; Listing-PR öffnet der Mensch.
+- [x] If the plan changed since its last push, commit it on `main` and push again.
 
 ### Entry draft
 
@@ -364,7 +365,9 @@ fitness:
 
 commit; Recherche und Plan bestätigt (Checkpoint a), Musterseite freigegeben (b), Veröffentlichen freigegeben (c);
 PR #1 als Squash-Commit 6c6f309 auf `main` gemergt (vom Menschen), Pages-Lauf grün, live unter
-https://rdmueller.github.io/latein-uebersetzen/. Listing-PR in lernapps/apps nicht selbst geöffnet (Auftrag).
+https://rdmueller.github.io/latein-uebersetzen/ (Live-Prüfung bei 360 px: 7 Seiten 200, kein seitliches Scrollen,
+Komponenten geladen, keine Skriptfehler). Katalogeintrag im Fork des Creators, Listing-Prüfung bestanden; den
+Listing-PR öffnet der Mensch.
 
 ### Creator turns after the plan
 
