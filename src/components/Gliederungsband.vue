@@ -34,7 +34,8 @@ const teile = computed(() => band(props.abschnitte));
 
 <style scoped>
 .band {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
   gap: 0.75rem;
   margin: 1rem 0;
   padding: 0;
@@ -43,7 +44,6 @@ const teile = computed(() => band(props.abschnitte));
 }
 
 .band-abschnitt {
-  flex: 1 1 0;
   min-width: 0;
   padding: 0.6rem;
   border: 3px solid var(--page-text);
@@ -87,11 +87,5 @@ const teile = computed(() => band(props.abschnitte));
 
 .band-saetze li {
   margin-bottom: 0.2rem;
-}
-
-@media (max-width: 720px) {
-  .band {
-    flex-direction: column;
-  }
 }
 </style>

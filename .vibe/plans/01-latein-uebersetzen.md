@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -101,6 +101,23 @@ Lernende bearbeiten kurze lateinische Lehrtexte auf einem Übersetzungsweg mit d
 - Draußen: Grammatik (Links auf #529–#536), Stilmittel/Erzählperspektive/Verse (#538), Wörterbuch, lineares Dekodieren, Übersetzungsvergleich (Kap. 4–5), Aufnahme/Vorlesen mit Stimme, Bewertung freier Texte.
 - Wortschatz: nur Formen und Wörter aus #529 Kap. 1–3, #530 Kap. 1, #531 Kap. 1–2, #532 (5-6), #533 Kap. 1; alles andere glossiert. Textsorten: genau die vier der Karte (Erzählung, Dialog, Brief, Rede). Sachfelder: nur, wie #528 sie einführt, an den Texten der App gezeigt.
 - Sprachen: Deutsch; Latein mit Makrons.
+
+### Prüfungen und was behoben wurde
+
+- Musterseite (Fach + Lernender): falsche Merke-Aussage, -t/-nt-Regel gegen eigenes Beispiel, „Zeitwörter“ →
+  „Zeitangaben“, per Wortvergleich lösbare Mehrfachauswahl, absolute Merkmale, unsichtbarer Werkzeugkasten, fehlende
+  Glossen, Wiederholungen.
+- Ganze App, Fachprüfer: Löwe „eilt“ gegen Gellius → geht langsam (lentē ambulāvit); Regel „Fall, Zahl, Zeit bleiben“
+  → „wer was wem tut, Singular/Plural, Gegenwart/Vergangenheit“; Gliederungsplan widersprach den eigenen
+  Signalwörtern → `Grenzen` mit `mindestens`/`vorschlag`, mehrere Gliederungen richtig; Einstieg = Erklärbeispiel
+  auf `satzbild`; absolute Regel zu portāre; mehrdeutiges Matching-Paar; fehlende Übersetzungsvarianten (ganze
+  Sätze in `accepted`); Wortvergleich auf `vorerschliessen`; Glossen auf jeder Seite; Rahmenfiguren entfernt;
+  Deutung: Matching neutral, Beispielantworten ja/nein/teils; Volk schenkt den Löwen; Recap-Regeln ohne „immer“.
+- Ganze App, Lernender: Reihenfolge-Übung passte nicht zur Seite; Arion-Satznummern (Satz 5 = zwei Sätze) → Band mit
+  11 Sätzen und Übersetzung; Daedalus-Text auf `deuten` mit Satznummern; Prädikatsnomen im Satzbild erklärt;
+  Androclus: Grund der Flucht, Weg nach Rom, derselbe Löwe, Kaiser eingeführt; Gliederungsband am Desktop als Raster.
+- Offen gelassen (guess): Kapiteltitel „Bevor ich übersetze / Satz für Satz / Nach dem Übersetzen“ (aus dem Auftrag)
+  weichen von den Stationsnamen ab; Runtime-Texte im Tutor-Panel (Funde an Tooling).
 
 ## Explore
 
@@ -273,10 +290,10 @@ Lernende bearbeiten kurze lateinische Lehrtexte auf einem Übersetzungsweg mit d
 - [x] Seite nach-dem-uebersetzen/deuten: zeigt Textbelege und die eigene Deutung mit Musterantwort, Rückblick auf den ganzen Weg
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
 - [x] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
       fixed.
 
 ## Commit
