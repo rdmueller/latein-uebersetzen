@@ -1,0 +1,273 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sinnbetont vorlesen
+description: "Einen lateinischen Text so vorlesen, dass man Satzgrenzen und Wortgruppen hört – mit Pausen und der richtigen Betonung."
+competencies: [sinnbetont-vorlesen]
+scope: |
+  Letzte Seite von Station 1. Sinnbetont vorlesen heißt: so lesen, dass man hört, wo ein Satz endet und welche
+  Wörter zusammengehören. Am Satzende (Punkt, Fragezeichen, Ausrufezeichen) macht man eine lange Pause, geschrieben
+  ‖. Bei einem Komma und vor wörtlicher Rede macht man eine Pause, meist eine kurze, geschrieben |. Zwischen zwei
+  Wortgruppen darf man eine kurze Pause machen. Nie trennt man eine Wortgruppe: Präposition und Nomen (in mediō
+  marī), Nomen und Attribut (cantor clārus, ultimum carmen), Nomen und Genitiv (pecūniam Arīonis), et oder sed und das, was
+  es anschließt. Jedes Wort betont man nach der Paenultima-Regel; die betonte Silbe steht hier in Großbuchstaben,
+  die Silben sind mit Bindestrichen getrennt (a-RĪ-ōn, pe-CŪ-ni-am). Die Pausen zeigen beim Übersetzen, wo ein Satz
+  mit eigenem Prädikat endet. Text: „Arīōn et delphīnus“ (frei nach Gellius 16,19). Nicht hier: Aufnahmen der
+  eigenen Stimme, Verse und Metrik.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwei Sprecher, ein Satz
+    blocks:
+      - type: text
+        text: |
+          Zwei Kinder lesen einen Satz aus Arions Geschichte laut vor. Jede senkrechte Linie | ist eine kurze Pause,
+          ‖ eine lange Pause am Satzende.
+
+          Nach dieser Seite kannst du einen lateinischen Text so vorlesen, dass man hört, wo Sätze enden und welche
+          Wörter zusammengehören. Du brauchst dazu die Paenultima-Regel und den Text von der Seite davor.
+      - type: single-choice
+        id: vorlesen-einstieg
+        text: "Bei welcher Fassung versteht ein Zuhörer den Satz leichter?"
+        options:
+          - text: "Sed in | mediō marī nautae | pecūniam | Arīonis cupiēbant. ‖"
+            correct: false
+            info: "Hier trennt eine Pause in von mediō marī und pecūniam von Arīonis. Was gehört jeweils zusammen?"
+          - text: "Sed in mediō marī | nautae | pecūniam Arīonis cupiēbant. ‖"
+            correct: true
+            info: "Die Pausen liegen zwischen Wortgruppen: wo? – wer? – was wollten sie?"
+        explanation: "Wer an den Grenzen der Wortgruppen Pause macht, zeigt dem Zuhörer, welche Wörter zusammengehören."
+  - type: section
+    id: erklaerung
+    title: Pausen zeigen, was zusammengehört
+    blocks:
+      - type: text
+        text: |
+          **Sinnbetont vorlesen** heißt: so lesen, dass man den Aufbau hört. Dafür setzt du zwei Arten von Pausen:
+      - type: table
+        caption: Pausen beim Vorlesen
+        header: [Zeichen, Wo du es setzt]
+        rowHeaders: true
+        rows:
+          - ["‖ lange Pause", "am Satzende: nach Punkt, Fragezeichen, Ausrufezeichen"]
+          - ["| Pause", "bei einem Komma und vor wörtlicher Rede (meist kurz); zwischen zwei Wortgruppen erlaubt"]
+          - [
+              "keine Pause",
+              "in einer Wortgruppe: Präposition + Nomen (in Italiā), Nomen + Attribut (cantor clārus), Nomen + Genitiv, et oder sed + was folgt",
+            ]
+      - type: text
+        text: |
+          Dazu betonst du jedes Wort nach der Paenultima-Regel. Hier steht die betonte Silbe in Großbuchstaben, die
+          Silben sind mit Bindestrichen getrennt.
+      - type: example
+        title: Die ersten zwei Sätze, zum Vorlesen gesetzt
+        blocks:
+          - type: text
+            text: |
+              a-RĪ-ōn | CAN-tor CLĀ-rus E-rat. ‖ DI-ū | in i-TA-li-ā can-TĀ-bat | et MUL-tam pe-CŪ-ni-am
+              com-pa-RĀ-vit. ‖
+
+              (Arion war ein berühmter Sänger. Lange sang er in Italien und erwarb viel Geld.)
+          - type: text
+            text: |
+              Legende: ‖ lange Pause, | kurze Pause, GROSS betonte Silbe. Die Pause vor et ist erlaubt, weil dort
+              ein neuer Teil des Satzes beginnt.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Eine Pause nach jedem Wort hilft nicht: Dann hört niemand, was zusammengehört. Die lange Pause ‖ zeigt
+              dir auch beim Übersetzen, wo ein Satz mit eigenem Prädikat endet.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: timēre, timeō, timuī
+            source: sich fürchten
+          - target: sed
+            source: aber
+          - target: ōrāre, ōrō, ōrāvī
+            source: bitten
+          - target: ultimus, ultima, ultimum
+            source: der letzte
+          - target: carmen
+            forms: [carminis]
+            gender: n
+            source: das Lied
+          - target: cantāre, cantō, cantāvī
+            source: singen
+          - target: cupere, cupiō, cupīvī
+            source: wünschen, wollen
+          - target: tacēre, taceō, tacuī
+            source: schweigen
+          - target: dēsilīre, dēsiliō, dēsiluī
+            source: hinabspringen
+          - target: subitō
+            source: plötzlich
+          - target: delphīnus
+            forms: [delphīnī]
+            gender: m
+            source: der Delfin
+          - target: appārēre, appāreō, appāruī
+            source: erscheinen, auftauchen
+          - target: lītus
+            forms: [lītoris]
+            gender: n
+            source: der Strand, die Küste
+          - target: portāre, portō, portāvī
+            source: tragen
+          - target: posteā
+            source: später
+          - target: rēx
+            forms: [rēgis]
+            gender: m
+            source: der König
+          - target: omnia
+            source: alles
+          - target: narrāre, narrō, narrāvī
+            source: erzählen
+          - target: puella
+            forms: [puellae]
+            gender: f
+            source: das Mädchen
+          - target: parvus, parva, parvum
+            source: klein
+          - target: epistula
+            forms: [epistulae]
+            gender: f
+            source: der Brief
+          - target: dare, dō
+            source: geben
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: vorlesen-betonung
+        text: "Das Wort dēsiluit (er sprang hinab) hat vier Silben: dē-si-lu-it. Wie betonst du es?"
+        options:
+          - text: "dē-SI-lu-it"
+            correct: true
+            info: "Die Paenultima lu ist kurz, also betonst du die drittletzte Silbe si."
+          - text: "DĒ-si-lu-it"
+            correct: false
+            info: "Die Paenultima-Regel schaut nur auf die vorletzte Silbe. Welche ist das, und ist sie lang?"
+          - text: "dē-si-LU-it"
+            correct: false
+            info: "Betont wird die Paenultima nur, wenn sie lang ist. Hat lu einen Strich oder zwei Konsonanten danach?"
+        explanation: "Ist die vorletzte Silbe kurz, wandert die Betonung eine Silbe nach vorn."
+      - type: true-false
+        id: vorlesen-praeposition
+        text: "Zwischen einer Präposition und ihrem Nomen, etwa in und lītore, machst du beim Vorlesen eine kurze Pause."
+        answer: false
+        hint: "Eine Präposition und ihr Nomen beantworten zusammen eine Frage. Kann in allein sagen, wo etwas ist?"
+        explanation: "in lītore (am Strand) ist eine Wortgruppe. Wer dazwischen Pause macht, zerschneidet sie."
+      - type: vue-component
+        id: vorlesen-pausen
+        component: Grenzen
+        props:
+          aufgaben:
+            - teile: ["Arīōn", "timuit,", "sed", "nautās", "ōrāvit:", "„Ultimum", "carmen", "cantāre", "cupiō.“"]
+              plan: "o1-ox-o-"
+            - teile: ["Nautae", "tacuērunt,", "et", "Arīōn", "cantāvit.", "Tum", "in", "mare", "dēsiluit."]
+              plan: "o1-o2o-o"
+            - teile:
+                [
+                  "Subitō",
+                  "delphīnus",
+                  "appāruit",
+                  "et",
+                  "Arīonem",
+                  "ad",
+                  "lītus",
+                  "portāvit.",
+                  "Posteā",
+                  "Arīōn",
+                  "rēgī",
+                  "Periandrō",
+                  "omnia",
+                  "narrāvit.",
+                ]
+              plan: "ooo-o-o2oo-oo"
+          stufen: 2
+          anleitung: "Tippe auf die Lücken und setze die Pausen: einmal tippen | (kurz), zweimal ‖ (lang am Satzende), dreimal wieder keine. Setze nur Pausen, die nötig sind."
+          meldungen:
+            getrennt: "Präposition und Nomen, Nomen und Attribut, et oder sed und was folgt bleiben ohne Pause zusammen. Wo hast du eine Wortgruppe zerschnitten?"
+            fehlt: "Bei einem Komma und vor wörtlicher Rede machst du eine Pause. Hast du an jedem Komma und Doppelpunkt eine gesetzt?"
+            ende: "Am Satzende machst du eine lange Pause ‖. Wo steht in der Mitte ein Punkt?"
+            stufe: "Die lange Pause ‖ gehört ans Satzende. Steht dort, wo du sie gesetzt hast, ein Punkt?"
+          texte:
+            luecke: "Lücke nach „{wort}“: {stand}"
+            keine: keine Pause
+            kurz: kurze Pause
+            lang: lange Pause
+            gesetzt: "{n} Pausen gesetzt"
+          untereinander: false
+        examples:
+          accepted:
+            - { answer: [0, 1, 0, 0, 1, 0, 0, 0], seed: 1 }
+            - { answer: [1, 1, 0, 1, 2, 0, 1, 0], seed: 1 }
+            - { answer: [0, 1, 0, 0, 2, 0, 0, 0], seed: 2 }
+          rejected:
+            - { answer: [0, 1, 1, 0, 1, 0, 0, 0], seed: 1 }
+            - { answer: [0, 1, 0, 0, 1, 0, 0, 0], seed: 2 }
+            - { answer: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], seed: 3 }
+      - type: single-choice
+        id: vorlesen-fassung
+        text: "Ein neuer Satz: Nauta in lītore puellae parvae epistulam dat. (Der Seemann gibt am Strand dem kleinen Mädchen einen Brief.) Welche Fassung ist sinnbetont gesetzt?"
+        options:
+          - text: "Nauta in | lītore puellae | parvae epistulam dat. ‖"
+            correct: false
+            info: "Hier trennt eine Pause in von lītore und puellae von parvae. Welche Wörter beantworten zusammen eine Frage?"
+          - text: "Nauta | in | lītore | puellae | parvae | epistulam | dat. ‖"
+            correct: false
+            info: "Eine Pause nach jedem Wort zeigt keine Wortgruppen. Was gehört hier zusammen?"
+          - text: "Nauta | in lītore | puellae parvae | epistulam dat. ‖"
+            correct: true
+            info: "Die Pausen trennen wer? – wo? – wem? – was tut er?"
+        explanation: "Jede Wortgruppe bleibt zusammen; die Pausen liegen an ihren Grenzen."
+  - type: section
+    id: werkzeugkasten
+    title: Station 1 ist komplett
+    blocks:
+      - type: vue-component
+        component: Uebersetzungsweg
+        props:
+          werkzeuge: { data: werkzeuge }
+          stationen: { data: stationen }
+          bis: 4
+          neu: [4]
+          aktiv: vor
+          texte:
+            station: Station
+            neu: neu
+            hier: Du bist hier
+            leer: noch leer
+            kasten: Werkzeugkasten
+            wann: "Wann hilft es?"
+        nojs: |
+          Der Übersetzungsweg: Station 1 „Vor dem Übersetzen“ (hier bist du) hat jetzt vier Werkzeuge: „Textsorte
+          bestimmen“, „Überschrift, Bild und Namen lesen“, „Sachfeld sammeln“ und neu: „Sinnbetont vorlesen“ (vor dem
+          Übersetzen: Die Pausen zeigen dir, wo Sätze und Wortgruppen enden). Station 2 und 3 sind noch leer.
+      - type: single-choice
+        id: vorlesen-werkzeug
+        text: "Du liest vor: „… cantāvit. ‖ Tum in mare dēsiluit.“ Wobei hilft dir die lange Pause, wenn du gleich übersetzt?"
+        options:
+          - text: "Sie zeigt, welches Wort betont wird."
+            correct: false
+            info: "Die Betonung zeigt die Paenultima-Regel. Was zeigt eine Pause?"
+          - text: "Sie zeigt, wo ein Satz endet und ein neuer mit eigenem Prädikat beginnt."
+            correct: true
+            info: "Nach der langen Pause beginnt ein neuer Satz; sein Prädikat ist dēsiluit."
+          - text: "Sie zeigt, welches Wort das Subjekt ist."
+            correct: false
+            info: "Das Subjekt findest du mit der Frage „Wer oder was?“. Was trennt eine lange Pause?"
+        explanation: "Die Pausen gliedern den Text schon vor dem Übersetzen in Sätze und Wortgruppen."
+      - type: text
+        text: |
+          Rückblick auf Kapitel 1: Bevor du übersetzt, bestimmst du die Textsorte, liest Überschrift, Bild und Namen,
+          sammelst ein Sachfeld und liest den Text sinnbetont vor. In Kapitel 2 bist du an Station 2: Du übersetzt
+          Satz für Satz – mit einer neuen Geschichte über einen Sklaven und einen Löwen.
