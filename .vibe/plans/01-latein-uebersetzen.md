@@ -371,10 +371,10 @@ Listing-PR öffnet der Mensch.
 
 ### Creator turns after the plan
 
-5 Nachrichten nach der Bestätigung des Plans: (1) Musterseite freigegeben, Aussprache v bleibt wie in den
-Schwester-Apps; (2) Veröffentlichen freigegeben, zwei Kleinigkeiten für den Plan-PR (Rule 7, Kapiteltitel);
-(3) Copilot-Befund: Tausch in der Selbsteinschätzung noch in PR #1. Dazu kamen vor dem Plan die Antworten zu
-Recherche und Satzbild-Auszug (Checkpoint a).
+4 Nachrichten nach der Bestätigung des Plans: (1) Checkpoint (b), Musterseite freigegeben, Aussprache v bleibt wie
+in den Schwester-Apps; (2) Checkpoint (c), Veröffentlichen freigegeben, Rule 7 und Kapiteltitel für den Plan-PR;
+(3) Copilot-Befund zu PR #1: Tausch in der Selbsteinschätzung noch in PR #1; (4) nach dem Merge: Pages-Lauf,
+Live-Prüfung bei 360 px, Plan-PR, Antwort zum Checkpoint „list“.
 
 ### Where I had to guess
 
