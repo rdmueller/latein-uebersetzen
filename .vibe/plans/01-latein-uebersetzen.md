@@ -265,7 +265,7 @@ Lernende bearbeiten kurze lateinische Lehrtexte auf einem Übersetzungsweg mit d
       Creator: Creator · Checkpoint (b): Musterseite freigegeben. Die anderen Seiten dürfen diesem Muster folgen. v bleibt wie in den Schwester-Apps: v wie w (in Wasser). Position der richtigen Option über die App verteilen, Fundstellen von Kap. 2 und 3 in gemeinfreier Ausgabe prüfen, Gliederungsband und Deutung ohne einzig richtige Musterantwort.
 - [x] Seite vor-dem-uebersetzen/vorerschliessen mit eigenem SVG-Bild zu Arion: zeigt Überschrift, Bild, Namen, Sachfeld und Vermutung
 - [x] Komponente Grenzen (Übung) mit Logik und Tests und Seite vor-dem-uebersetzen/vorlesen: zeigt Pausen und Betonung, Station 1 komplett
-- [ ] Recap satz-fuer-satz/das-brauchst-du, Komponente Satzbild aus #532 mit rollen.yaml und Seite satz-fuer-satz/konstruieren: zeigt die Konstruktionsmethode am Androclus-Text
+- [x] Recap satz-fuer-satz/das-brauchst-du, Komponente Satzbild aus #532 mit rollen.yaml und Seite satz-fuer-satz/konstruieren: zeigt die Konstruktionsmethode am Androclus-Text
 - [ ] Seite satz-fuer-satz/satzbild: zeigt Hauptsatz, Nebensatz und AcI im Satzbild und die Einrückmethode
 - [ ] Komponente Werkbank und Seite satz-fuer-satz/zielsprachengerecht: zeigt Spur 1 und Spur 2 und den Umbau
 - [ ] Seite satz-fuer-satz/pruefen: zeigt die Prüfliste Sinn, Grammatik, Deutsch, Station 2 komplett

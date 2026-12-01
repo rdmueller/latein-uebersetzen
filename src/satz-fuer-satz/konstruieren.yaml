@@ -1,0 +1,256 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Satz für Satz konstruieren
+description: "Die Konstruktionsmethode: erst das Prädikat suchen, dann das Subjekt, dann die übrigen Satzglieder – und daraus die Übersetzung bauen."
+competencies: [satz-konstruieren]
+scope: |
+  Erste Seite von Station 2. Im Lateinischen ist die Wortstellung frei; wer Wort für Wort von links übersetzt,
+  vertauscht leicht Subjekt und Objekt. Die Konstruktionsmethode fragt in fester Reihenfolge: 1. das Prädikat
+  suchen (die Verbform mit Personalendung); 2. das Subjekt mit „Wer oder was?“ suchen (ein Nominativ, der in der
+  Zahl passt, oder es steckt in der Endung des Prädikats); 3. die Ergänzungen, die das Prädikat braucht (Objekte:
+  „Wen oder was?“, „Wem?“); 4. adverbiale Bestimmungen (Wo? Wann? Wie? Warum?) und Attribute (Was für ein …?). Im
+  Satzbild ist das Prädikat der Kern, an dem die Bausteine mit ihrer Frage andocken; ein Attribut hängt an seinem
+  Baustein. Erst dann setzt man die Übersetzung zusammen. Text: Androclus und der Löwe, frei nach Gellius,
+  Noctes Atticae 5,14: Androclus, Sklave in der Provinz Africa, fürchtet seinen Herrn, flieht und versteckt sich in
+  einer Höhle; dort erscheint ein großer Löwe mit verletzter Pfote. Nicht hier: lange Sätze mit Nebensatz oder AcI
+  (nächste Seite), gutes Deutsch (übernächste Seite).
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Sklave auf der Flucht
+    blocks:
+      - type: text
+        text: |
+          Kapitel 2 erzählt von Androclus. Er war Sklave eines römischen Statthalters in der Provinz Africa, im
+          Norden Afrikas. Der Römer Gellius hat seine Geschichte aufgeschrieben; die lateinischen Sätze hier sind
+          frei danach geschrieben. Ein Kind übersetzt den ersten Satz Wort für Wort von links.
+
+          Nach dieser Seite kannst du einen Satz mit der Konstruktionsmethode übersetzen: erst das Prädikat, dann das
+          Subjekt, dann die übrigen Satzglieder. Du brauchst dazu die Fälle und die Objekte aus der Wiederholung.
+      - type: single-choice
+        id: konstruieren-einstieg
+        text: "Der Satz heißt „Dominum Androclus timēbat.“ (dominus: der Herr). Das Kind schreibt: „Den Herrn Androclus fürchtete.“ Wer fürchtet hier wen?"
+        options:
+          - text: Der Herr fürchtet Androclus.
+            correct: false
+            info: "dominum hat die Akkusativ-Endung -um. Steht so das Subjekt oder ein Objekt?"
+          - text: Man kann es nicht entscheiden.
+            correct: false
+            info: "Die Wortstellung entscheidet im Lateinischen nicht. Was zeigen die Endungen?"
+          - text: Androclus fürchtet den Herrn.
+            correct: true
+            info: "Androclus ist der Nominativ und damit das Subjekt; dominum ist der Akkusativ: Wen fürchtete er?"
+        explanation: "Das erste Wort ist nicht immer das Subjekt. Die Endungen zeigen, wer was tut."
+  - type: section
+    id: erklaerung
+    title: Erst das Prädikat, dann die Fragen
+    blocks:
+      - type: text
+        text: |
+          Androclus versteckt sich in einer Höhle. Da kommt ein Löwe. So gehst du beim nächsten Satz vor, mit der
+          **Konstruktionsmethode**: Du fragst in fester Reihenfolge.
+      - type: example
+        title: "Leō pedem aegrum Androclō mōnstrāvit."
+        blocks:
+          - type: text
+            text: |
+              1. **Prädikat suchen:** die Verbform mit Personalendung. mōnstrāvit – er, sie, es zeigte.
+              2. **Subjekt suchen:** Wer oder was zeigte? Ein Nominativ im Singular: leō, der Löwe. Steht kein
+                 passendes Wort da, steckt das Subjekt in der Endung.
+              3. **Ergänzungen suchen:** Was braucht mōnstrāre? Wen oder was? pedem (Akk.), die Pfote. Wem?
+                 Androclō (Dat.), dem Androclus.
+              4. **Den Rest zuordnen:** aegrum passt in Fall, Zahl und Geschlecht zu pedem. Was für eine Pfote? Eine
+                 verletzte. Es ist ein Attribut.
+      - type: vue-component
+        component: Satzbild
+        props:
+          rollen: { data: rollen }
+          satz:
+            - { text: Leō, rolle: subjekt }
+            - { text: pedem, rolle: akkobjekt }
+            - { text: aegrum, rolle: attribut, an: [1] }
+            - { text: Androclō, rolle: datobjekt }
+            - { text: mōnstrāvit, rolle: praedikat }
+          deutsch: Der Löwe zeigte Androclus die verletzte Pfote.
+          texte:
+            kern: "Kern:"
+            deutsch: "Deutsch:"
+            legende: Legende
+            nebensatz: Nebensatz
+        nojs: |
+          Satzbild zu „Leō pedem aegrum Androclō mōnstrāvit.“ (Der Löwe zeigte Androclus die verletzte Pfote.): Kern
+          ist das Prädikat mōnstrāvit (rot, doppelt unterstrichen). Am Kern docken an: das Subjekt leō (blau,
+          einfach; Wer oder was?), das Akkusativobjekt pedem (grün, gestrichelt; Wen oder was?) und das Dativobjekt
+          Androclō (türkis, gepunktet; Wem?). An pedem hängt das Attribut aegrum (violett, gewellt; Was für ein …?).
+      - type: text
+        text: |
+          Im **Satzbild** siehst du dasselbe: Das Prädikat ist der **Kern**, an dem die **Bausteine** mit ihrer
+          Frage **andocken**. Das Attribut hängt an seinem Baustein. Jede Farbe hat auch eine eigene Linie, die
+          Legende steht darunter. Erst wenn alle Bausteine ihren Platz haben, schreibst du die Übersetzung.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Fang nie beim ersten Wort an, sondern beim Prädikat. Das erste Wort kann ein Objekt sein, und das
+              Subjekt kann ganz fehlen, weil es in der Endung steckt.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: Androclus
+            forms: [Androclī]
+            gender: m
+            source: Androclus (ein Sklave)
+          - target: dominus
+            forms: [dominī]
+            gender: m
+            source: der Herr
+          - target: timēre, timeō, timuī
+            source: fürchten
+          - target: leō
+            forms: [leōnis]
+            gender: m
+            source: der Löwe
+          - target: pēs
+            forms: [pedis]
+            gender: m
+            source: der Fuß, beim Tier die Pfote
+          - target: aeger, aegra, aegrum
+            source: krank, verletzt
+          - target: mōnstrāre, mōnstrō, mōnstrāvī
+            source: zeigen
+          - target: itaque
+            source: deshalb
+          - target: spēlunca
+            forms: [spēluncae]
+            gender: f
+            source: die Höhle
+          - target: properāre, properō, properāvī
+            source: eilen
+          - target: subitō
+            source: plötzlich
+          - target: ingēns
+            forms: [ingentis]
+            source: riesig, sehr groß
+          - target: appārēre, appāreō, appāruī
+            source: erscheinen, auftauchen
+          - target: nōn iam
+            source: nicht mehr
+          - target: cibus
+            forms: [cibī]
+            gender: m
+            source: das Futter, das Essen
+          - target: portāre, portō, portāvī
+            source: tragen, bringen
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: ordering
+        id: konstruieren-reihenfolge
+        text: Bring die Schritte der Konstruktionsmethode in die richtige Reihenfolge.
+        items:
+          - Das Prädikat suchen
+          - "Das Subjekt suchen: Wer oder was?"
+          - "Die Ergänzungen suchen: Wen oder was? Wem?"
+          - Adverbiale Bestimmungen und Attribute zuordnen
+        explanation: "Das Prädikat ist der Kern. Erst wenn du es kennst, kannst du nach den anderen Satzgliedern fragen."
+      - type: single-choice
+        id: konstruieren-subjekt
+        text: "„Itaque in spēluncam properāvit.“ Wo steckt das Subjekt?"
+        options:
+          - text: "In in spēluncam"
+            correct: false
+            info: "spēluncam ist ein Akkusativ nach in: Wohin eilte er? Steht ein Subjekt im Akkusativ?"
+          - text: "In itaque"
+            correct: false
+            info: "itaque heißt deshalb und verbindet den Satz mit dem davor. Kann es auf „Wer oder was?“ antworten?"
+          - text: "In der Endung -t von properāvit"
+            correct: true
+            info: "Kein Nominativ steht da: Die Endung -t heißt er, sie, es. Gemeint ist Androclus."
+        explanation: "Steht kein passender Nominativ im Satz, steckt das Subjekt in der Personalendung des Prädikats."
+      - type: matching
+        id: konstruieren-satzglieder
+        text: "Ordne jedem Wort aus „Subitō leō ingēns appāruit.“ sein Satzglied zu."
+        pairs:
+          - left: appāruit
+            right: Prädikat
+          - left: leō
+            right: Subjekt
+          - left: ingēns
+            right: Attribut
+          - left: subitō
+            right: adverbiale Bestimmung
+        explanation: "appāruit ist der Kern. Wer erschien? leō. Was für ein Löwe? ingēns. Wie oder wann? subitō."
+      - type: language-task
+        id: konstruieren-uebersetzen
+        languages: { source: de, target: la }
+        direction: to-source
+        task: "Übersetze mit der Konstruktionsmethode: erst das Prädikat, dann das Subjekt, dann die Objekte. Groß- und Kleinschreibung und Satzzeichen zählen nicht."
+        form: { case: ok, punctuation: ok }
+        items:
+          - target: "Leōnem Androclus nōn iam timuit."
+            source: "Androclus (fürchtete den Löwen nicht mehr|hatte keine Angst mehr vor dem Löwen|hat den Löwen nicht mehr gefürchtet)."
+            accepted:
+              - Den Löwen fürchtete Androclus nicht mehr.
+              - Androclus hatte vor dem Löwen keine Angst mehr.
+            mistakes:
+              - answer: Der Löwe fürchtete Androclus nicht mehr.
+                message: "leōnem hat die Akkusativ-Endung -em. Wer fürchtet hier wen?"
+              - answer: Androclus fürchtete den Löwen nicht.
+                message: "nōn iam heißt mehr als nur nicht. Was sagt iam dazu?"
+            examples:
+              accepted: ["androclus fürchtete den löwen nicht mehr", "Androclus hat den Löwen nicht mehr gefürchtet."]
+              rejected: ["Der Löwe fürchtete Androclus nicht mehr."]
+          - target: "Cibum leō Androclō portābat."
+            source: "Der Löwe (brachte|trug) (dem |)Androclus (Futter|Essen|Nahrung)."
+            accepted:
+              - Der Löwe brachte Androclus immer Futter.
+              - Der Löwe brachte Futter zu Androclus.
+            mistakes:
+              - answer: Androclus brachte dem Löwen Futter.
+                message: "Androclō hat die Dativ-Endung -ō. Wer bringt hier wem etwas?"
+              - answer: Das Futter brachte den Löwen zu Androclus.
+                message: "cibum hat die Akkusativ-Endung -um. Wer oder was bringt etwas?"
+            examples:
+              accepted: ["Der Löwe trug dem Androclus Essen.", "Der Löwe brachte Androclus Nahrung"]
+              rejected: ["Androclus brachte dem Löwen Futter."]
+        explanation: "Prädikat zuerst: timuit (er fürchtete), portābat (er brachte). Subjekt: Androclus, leō. Objekte: leōnem (wen?), cibum (was?), Androclō (wem?)."
+  - type: section
+    id: werkzeugkasten
+    title: Das erste Werkzeug für Station 2
+    blocks:
+      - type: vue-component
+        component: Uebersetzungsweg
+        props:
+          werkzeuge: { data: werkzeuge }
+          stationen: { data: stationen }
+          bis: 5
+          neu: [5]
+          aktiv: beim
+          texte:
+            station: Station
+            neu: neu
+            hier: Du bist hier
+            leer: noch leer
+            kasten: Werkzeugkasten
+            wann: "Wann hilft es?"
+        nojs: |
+          Der Übersetzungsweg: Station 1 „Vor dem Übersetzen“ hat vier Werkzeuge (Textsorte bestimmen; Überschrift,
+          Bild und Namen lesen; Sachfeld sammeln; sinnbetont vorlesen). Station 2 „Beim Übersetzen“ (hier bist du)
+          hat neu: „Prädikat zuerst“ (bei jedem Satz: Erst das Prädikat suchen, dann nach Subjekt, Objekten und dem
+          Rest fragen). Station 3 ist noch leer.
+      - type: true-false
+        id: konstruieren-werkzeug
+        text: "Ein Satz beginnt mit einem Akkusativ, etwa Mīlitem … (den Soldaten …). Dann ist dieser Akkusativ das Subjekt, weil er vorne steht."
+        answer: false
+        hint: "Das Subjekt steht im Nominativ. Womit fängst du bei der Konstruktionsmethode an?"
+        explanation: "Mit dem Werkzeug „Prädikat zuerst“ suchst du erst die Verbform, dann den Nominativ. Ein Akkusativ vorne ist ein Objekt."
+      - type: text
+        text: |
+          Androclus und der Löwe sind sich begegnet. Auf der nächsten Seite werden die Sätze länger: mit einem
+          Nebensatz und einem Satz im Satz. Dafür brauchst du das ganze Satzbild.

@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Satz für Satz
+summary: >-
+  Station 2 des Übersetzungswegs: zuerst das Prädikat suchen, lange Sätze im Satzbild gliedern, erst wörtlich und
+  dann in gutem Deutsch übersetzen und die Übersetzung prüfen – am Text über Androclus und den Löwen.
+pages: [das-brauchst-du, konstruieren]
