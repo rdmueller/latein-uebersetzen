@@ -7,8 +7,8 @@ pages: [gliedern, deuten]
 selfAssessment:
   pages:
     - exercises:
-        - /nach-dem-uebersetzen/gliedern/#gliedern-grenzen
         - /nach-dem-uebersetzen/gliedern/#gliedern-signal
+        - /nach-dem-uebersetzen/gliedern/#gliedern-werkzeug
     - exercises:
-        - /nach-dem-uebersetzen/deuten/#deuten-belege
-        - /nach-dem-uebersetzen/deuten/#deuten-zuordnen
+        - /nach-dem-uebersetzen/deuten/#deuten-musterantwort
+        - /nach-dem-uebersetzen/deuten/#deuten-werkzeug

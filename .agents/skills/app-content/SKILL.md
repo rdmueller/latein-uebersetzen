@@ -242,3 +242,5 @@ Abschnitt `werkzeugkasten`. Übungen wie gebaut:
 - Die Werkzeug-Übung wechselt zwischen single-choice und matching.
 - Mehrere vertretbare Gliederungen in `Grenzen` mit `mindestens` statt einer Pflichtgrenze an fester Stelle.
 - In `accepted` keine `(a|b)`-Varianten: Sie werden dort nicht aufgelöst; jede Variante als ganzer Satz.
+- Aufgaben der Selbsteinschätzung müssen ohne Wortblock und Textübersetzung ihrer Seite lösbar sein (Copilot-Review
+  PR #1: gliedern-grenzen, deuten-belege, deuten-zuordnen, konstruieren-uebersetzen ersetzt).

@@ -8,7 +8,7 @@ selfAssessment:
   pages:
     - exercises:
         - /satz-fuer-satz/konstruieren/#konstruieren-satzglieder
-        - /satz-fuer-satz/konstruieren/#konstruieren-uebersetzen
+        - /satz-fuer-satz/konstruieren/#konstruieren-reihenfolge
         - /satz-fuer-satz/satzbild/#satzbild-bau
     - exercises:
         - /satz-fuer-satz/satzbild/#satzbild-aci-frage

@@ -310,9 +310,10 @@ Lernende bearbeiten kurze lateinische Lehrtexte auf einem Übersetzungsweg mit d
       decisions" why the app has none. Commit.
 - [x] (skipped: Repo, main, gh-pages und work vom Orchestrator angelegt; Pages-Einstellung über den Proxy nicht lesbar) Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
-- [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
+      Creator: Creator · Checkpoint (c): Ja, darf online. PR #1 geht an den Menschen zum Squash-Merge. Entry-Entwurf passt. Nach dem Merge im Plan-PR: Rule learned 7 genauer fassen (Präsens mit Zeitangabe für Zukunft gilt als Variante), Kapiteltitel aus dem Auftrag lassen und im Guide die Zuordnung zu den Stationen nennen.
 - [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
       the run of `Pages` watched to its end.
 - [ ] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
