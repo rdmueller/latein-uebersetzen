@@ -269,7 +269,7 @@ Lernende bearbeiten kurze lateinische Lehrtexte auf einem Übersetzungsweg mit d
 - [x] Seite satz-fuer-satz/satzbild: zeigt Hauptsatz, Nebensatz und AcI im Satzbild und die Einrückmethode
 - [x] Komponente Werkbank und Seite satz-fuer-satz/zielsprachengerecht: zeigt Spur 1 und Spur 2 und den Umbau
 - [x] Seite satz-fuer-satz/pruefen: zeigt die Prüfliste Sinn, Grammatik, Deutsch, Station 2 komplett
-- [ ] Komponente Gliederungsband und Seite nach-dem-uebersetzen/gliedern: zeigt Abschnitte, Überschriften und Wiedergabe am Daedalus-Text
+- [x] Komponente Gliederungsband und Seite nach-dem-uebersetzen/gliedern: zeigt Abschnitte, Überschriften und Wiedergabe am Daedalus-Text
 - [ ] Seite nach-dem-uebersetzen/deuten: zeigt Textbelege und die eigene Deutung mit Musterantwort, Rückblick auf den ganzen Weg
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).

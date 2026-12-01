@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Nach dem Übersetzen
+summary: >-
+  Station 3 des Übersetzungswegs: den Text in Abschnitte mit Überschriften gliedern, ihn mit eigenen Worten
+  wiedergeben und ihn mit Textbelegen deuten – am Text über Daedalus und Ikarus.
+pages: [gliedern]
