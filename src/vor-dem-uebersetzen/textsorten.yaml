@@ -1,0 +1,309 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Textsorten erkennen
+description: "Erzählung, Dialog, Brief und Rede an ihrer Form erkennen – das erste Werkzeug vor dem Übersetzen."
+competencies: [textsorten-erkennen]
+scope: |
+  Erste Seite des Übersetzungswegs. Der Weg hat drei Stationen (vor dem Übersetzen, beim Übersetzen, nach dem
+  Übersetzen); jede hat einen Werkzeugkasten, der Seite für Seite wächst. Das erste Werkzeug von Station 1 ist,
+  die Textsorte zu bestimmen. Die Karte nennt vier: Erzählung (ein Erzähler berichtet, was geschah, und spricht
+  meist niemanden an; Verben meist in der 3. Person -t/-nt, oft im Imperfekt oder Perfekt; Zeitangaben wie ōlim,
+  tum, subitō), Dialog (zwei oder mehr Personen sprechen abwechselnd, oft mit dem Namen vor jedem Redebeitrag, oft
+  Fragen und Antworten, 1. und 2. Person), Brief (am Anfang Absender und Empfänger mit salūtem dīcit „grüßt“, in
+  dieser Grußformel schreibt der Absender über sich in der 3. Person; danach ich und du; am Ende valē „leb wohl“),
+  Rede (meist spricht eine Person lange zu einer Gruppe: Anrede an viele wie Nautae!, ihr-Formen auf -tis, oft
+  Befehle auf -te, will die Zuhörer zu etwas bringen). Entscheidend ist die Form, nicht das Thema. Ein einzelner
+  Ausruf in einer Erzählung macht sie nicht zur Rede. Die Beispiele sind kurze Stücke zur Geschichte von Arion
+  (frei nach Gellius 16,19); Dialog, Brief, Rede und die Stücke der Übungen sind dazu erfunden. Nicht hier: Fabel
+  und andere Textsorten, Übersetzen der Stücke als Aufgabe.
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Sänger will zurück nach Korinth
+    blocks:
+      - type: text
+        text: |
+          Kapitel 1 handelt vom Sänger Arion, der vor mehr als 2500 Jahren lebte. Er war ein Freund des Königs
+          Periander von Korinth und wollte nach einer langen Reise dorthin zurück. Zwei antike Schriftsteller, der
+          Grieche Herodot und der Römer Gellius, haben seine Geschichte aufgeschrieben; die lateinischen Stücke hier
+          sind frei danach geschrieben.
+
+          Nach dieser Seite erkennst du an der Form, ob ein Text eine Erzählung, ein Dialog, ein Brief oder eine Rede
+          ist. Du brauchst dazu die Personalendungen, die du schon kennst.
+      - type: single-choice
+        id: textsorten-einstieg
+        text: "Ein Text beginnt so: „Periandrus Arīonī salūtem dīcit.“ (salūtem: Gruß; dīcit: er sagt) Was für ein Text folgt?"
+        options:
+          - text: "Eine Erzählung: Jemand berichtet, wie Periander Arion trifft."
+            correct: false
+            info: "Eine Erzählung beginnt nicht mit zwei Namen und einer festen Grußformel. Wo schreibt man zuerst, von wem an wen?"
+          - text: "Ein Brief: Periander schreibt an Arion."
+            correct: true
+            info: "So beginnt ein lateinischer Brief: Absender, Empfänger, salūtem dīcit."
+          - text: "Eine Rede: Periander spricht zu vielen Zuhörern."
+            correct: false
+            info: "In einer Rede spricht jemand viele Zuhörer an. Wie viele Personen nennt dieser Satz?"
+        explanation: "Die Form verrät die Textsorte, bevor du weiterliest."
+      - type: text
+        text: |
+          Mit dieser Aufgabe warst du schon an Station 1 des **Übersetzungswegs**: Du hast dir den Text angesehen,
+          bevor du ihn übersetzt. Einen Text zu übersetzen ist wie eine Wanderung mit drei Stationen. An jeder
+          steht ein **Werkzeugkasten**, noch leer; auf jeder Seite kommt ein Werkzeug dazu. Anders als beim Wandern
+          darfst du zurückgehen, wenn etwas nicht passt.
+      - type: vue-component
+        component: Uebersetzungsweg
+        props:
+          werkzeuge: { data: werkzeuge }
+          stationen: { data: stationen }
+          bis: 0
+          neu: []
+          aktiv: vor
+          texte:
+            station: Station
+            neu: neu
+            hier: Du bist hier
+            leer: noch leer
+            kasten: Werkzeugkasten
+            wann: "Wann hilft es?"
+        nojs: |
+          Der Übersetzungsweg mit drei Stationen: Station 1 „Vor dem Übersetzen“ (hier bist du), Station 2 „Beim
+          Übersetzen“, Station 3 „Nach dem Übersetzen“. Die Werkzeugkästen aller drei Stationen sind noch leer.
+  - type: section
+    id: erklaerung
+    title: Die Form verrät die Textsorte
+    blocks:
+      - type: text
+        text: |
+          Das erste Werkzeug von Station 1: Bestimme die **Textsorte**. Sie verrät dir, wer spricht und zu wem,
+          noch bevor du einen Satz übersetzt. Achte auf die Form, nicht auf das Thema.
+      - type: table
+        caption: Vier Textsorten und ihre Merkmale
+        header: [Textsorte, Woran du sie erkennst]
+        rowHeaders: true
+        rows:
+          - [
+              Erzählung,
+              "Ein Erzähler berichtet, was geschah, und spricht meist niemanden an. Verben meist auf -t oder -nt, oft im Imperfekt oder Perfekt. Zeitangaben wie ōlim (einst), tum (dann), subitō (plötzlich).",
+            ]
+          - [
+              Dialog,
+              "Zwei oder mehr Personen sprechen abwechselnd, oft mit dem Namen vor jedem Redebeitrag. Oft Fragen und Antworten, ich und du (z. B. -ō oder -m, -s).",
+            ]
+          - [
+              Brief,
+              "Am Anfang Absender und Empfänger mit salūtem dīcit (grüßt). In dieser Grußformel schreibt der Absender über sich in der 3. Person. Danach sagt er ich und du, am Ende valē (leb wohl).",
+            ]
+          - [
+              Rede,
+              "Meist spricht eine Person lange zu einer Gruppe: Anrede an viele (Nautae!), ihr-Formen auf -tis, oft Befehle auf -te. Sie will die Zuhörer zu etwas bringen.",
+            ]
+      # reading-text
+      - type: example
+        title: Vier Stücke zu Arion
+        blocks:
+          - type: text
+            text: |
+              **Erzählung:** Ōlim Arīōn in Italiā cantābat. Multam pecūniam habēbat. Tum ad rēgem Periandrum
+              nāvigāre cupīvit. (Einst sang Arion in Italien. Er hatte viel Geld. Dann wollte er zu König Periander
+              segeln.)
+
+              **Dialog** (erfunden): NAUTA: Quid in cistā portās, Arīōn? – ARĪŌN: Pecūniam portō. – NAUTA: Dā nōbīs
+              pecūniam! (Seemann: Was hast du in der Kiste, Arion? – Arion: Geld. – Seemann: Gib uns das Geld!)
+
+              **Brief** (erfunden): Arīōn Periandrō salūtem dīcit. In Italiā sum, saepe cantō et multam pecūniam
+              habeō. Nunc ad tē nāvigāre cupiō. Valē! (Arion grüßt Periander. Ich bin in Italien, singe oft und habe
+              viel Geld. Jetzt will ich zu dir segeln. Leb wohl!)
+
+              **Rede** (erfunden): Nautae! Audīte mē! Pecūniam meam vōbīs dō. Servāte vītam meam! (Seeleute! Hört
+              mich an! Ich gebe euch mein Geld. Lasst mich am Leben!)
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Alle vier Stücke handeln von Arion und Geld: Das Thema verrät die Textsorte nicht, die Form schon.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: salūtem dīcere
+            source: grüßen (im Brief)
+          - target: valē! valēte!
+            source: leb wohl! lebt wohl!
+          - target: audīre, audiō
+            source: hören
+          - target: cupere, cupiō, cupīvī
+            source: wünschen, wollen
+          - target: cista
+            forms: [cistae]
+            gender: f
+            source: die Kiste
+          - target: frāter
+            forms: [frātris]
+            gender: m
+            source: der Bruder
+          - target: nunc
+            source: jetzt
+          - target: cūr?
+            source: warum?
+          - target: sine
+            source: ohne (mit Ablativ)
+          - target: Arīōn
+            forms: [Arīonis]
+            gender: m
+            source: Arion (ein Sänger)
+          - target: Periandrus
+            forms: [Periandrī]
+            gender: m
+            source: Periander (König von Korinth)
+          - target: delphīnus
+            forms: [delphīnī]
+            gender: m
+            source: der Delfin
+          - target: Sicilia
+            forms: [Siciliae]
+            gender: f
+            source: Sizilien
+          - target: diū
+            source: lange
+          - target: tum
+            source: dann
+          - target: ubi?
+            source: wo?
+          - target: nāvis
+            forms: [nāvis]
+            gender: f
+            source: das Schiff
+          - target: nāvigāre, nāvigō
+            source: segeln
+          - target: cantāre, cantō
+            source: singen
+          - target: magnus, magna, magnum
+            source: groß
+          - target: laetus, laeta, laetum
+            source: froh
+          - target: eum
+            source: ihn (Akkusativ von is)
+          - target: hodiē
+            source: heute
+          - target: ventus
+            forms: [ventī]
+            gender: m
+            source: der Wind
+          - target: timēre, timeō
+            source: fürchten, sich fürchten
+          - target: spectāre, spectō
+            source: anschauen
+          - target: vidēre, videō
+            source: sehen
+          - target: venīre, veniō
+            source: kommen
+          - target: clāmāre, clāmō, clāmāvī
+            source: rufen
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Die Stücke in den Übungen sind zur Geschichte von Arion erfunden.
+      - type: matching
+        id: textsorten-zuordnen
+        text: Ordne jedem Stück seine Textsorte zu.
+        pairs:
+          - left: "Nautae diū nāvigābant. Tum ventus magnus erat. Nautae timēbant."
+            right: Erzählung
+          - left: "RĒX: Ubi est Arīōn? – NAUTA: In Italiā est. – RĒX: Cūr sine Arīone venītis?"
+            right: Dialog
+          - left: "Arīōn frātrī salūtem dīcit. Hodiē in Siciliā sum et laetus sum. Valē!"
+            right: Brief
+          - left: "Amīcī! Spectāte mare! Delphīnum vidētis!"
+            right: Rede
+        explanation: "Bericht, Sprecherwechsel, Grußformel, Anrede an viele: Jede Form zeigt eine Textsorte."
+      - type: true-false
+        id: textsorten-thema
+        text: "Kommen in einem Text ein Schiff und Seeleute vor, ist er immer eine Erzählung."
+        answer: false
+        hint: "Die Textsorte zeigt sich an der Form. Können Seeleute auch miteinander sprechen oder einen Brief schreiben?"
+        explanation: "Über Seeleute kann man erzählen, sprechen, schreiben oder reden."
+      - type: multiple-choice
+        id: textsorten-rede
+        text: Welche Merkmale passen zu einer Rede? Wähle alle passenden.
+        options:
+          - text: "Der Text beginnt mit ōlim und berichtet, was geschah."
+            correct: false
+            info: "Ein Bericht mit Zeitangaben spricht niemanden an. Zu wem spricht eine Rede?"
+          - text: "Im Text stehen Befehle an mehrere, etwa auf -te."
+            correct: true
+            info: "Mit Befehlen wie spectāte! will der Sprecher die Gruppe zu etwas bringen."
+          - text: "Vor jedem Redebeitrag steht ein anderer Name."
+            correct: false
+            info: "Wechselnde Namen zeigen wechselnde Sprecher. Wie viele sprechen in einer Rede?"
+          - text: "Im Text stehen zwei Namen und salūtem dīcit am Anfang."
+            correct: false
+            info: "Diese Formel steht am Anfang einer bestimmten Textsorte. Welche wird geschrieben statt gesprochen?"
+          - text: "Der Text spricht eine Gruppe an, zum Beispiel mit Formen auf -tis."
+            correct: true
+            info: "Formen auf -tis heißen ihr: Der Sprecher wendet sich an viele."
+        explanation: "Meist spricht eine Person, eine Gruppe hört zu."
+      - type: single-choice
+        id: textsorten-ganzer-text
+        text: "Lies das Stück: „Arīōn in nāve cantābat. Nautae eum spectābant. Tum Arīōn clāmāvit: ‚Valēte!‘“ Welche Textsorte ist das Stück als Ganzes?"
+        options:
+          - text: Eine Rede
+            correct: false
+            info: "Ein kurzer Ausruf macht noch keine Rede. Was tun die anderen Sätze?"
+          - text: Ein Brief
+            correct: false
+            info: "valēte kann am Ende eines Briefs stehen. Wo sind hier Absender, Empfänger und salūtem dīcit?"
+          - text: Eine Erzählung
+            correct: true
+            info: "cantābat, spectābant und clāmāvit berichten, was geschah."
+        explanation: "Verben auf -t und -nt und die Zeitangabe tum zeigen eine Erzählung."
+  - type: section
+    id: werkzeugkasten
+    title: Ein Werkzeug für Station 1
+    blocks:
+      - type: vue-component
+        component: Uebersetzungsweg
+        props:
+          werkzeuge: { data: werkzeuge }
+          stationen: { data: stationen }
+          bis: 1
+          neu: [1]
+          aktiv: vor
+          texte:
+            station: Station
+            neu: neu
+            hier: Du bist hier
+            leer: noch leer
+            kasten: Werkzeugkasten
+            wann: "Wann hilft es?"
+        nojs: |
+          Der Übersetzungsweg: Station 1 „Vor dem Übersetzen“ (hier bist du) hat jetzt ein Werkzeug, neu:
+          „Textsorte bestimmen“. Wann hilft es? Gleich am Anfang, noch vor dem ersten Satz: Du weißt, welche Formen du
+          erwarten kannst, etwa ich und du im Dialog. Die Werkzeugkästen von Station 2 und 3 sind noch leer.
+      - type: text
+        text: |
+          Jetzt liegt das erste Werkzeug im Kasten von Station 1. Ein neues Werkzeug hat einen gestrichelten Rahmen
+          und einen Stern; auf den nächsten Seiten steht es ohne Stern im Kasten.
+      - type: single-choice
+        id: textsorten-werkzeug
+        text: "Ein neuer Text hat vor jedem Redebeitrag einen Namen in Großbuchstaben, zuerst MĀRCUS, dann QUĪNTUS, dann wieder MĀRCUS. Was erwartest du, bevor du übersetzt?"
+        options:
+          - text: "Am Anfang die Namen von Absender und Empfänger und am Ende valē."
+            correct: false
+            info: "Absender und Empfänger stehen einmal am Anfang. Wie oft wechseln hier die Namen?"
+          - text: "Viele Befehle an eine große Gruppe von Zuhörern."
+            correct: false
+            info: "Befehle an viele gehören zu einer Rede, in der meist einer lange spricht. Wie viele sprechen hier?"
+          - text: "Fragen und Antworten, oft mit Formen für ich und du."
+            correct: true
+            info: "Wechselnde Sprecher reden miteinander: Das ist ein Dialog."
+        explanation: "Die Textsorte sagt dir vorab, welche Formen kommen."
+      - type: text
+        text: |
+          Auf der nächsten Seite bekommst du die ganze Geschichte von Arion – aber zuerst nur einzelne
+          Wörter daraus, dann Überschrift, Bild und Namen. Was wird wohl auf dem Schiff passieren?

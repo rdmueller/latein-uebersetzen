@@ -1,0 +1,279 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Vor dem Übersetzen erschließen
+description: "Aus Überschrift, Bild, Namen und Sachfeld eine Vermutung über den Inhalt aufstellen und sie am Text prüfen."
+competencies: [text-vorerschliessen]
+scope: |
+  Zweite Seite von Station 1. Bevor man übersetzt, sammelt man Hinweise auf den Inhalt: die Überschrift, ein Bild,
+  die Namen und ein Sachfeld (Wörter, oft verschiedener Wortarten, die zu einem Thema gehören). Daraus stellt man
+  eine Vermutung auf, worum es geht. Die Vermutung ist keine Übersetzung: Beim Übersetzen prüft man sie Satz für
+  Satz und ändert sie, wenn der Text etwas anderes sagt. Text der Seite: „Arīōn et delphīnus“, frei nach Gellius,
+  Noctes Atticae 16,19: Arion verdient in Italien viel Geld und will mit Seeleuten nach Korinth segeln; mitten auf
+  dem Meer wollen die Seeleute sein Geld und befehlen ihm, ins Meer zu springen; er darf ein letztes Lied singen,
+  springt, und ein Delfin trägt ihn an die Küste; später erzählt er König Periander alles. Sachfeld Meer und Schiff:
+  nauta, mare, lītus, nāvigāre, delphīnus. Werkzeuge: Überschrift, Bild und Namen lesen; Sachfeld sammeln. Nicht
+  hier: den Text Satz für Satz übersetzen (Kapitel 2).
+blocks:
+  - type: section
+    id: einstieg
+    title: Sechs Wörter aus Arions Geschichte
+    blocks:
+      - type: text
+        text: |
+          Arion will mit einem Schiff nach Korinth zurück. Was ihm unterwegs passiert, steht in einem lateinischen
+          Text. Bevor du ihn liest, bekommst du nur sechs Wörter daraus.
+
+          Nach dieser Seite kannst du vor dem Übersetzen aus Überschrift, Bild, Namen und Sachfeld vermuten, worum
+          es in einem Text geht. Auf der Seite davor hast du die Textsorte bestimmt; das hier sind die nächsten
+          Werkzeuge von Station 1.
+      - type: single-choice
+        id: vorerschliessen-einstieg
+        text: "Die Wörter sind: nautae, mare, nāvigāre, lītus, carmen (Lied), cantāre (singen). Wo spielt die Geschichte wohl vor allem?"
+        options:
+          - text: Auf einem Schiff auf dem Meer
+            correct: true
+            info: "nautae (Seeleute), mare (Meer), nāvigāre (segeln) und lītus (Küste) gehören zu einem Thema."
+          - text: Auf dem Marktplatz einer Stadt
+            correct: false
+            info: "Zum Marktplatz würden Wörter wie forum oder mercātor passen. Welches Thema haben die meisten der sechs Wörter?"
+          - text: In einem Wald an Land
+            correct: false
+            info: "Zum Wald würden Wörter wie silva passen. Was machen nautae, und wo?"
+        explanation: "Vier der sechs Wörter gehören zum Sachfeld Meer und Schiff. Die zwei übrigen (carmen: Lied, cantāre: singen) sagen dir, dass jemand singt."
+  - type: section
+    id: erklaerung
+    title: Erst Hinweise sammeln, dann vermuten
+    blocks:
+      - type: text
+        text: |
+          Die Wörter haben dir schon etwas verraten, bevor du einen Satz übersetzt hast. Noch mehr verraten die
+          Überschrift, ein Bild und die Namen. Daraus stellst du eine **Vermutung** auf: Worum geht es? Wer kommt
+          vor? Was könnte passieren?
+      - type: figure
+        image: images/arion-schiff.svg
+        alt: "Ein Mann mit einer Leier steht hinten auf einem Segelschiff. Zwei Seeleute stehen vorne. Im Wasser neben dem Schiff springt ein Delfin."
+        caption: "Bild zum Text „Arīōn et delphīnus“. Wer steht wo, und wer ist im Wasser?"
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: table
+        caption: "Hinweise zum Text „Arīōn et delphīnus“"
+        header: [Hinweis, Was er verrät]
+        rowHeaders: true
+        rows:
+          - [Überschrift, "Arīōn et delphīnus: Ein Delfin spielt neben Arion eine Hauptrolle."]
+          - [Bild, "Arion ist Musiker (Leier) und auf einem Schiff mit Seeleuten. Ein Delfin ist nah am Schiff."]
+          - [Namen und Personen, "Arīōn, Periandrus (ein König), nautae: Wer handelt?"]
+          - [Sachfeld, "nautae, mare, nāvigāre, lītus: Die Geschichte spielt auf dem Meer."]
+      - type: text
+        text: |
+          Eine mögliche Vermutung: „Arion fährt mit Seeleuten über das Meer. Dabei hat er etwas mit einem Delfin zu
+          tun.“ Mehr als das weißt du noch nicht.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Eine Vermutung ist keine Übersetzung. Beim Übersetzen prüfst du sie Satz für Satz. Sagt der Text etwas
+              anderes, änderst du sie – das ist kein Fehler, sondern der Weg.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: cantor
+            forms: [cantōris]
+            gender: m
+            source: der Sänger
+          - target: clārus, clāra, clārum
+            source: berühmt
+          - target: comparāre, comparō, comparāvī
+            source: erwerben
+          - target: Corinthum
+            source: nach Korinth
+          - target: in mediō marī
+            source: mitten auf dem Meer
+          - target: dēsilīre, dēsiliō, dēsiluī
+            source: hinabspringen
+          - target: ōrāre, ōrō, ōrāvī
+            source: bitten
+          - target: ultimus, ultima, ultimum
+            source: der letzte
+          - target: carmen
+            forms: [carminis]
+            gender: n
+            source: das Lied
+          - target: tacēre, taceō, tacuī
+            source: schweigen
+          - target: appārēre, appāreō, appāruī
+            source: erscheinen, auftauchen
+          - target: lītus
+            forms: [lītoris]
+            gender: n
+            source: der Strand, die Küste
+          - target: portāre, portō, portāvī
+            source: tragen
+          - target: posteā
+            source: später
+          - target: omnia
+            source: alles
+          - target: narrāre, narrō, narrāvī
+            source: erzählen
+          - target: delphīnus
+            forms: [delphīnī]
+            gender: m
+            source: der Delfin
+          - target: cupere, cupiō, cupīvī
+            source: wünschen, wollen
+          - target: timēre, timeō, timuī
+            source: fürchten, sich fürchten
+          - target: clāmāre, clāmō, clāmāvī
+            source: rufen, schreien
+          - target: dare, dō
+            source: geben
+          - target: cantāre, cantō, cantāvī
+            source: singen
+          - target: rēx
+            forms: [rēgis]
+            gender: m
+            source: der König
+          - target: sed
+            source: aber
+          - target: subitō
+            source: plötzlich
+          - target: diū
+            source: lange
+          - target: tum
+            source: dann, da
+          - target: pecūnia
+            forms: [pecūniae]
+            gender: f
+            source: das Geld
+          - target: nōbīs
+            source: uns
+          - target: forum
+            forms: [forī]
+            gender: n
+            source: der Marktplatz
+          - target: mercātor
+            forms: [mercātōris]
+            gender: m
+            source: der Händler
+          - target: silva
+            forms: [silvae]
+            gender: f
+            source: der Wald
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: multiple-choice
+        id: vorerschliessen-sachfeld
+        text: "Diese Wörter stehen im Text. Welche gehören zum Sachfeld Meer und Schiff? Wähle alle passenden."
+        options:
+          - text: "delphīnus (Delfin)"
+            correct: true
+            info: "Ein Delfin lebt im Meer."
+          - text: "rēx (König)"
+            correct: false
+            info: "Ein König gehört zu einem anderen Thema. Wo herrscht ein König?"
+          - text: "lītus (Küste)"
+            correct: true
+            info: "Die Küste ist dort, wo das Meer an das Land stößt."
+          - text: "pecūnia (Geld)"
+            correct: false
+            info: "Geld ist wichtig für die Geschichte, gehört aber zu einem anderen Sachfeld. Hat Geld mit dem Meer zu tun?"
+          - text: "nāvigāre (segeln)"
+            correct: true
+            info: "Segeln tut man mit einem Schiff auf dem Wasser."
+          - text: "cantor (Sänger)"
+            correct: false
+            info: "Ein Sänger gehört zum Sachfeld Musik. Gehört Singen zum Thema Meer und Schiff?"
+        explanation: "Ein Sachfeld kann verschiedene Wortarten haben: Nomen wie delphīnus und lītus, Verben wie nāvigāre."
+      - type: matching
+        id: vorerschliessen-hinweise
+        text: Ordne jedem Hinweis die Vermutung zu, die er stützt.
+        pairs:
+          - left: "Im Bild hält ein Mann eine Leier."
+            right: Arion tritt als Sänger auf.
+          - left: "Im Text stehen oft pecūnia und cupere."
+            right: Jemand ist gierig.
+          - left: "Unter den Namen steht Periandrus."
+            right: Ein Herrscher spielt mit.
+          - left: "Die Überschrift heißt Arīōn et delphīnus."
+            right: Ein Tier aus dem Meer ist für Arion wichtig.
+        explanation: "Jeder Hinweis stützt eine Vermutung. Zusammen ergeben sie ein erstes Bild der Geschichte."
+      - type: ordering
+        id: vorerschliessen-schritte
+        text: In welcher Reihenfolge arbeitest du mit einer Vermutung? Bring die Schritte in die richtige Reihenfolge.
+        items:
+          - "Hinweise sammeln: Wörter, Überschrift, Bild, Namen"
+          - Eine Vermutung aufstellen
+          - Den Text Satz für Satz übersetzen
+          - Die Vermutung prüfen und, wenn nötig, ändern
+        explanation: "Erst sammelst du Hinweise, dann vermutest du. Geprüft wird beim Übersetzen, Satz für Satz."
+      # reading-text
+      - type: single-choice
+        id: vorerschliessen-pruefen
+        text: Lies jetzt den Text. Welche Vermutung bestätigt er?
+        material:
+          - type: text
+            text: |
+              **Arīōn et delphīnus** (frei nach Gellius, Noctes Atticae 16,19)
+
+              Arīōn cantor clārus erat. Diū in Italiā cantābat et multam pecūniam comparāvit. Tum cum nautīs
+              Corinthum nāvigāre cupīvit. Sed in mediō marī nautae pecūniam Arīonis cupiēbant. „Dā nōbīs
+              pecūniam!“, clāmāvērunt. „Tum dēsilī in mare!“ Arīōn timuit, sed nautās ōrāvit: „Ultimum carmen
+              cantāre cupiō.“ Nautae tacuērunt, et Arīōn cantāvit. Tum in mare dēsiluit. Subitō delphīnus appāruit
+              et Arīonem ad lītus portāvit. Posteā Arīōn rēgī Periandrō omnia narrāvit.
+        options:
+          - text: Arion kauft sich in Italien ein eigenes Schiff.
+            correct: false
+            info: "Arion fährt cum nautīs, mit Seeleuten. Wem gehört dann das Schiff wohl?"
+          - text: Die Seeleute wollen Arions Geld haben.
+            correct: true
+            info: "nautae pecūniam Arīonis cupiēbant: Die Seeleute wollten Arions Geld."
+          - text: König Periander fährt mit auf dem Schiff.
+            correct: false
+            info: "Periander kommt erst im letzten Satz vor. Wann erfährt er von allem?"
+        explanation: "Die Vermutung aus dem Sachfeld Geld (pecūnia; dazu cupere) stimmt. Der Delfin rettet Arion – auch das hatten Überschrift und Bild angedeutet."
+  - type: section
+    id: werkzeugkasten
+    title: Zwei Werkzeuge für Station 1
+    blocks:
+      - type: vue-component
+        component: Uebersetzungsweg
+        props:
+          werkzeuge: { data: werkzeuge }
+          stationen: { data: stationen }
+          bis: 3
+          neu: [2, 3]
+          aktiv: vor
+          texte:
+            station: Station
+            neu: neu
+            hier: Du bist hier
+            leer: noch leer
+            kasten: Werkzeugkasten
+            wann: "Wann hilft es?"
+        nojs: |
+          Der Übersetzungsweg: Station 1 „Vor dem Übersetzen“ (hier bist du) hat jetzt drei Werkzeuge: „Textsorte
+          bestimmen“, neu: „Überschrift, Bild und Namen lesen“ (bevor du den ersten Satz übersetzt: Daraus stellst
+          du eine Vermutung auf, worum es geht) und neu: „Sachfeld sammeln“ (wenn viele Wörter zu einem Thema
+          gehören: Sie verraten, wo die Geschichte spielt und worum es geht). Station 2 und 3 sind noch leer.
+      - type: matching
+        id: vorerschliessen-werkzeug
+        text: Welches Werkzeug von Station 1 hilft dir hier? Ordne zu.
+        pairs:
+          - left: "Ein Text hat kein Bild, aber viele Wörter wie mīles (Soldat), pugnāre (kämpfen) und hostis (Feind)."
+            right: Sachfeld sammeln
+          - left: "Über einem Text steht ein Titel, darunter ein Bild von einem Wolf und zwei Kindern."
+            right: Überschrift, Bild und Namen lesen
+          - left: "Ein Text beginnt mit zwei Namen und salūtem dīcit."
+            right: Textsorte bestimmen
+        explanation: "Jedes Werkzeug passt zu einem anderen Hinweis. Zusammen geben sie dir eine Vermutung, bevor du übersetzt."
+      - type: text
+        text: |
+          Jetzt weißt du, worum es geht. Auf der nächsten Seite liest du den Text laut – so, dass man hört, wo ein
+          Satz endet und welche Wörter zusammengehören.

@@ -1,0 +1,61 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Wiederholung für Kapitel 2: Akkusativ- und Dativobjekt, Hauptsatz und Nebensatz, der AcI."
+recap: [latein/objekte, latein/hauptsatz-und-nebensatz, latein/aci-gleichzeitig]
+scope: |
+  Wiederholung von drei Dingen aus den Apps „Sätze bauen und zerlegen“ und „Satz im Satz: der AcI“, die Kapitel 2
+  voraussetzt. Das Akkusativobjekt antwortet auf „Wen oder was?“ (Endungen -am, -um, bei Maskulina und Feminina der 3. Deklination -em im Singular), das
+  Dativobjekt auf „Wem?“ (-ae, -ō, -ī). Ein Hauptsatz kann allein stehen; ein Nebensatz wird von einer
+  Subjunktion wie quod (weil) oder postquam (nachdem) eingeleitet, meist am Anfang, und hat ein eigenes Prädikat; Konjunktionen wie et, sed, nam
+  verbinden gleichrangige Teile. Ein AcI (Akkusativ mit Infinitiv) steht nach Verben des Sagens, Meinens, Wissens
+  und Wahrnehmens; er dockt wie ein Akkusativobjekt an; der Subjektsakkusativ wird im dass-Satz zum Subjekt, der
+  Prädikatsinfinitiv zum Prädikat. Nicht hier: neue Regeln, Übungen.
+blocks:
+  - type: section
+    id: objekte
+    title: Akkusativ- und Dativobjekt
+    blocks:
+      - type: text
+        text: |
+          Kannst du das schon? **Ich kann Akkusativ- und Dativobjekte erkennen und übersetzen.** Du brauchst es auf
+          allen Seiten dieses Kapitels.
+
+          Das **Akkusativobjekt** antwortet auf „Wen oder was?“, das **Dativobjekt** auf „Wem?“. Beide findest du
+          mit einer Frage an das Prädikat.
+      - type: table
+        caption: Endungen der Objekte im Singular
+        header: [Akkusativ, Dativ]
+        rows:
+          - ["a-Deklination: -am", "a-Deklination: -ae"]
+          - ["o-Deklination: -um", "o-Deklination: -ō"]
+          - ["3. Deklination (m., f.): -em", "3. Deklination: -ī"]
+      - type: text
+        text: |
+          Mehr dazu: [Sätze bauen und zerlegen, Akkusativ- und Dativobjekt](https://rdmueller.github.io/latein-saetze/praedikat/objekte/).
+  - type: section
+    id: nebensatz
+    title: Hauptsatz und Nebensatz
+    blocks:
+      - type: text
+        text: |
+          Weißt du das noch? **Ich kann Hauptsätze und Nebensätze an Konjunktionen und Subjunktionen
+          unterscheiden.** Du brauchst es auf der Seite „Lange Sätze im Satzbild“.
+
+          Ein **Hauptsatz** kann allein stehen. Ein **Nebensatz** wird von einer Subjunktion (einem
+          unterordnenden Bindewort) wie quod (weil) oder postquam (nachdem) eingeleitet, die meist am Anfang steht,
+          und hat ein eigenes Prädikat. Eine
+          Konjunktion (ein beiordnendes Bindewort) wie et (und), sed (aber) oder nam (denn) verbindet gleichrangige
+          Teile. Mehr dazu: [Sätze bauen und zerlegen, Hauptsatz und Nebensatz](https://rdmueller.github.io/latein-saetze/satz-im-satz/hauptsatz-und-nebensatz/).
+  - type: section
+    id: aci
+    title: Der AcI
+    blocks:
+      - type: text
+        text: |
+          Und das? **Ich kann einen AcI nach Verben des Sagens, Denkens und Wahrnehmens erkennen und mit
+          einem dass-Satz übersetzen.** Auch das kommt bei den langen Sätzen vor.
+
+          Ein **AcI** (Akkusativ mit Infinitiv) ist ein Satz im Satz. Er steht nach Verben wie vidēre (sehen),
+          audīre (hören) oder dīcere (sagen) und dockt wie ein Akkusativobjekt an. Der **Subjektsakkusativ** wird im
+          dass-Satz zum Subjekt, der **Prädikatsinfinitiv** zum Prädikat. Beispiel: Nauta puellam cantāre audit. –
+          Der Seemann hört, dass das Mädchen singt. Mehr dazu: [Satz im Satz: der AcI](https://rdmueller.github.io/latein-satz-im-satz/aci/satz-im-satz/).

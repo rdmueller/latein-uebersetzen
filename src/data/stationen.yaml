@@ -1,0 +1,10 @@
+# Die drei Stationen des Übersetzungswegs, in ihrer Reihenfolge.
+- id: vor
+  nr: 1
+  name: Vor dem Übersetzen
+- id: beim
+  nr: 2
+  name: Beim Übersetzen
+- id: nach
+  nr: 3
+  name: Nach dem Übersetzen

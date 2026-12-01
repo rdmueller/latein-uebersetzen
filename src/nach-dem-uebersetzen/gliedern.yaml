@@ -1,0 +1,374 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Den Text gliedern und wiedergeben
+description: "Einen übersetzten Text im Gliederungsband in Abschnitte mit Überschriften teilen und seinen Inhalt mit eigenen Worten wiedergeben."
+competencies: [text-gliedern]
+scope: |
+  Erste Seite von Station 3. Nach dem Übersetzen teilt man den Text in Abschnitte. Ein neuer Abschnitt beginnt,
+  wo sich etwas ändert: der Ort, die Zeit (Signalwörter wie tum, mox, subitō, tandem, posteā), die handelnde
+  Person oder die Art des Textes (Erzählung oder wörtliche Rede). Jeder Abschnitt bekommt eine kurze Überschrift,
+  die sagt, was darin geschieht. Das Gliederungsband zeigt die Sätze mit ihren Nummern und die Abschnitte mit
+  Buchstabe, Überschrift und Signal. Oft sind mehrere Gliederungen vertretbar, wenn man sie mit Signalen im Text
+  begründen kann. Wiedergeben heißt: den Inhalt mit eigenen Worten in wenigen Sätzen sagen, nicht Satz für Satz
+  übersetzen. Erklärt am Text über Arion (Kapitel 1), geübt am Text „Daedalus et Īcarus“ (frei nach Ovid,
+  Metamorphosen 8,183–235): Daedalus lebt mit seinem Sohn Ikarus auf Kreta und will in seine Heimat; König Minos
+  beherrscht Land und Meer, nicht aber den Himmel; Daedalus baut Flügel aus Federn und Wachs und warnt Ikarus,
+  ihm zu folgen und nicht zur Sonne zu fliegen; Ikarus fliegt aus Freude am Fliegen zur Sonne, das Wachs wird
+  weich, er stürzt ins Meer; Daedalus ruft ihn, sieht die Federn auf den Wellen, begräbt ihn und liebt seine Kunst
+  nicht mehr. Nicht hier: Deutung und Stellungnahme (nächste Seite).
+blocks:
+  - type: section
+    id: einstieg
+    title: Wo die Gefahr beginnt
+    blocks:
+      - type: text
+        text: |
+          Kapitel 3 ist Station 3: Der Text ist übersetzt. Jetzt fragst du, wie er gebaut ist. Du beginnst mit einer
+          Geschichte, die du kennst: Arion aus Kapitel 1. Die Sätze sind hier nummeriert; jeder Punkt, jedes
+          Ausrufezeichen beendet einen Satz.
+
+          Nach dieser Seite kannst du einen Text in Abschnitte mit Überschriften gliedern und seinen Inhalt mit
+          eigenen Worten wiedergeben. Du brauchst dazu Zeitangaben wie tum und subitō, die du schon kennst.
+      - type: single-choice
+        id: gliedern-einstieg
+        text: "Erinnerst du dich an Arion? Satz 3: „Tum cum nautīs Corinthum nāvigāre cupīvit.“ Satz 4: „Sed in mediō marī nautae pecūniam Arīonis cupiēbant.“ Satz 7: „Arīōn timuit, sed nautās ōrāvit …“ Mit welchem Satz beginnt die Gefahr für Arion?"
+        options:
+          - text: Mit Satz 3
+            correct: false
+            info: "In Satz 3 will Arion nur nach Hause segeln. Wo zeigt ein Wort, dass sich etwas ändert?"
+          - text: Mit Satz 7
+            correct: false
+            info: "In Satz 7 hat Arion schon Angst. Wovor? Das steht vorher."
+          - text: Mit Satz 4
+            correct: true
+            info: "Sed (aber) und in mediō marī (mitten auf dem Meer) zeigen den Wechsel: Die Seeleute wollen sein Geld."
+        explanation: "An dieser Stelle ändert sich die Lage. Hier beginnt ein neuer Abschnitt."
+  - type: section
+    id: erklaerung
+    title: Ein neuer Abschnitt beginnt, wo sich etwas ändert
+    blocks:
+      - type: text
+        text: |
+          Im **Gliederungsband** teilst du einen Text in **Abschnitte**. Ein neuer Abschnitt beginnt, wo sich etwas
+          ändert: der Ort, die Zeit (Signalwörter wie tum, mox, subitō, tandem, posteā), die handelnde Person oder
+          die Art des Textes, etwa von Erzählung zu wörtlicher Rede. Jeder Abschnitt bekommt eine kurze
+          **Überschrift**, die sagt, was geschieht. So sieht es bei Arion aus:
+      - type: vue-component
+        component: Gliederungsband
+        props:
+          abschnitte:
+            - titel: Ein berühmter Sänger will heim
+              signal: ""
+              saetze:
+                - "Arīōn cantor clārus erat."
+                - "Diū in Italiā cantābat et multam pecūniam comparāvit."
+                - "Tum cum nautīs Corinthum nāvigāre cupīvit."
+            - titel: Die Seeleute wollen sein Geld
+              signal: "Sed in mediō marī"
+              saetze:
+                - "Sed in mediō marī nautae pecūniam Arīonis cupiēbant."
+                - "„Dā nōbīs pecūniam!“, clāmāvērunt."
+                - "„Tum dēsilī in mare!“"
+            - titel: Das letzte Lied
+              signal: "Arīōn timuit"
+              saetze:
+                - "Arīōn timuit, sed nautās ōrāvit: „Ultimum carmen cantāre cupiō.“"
+                - "Nautae tacuērunt, et Arīōn cantāvit."
+                - "Tum in mare dēsiluit."
+            - titel: Die Rettung
+              signal: subitō
+              saetze:
+                - "Subitō delphīnus appāruit et Arīonem ad lītus portāvit."
+                - "Posteā Arīōn rēgī Periandrō omnia narrāvit."
+          texte:
+            abschnitt: Abschnitt
+            signal: "Signal:"
+        nojs: |
+          Gliederungsband zum Text über Arion, vier Abschnitte. A „Ein berühmter Sänger will heim“: Sätze 1–3. B „Die
+          Seeleute wollen sein Geld“, Signal sed in mediō marī: Sätze 4–6. C „Das letzte Lied“, Signal Arīōn timuit
+          (Arion reagiert): Sätze 7–9. D „Die Rettung“, Signal subitō: Sätze 10–11.
+      # reading-text
+      - type: text
+        text: |
+          Übersetzung zum Band: (1) Arion war ein berühmter Sänger. (2) Lange sang er in Italien und erwarb viel
+          Geld. (3) Dann wollte er mit Seeleuten nach Korinth segeln. (4) Aber mitten auf dem Meer wollten die
+          Seeleute Arions Geld. (5) „Gib uns das Geld!“, riefen sie. (6) „Dann spring ins Meer!“ (7) Arion fürchtete
+          sich, aber er bat die Seeleute: „Ich will ein letztes Lied singen.“ (8) Die Seeleute schwiegen, und Arion
+          sang. (9) Dann sprang er ins Meer. (10) Plötzlich tauchte ein Delfin auf und trug Arion an die Küste.
+          (11) Später erzählte Arion König Periander alles.
+      - type: text
+        text: |
+          Jeder Abschnitt hat einen Buchstaben und einen eigenen Rahmen (durchgezogen, gestrichelt, gepunktet,
+          doppelt). Oft sind auch andere Grenzen vertretbar: Wer Satz 9 („Tum in mare dēsiluit“) zur Rettung zählt,
+          kann das mit dem Signal tum begründen.
+
+          **Wiedergeben** heißt: den Inhalt mit eigenen Worten in wenigen Sätzen sagen, nicht Satz für Satz
+          übersetzen. Das Gliederungsband hilft: ein Satz pro Abschnitt. Zum Beispiel: „Arion ist ein berühmter
+          Sänger und will mit Seeleuten heimfahren. Unterwegs wollen sie sein Geld. Er darf ein letztes Lied singen
+          und springt ins Meer. Ein Delfin rettet ihn.“
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: Daedalus
+            forms: [Daedalī]
+            gender: m
+            source: Daedalus (ein Erfinder)
+          - target: Īcarus
+            forms: [Īcarī]
+            gender: m
+            source: Ikarus (sein Sohn)
+          - target: Mīnōs
+            forms: [Mīnōis]
+            gender: m
+            source: Minos (König von Kreta)
+          - target: Crēta
+            forms: [Crētae]
+            gender: f
+            source: Kreta
+          - target: patria
+            forms: [patriae]
+            gender: f
+            source: die Heimat
+          - target: tenēre, teneō
+            source: halten, beherrschen
+          - target: caelum
+            forms: [caelī]
+            gender: n
+            source: der Himmel
+          - target: āla
+            forms: [ālae]
+            gender: f
+            source: der Flügel
+          - target: penna
+            forms: [pennae]
+            gender: f
+            source: die Feder
+          - target: cēra
+            forms: [cērae]
+            gender: f
+            source: das Wachs
+          - target: monēre, moneō, monuī
+            source: warnen
+          - target: volāre, volō, volāvī
+            source: fliegen
+          - target: sōl
+            forms: [sōlis]
+            gender: m
+            source: die Sonne
+          - target: dēlēre, dēleō
+            source: zerstören
+          - target: mox
+            source: bald
+          - target: amāre, amō
+            source: lieben
+          - target: mollīre, molliō, mollīvī
+            source: weich machen
+          - target: praecipitāre, praecipitō, praecipitāvī
+            source: stürzen
+          - target: unda
+            forms: [undae]
+            gender: f
+            source: die Welle
+          - target: sepelīre, sepeliō, sepelīvī
+            source: begraben
+          - target: ars
+            forms: [artis]
+            gender: f
+            source: die Kunst
+          - target: terra
+            forms: [terrae]
+            gender: f
+            source: das Land, die Erde
+          - target: post mē
+            source: hinter mir
+          - target: cupere, cupiō, cupīvī
+            source: wünschen, wollen
+          - target: clāmāre, clāmō, clāmāvī
+            source: rufen
+          - target: itaque
+            source: deshalb
+          - target: parāre, parō, parāvī
+            source: vorbereiten, herstellen
+          - target: ubi?
+            source: wo?
+          - target: ex
+            source: aus (mit Ablativ)
+          - target: rēx
+            forms: [rēgis]
+            gender: m
+            source: der König
+          - target: in mediō caelō
+            source: in der Mitte des Himmels
+          - target: sī
+            source: wenn
+          - target: tandem
+            source: endlich
+          - target: spectāre, spectō, spectāvī
+            source: anschauen, sehen
+          - target: posteā
+            source: später
+          - target: nōn iam
+            source: nicht mehr
+  - type: section
+    id: text
+    title: "Der Text: Daedalus und Ikarus"
+    blocks:
+      # reading-text
+      - type: text
+        text: |
+          **Daedalus et Īcarus** (frei nach Ovid, Metamorphosen 8,183–235)
+
+          (1) Daedalus cum fīliō Īcarō in īnsulā Crētā habitābat. (2) Sed patriam suam vidēre cupiēbat. (3) Rēx
+          Mīnōs terram et mare tenēbat. (4) Tum Daedalus clāmāvit: „Mīnōs caelum nōn tenet!“ (5) Itaque ālās ex
+          pennīs et cērā parāvit. (6) Tum fīlium monuit: „Volā post mē in mediō caelō! Sī ad sōlem volās, sōl ālās
+          tuās dēlet.“ (7) Pater et fīlius per caelum volābant. (8) Mox Īcarus, quod volāre amābat, ad sōlem
+          volāvit. (9) Sōl cēram ālārum mollīvit. (10) Īcarus in undās praecipitāvit. (11) Daedalus clāmāvit:
+          „Īcare, ubi es?“ (12) Tandem pennās in undīs spectāvit. (13) Posteā fīlium sepelīvit et artem suam nōn iam
+          amābat.
+      # reading-text
+      - type: text
+        text: |
+          Eine mögliche Übersetzung: (1) Daedalus lebte mit seinem Sohn Ikarus auf der Insel Kreta. (2) Aber er
+          wollte seine Heimat sehen. (3) König Minos beherrschte das Land und das Meer. (4) Da rief Daedalus: „Minos
+          beherrscht den Himmel nicht!“ (5) Deshalb machte er Flügel aus Federn und Wachs. (6) Dann warnte er seinen
+          Sohn: „Flieg hinter mir in der Mitte des Himmels! Wenn du zur Sonne fliegst, zerstört die Sonne deine
+          Flügel.“ (7) Vater und Sohn flogen durch den Himmel. (8) Bald flog Ikarus zur Sonne, weil er das Fliegen
+          liebte. (9) Die Sonne machte das Wachs der Flügel weich. (10) Ikarus stürzte in die Wellen. (11) Daedalus
+          rief: „Ikarus, wo bist du?“ (12) Endlich sah er die Federn auf den Wellen. (13) Später begrub er seinen Sohn
+          und liebte seine Kunst nicht mehr.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: gliedern-grenzen
+        component: Grenzen
+        props:
+          aufgaben:
+            - teile:
+                - "(1) Daedalus cum fīliō Īcarō in īnsulā Crētā habitābat."
+                - "(2) Sed patriam suam vidēre cupiēbat."
+                - "(3) Rēx Mīnōs terram et mare tenēbat."
+                - "(4) Tum Daedalus clāmāvit: „Mīnōs caelum nōn tenet!“"
+                - "(5) Itaque ālās ex pennīs et cērā parāvit."
+                - "(6) Tum fīlium monuit: „Volā post mē in mediō caelō! Sī ad sōlem volās, sōl ālās tuās dēlet.“"
+                - "(7) Pater et fīlius per caelum volābant."
+                - "(8) Mox Īcarus, quod volāre amābat, ad sōlem volāvit."
+                - "(9) Sōl cēram ālārum mollīvit."
+                - "(10) Īcarus in undās praecipitāvit."
+                - "(11) Daedalus clāmāvit: „Īcare, ubi es?“"
+                - "(12) Tandem pennās in undīs spectāvit."
+                - "(13) Posteā fīlium sepelīvit et artem suam nōn iam amābat."
+              plan: "-ooooooo-ooo"
+              mindestens: 2
+              vorschlag: [2, 5, 7]
+          stufen: 1
+          anleitung: "Wo beginnt ein neuer Abschnitt? Tippe zwischen zwei Sätze, um eine Grenze zu setzen; noch einmal tippen nimmt sie weg. Setze mindestens zwei Grenzen. Mehrere Gliederungen sind möglich."
+          meldungen:
+            getrennt: "Manche Sätze gehören zu einem Schritt: Der zweite schließt direkt an den ersten an. Wo hast du einen Schritt zerschnitten?"
+            fehlt: "Die Geschichte hat mehrere Schritte: Wo ändern sich Ort, Zeit oder Handlung, wo steht ein Signal wie tum, mox oder tandem? Setze mindestens zwei Grenzen."
+            ende: "Wo fehlt noch eine Grenze?"
+            stufe: "Setze nur eine Art von Grenze."
+          texte:
+            luecke: "Lücke nach „{wort}“: {stand}"
+            keine: kein neuer Abschnitt
+            kurz: neuer Abschnitt
+            lang: neuer Abschnitt
+            gesetzt: "{n} Grenzen gesetzt"
+          untereinander: true
+        examples:
+          accepted:
+            - { answer: [0, 0, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0], seed: 1 }
+            - { answer: [0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 1], seed: 1 }
+            - { answer: [0, 0, 0, 0, 1, 0, 0, 1, 0, 1, 0, 0], seed: 1 }
+          rejected:
+            - { answer: [1, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0], seed: 1 }
+            - { answer: [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0], seed: 1 }
+      - type: matching
+        id: gliedern-ueberschriften
+        text: "Ein mögliches Gliederungsband teilt den Text in vier Abschnitte. Ordne jedem Abschnitt eine Überschrift zu."
+        pairs:
+          - left: Sätze 1 bis 3
+            right: Gefangen auf Kreta
+          - left: Sätze 4 bis 6
+            right: Ein Plan mit Flügeln
+          - left: Sätze 7 und 8
+            right: Der Flug zur Sonne
+          - left: Sätze 9 bis 13
+            right: Der Sturz und die Trauer
+        explanation: "Jede Überschrift sagt kurz, was im Abschnitt geschieht."
+      - type: single-choice
+        id: gliedern-signal
+        text: "Satz 8 beginnt mit mox (bald). Was zeigt dieses Wort für die Gliederung?"
+        options:
+          - text: "Eine neue Person kommt in die Geschichte."
+            correct: false
+            info: "Ikarus kennst du schon seit Satz 1. Welche Art Wort ist mox?"
+          - text: "Ein neuer Schritt der Handlung beginnt, etwas später."
+            correct: true
+            info: "mox ist eine Zeitangabe wie tum und tandem: Die Handlung geht einen Schritt weiter."
+          - text: "Hier beginnt wörtliche Rede."
+            correct: false
+            info: "Wörtliche Rede steht in Anführungszeichen. Steht hier ein Satz in „…“?"
+        explanation: "Zeitangaben sind Signale: Hier kann ein neuer Abschnitt beginnen, aber er muss nicht."
+      - type: open-task
+        id: gliedern-wiedergeben
+        task: "Gib den Inhalt der Geschichte von Daedalus und Ikarus mit eigenen Worten wieder, in drei bis fünf Sätzen. Übersetze nicht Satz für Satz."
+        points:
+          - text: Daedalus und Ikarus sind auf Kreta und können nicht weg, weil Minos Land und Meer beherrscht.
+            source: /nach-dem-uebersetzen/gliedern/#text
+          - text: Daedalus baut Flügel aus Federn und Wachs und warnt Ikarus.
+            source: /nach-dem-uebersetzen/gliedern/#text
+          - text: Ikarus fliegt zur Sonne, das Wachs wird weich, und er stürzt ins Meer.
+            source: /nach-dem-uebersetzen/gliedern/#text
+          - text: Eigene Worte und wenige Sätze, keine Übersetzung Satz für Satz.
+            kind: form
+        solution: |
+          Daedalus lebt mit seinem Sohn Ikarus auf Kreta. Er will nach Hause, aber König Minos beherrscht Land und
+          Meer. Darum baut Daedalus Flügel aus Federn und Wachs und warnt Ikarus, nicht zur Sonne zu fliegen. Ikarus
+          fliegt trotzdem zur Sonne, das Wachs wird weich, und er stürzt ins Meer. Daedalus begräbt ihn.
+  - type: section
+    id: werkzeugkasten
+    title: Das erste Werkzeug für Station 3
+    blocks:
+      - type: vue-component
+        component: Uebersetzungsweg
+        props:
+          werkzeuge: { data: werkzeuge }
+          stationen: { data: stationen }
+          bis: 9
+          neu: [9]
+          aktiv: nach
+          texte:
+            station: Station
+            neu: neu
+            hier: Du bist hier
+            leer: noch leer
+            kasten: Werkzeugkasten
+            wann: "Wann hilft es?"
+        nojs: |
+          Der Übersetzungsweg: Station 1 hat vier Werkzeuge, Station 2 vier. Station 3 „Nach dem Übersetzen“ (hier
+          bist du) hat neu: „Gliederungsband“ (nach dem Übersetzen: Abschnitte mit Überschriften zeigen, wie die
+          Geschichte gebaut ist).
+      - type: single-choice
+        id: gliedern-werkzeug
+        text: Du sollst eine Geschichte wiedergeben. Wie gehst du vor?
+        options:
+          - text: Ich schreibe die Übersetzung noch einmal ab, Satz für Satz.
+            correct: false
+            info: "Eine Wiedergabe ist kürzer als der Text. Was hilft dir, ihn zusammenzufassen?"
+          - text: Ich nehme das Gliederungsband und schreibe zu jedem Abschnitt einen Satz mit eigenen Worten.
+            correct: true
+            info: "So wird die Wiedergabe kurz und folgt dem Aufbau des Textes."
+          - text: Ich zähle alle Namen auf, die im Text vorkommen.
+            correct: false
+            info: "Namen sagen, wer vorkommt, aber nicht, was geschieht. Was gehört noch in eine Wiedergabe?"
+        explanation: "Eine Wiedergabe sagt den Inhalt kurz mit eigenen Worten, etwa einen Satz pro Abschnitt."
+      - type: text
+        text: |
+          Jetzt weißt du, wie die Geschichte gebaut ist. Auf der nächsten Seite fragst du, was sie bedeutet: War
+          Ikarus selbst schuld?

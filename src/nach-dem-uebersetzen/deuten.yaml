@@ -1,0 +1,276 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Den Text deuten
+description: "Zu einer Deutungsfrage begründet Stellung nehmen: mit Textbelegen und einem Vergleich mit heute."
+competencies: [text-deuten]
+scope: |
+  Letzte Seite von Station 3 und des Übersetzungswegs. Deuten heißt: zu einer Frage an den Text begründet Stellung
+  nehmen und die Aussage mit heutigen Vorstellungen vergleichen. Vorgehen: 1. die Deutungsfrage genau lesen;
+  2. Textbelege suchen, also Stellen, die eine Antwort stützen (mit Satznummer und lateinischem Wortlaut); 3. die
+  eigene Antwort schreiben: Meinung, dann „denn im Text steht …“; 4. mit heute vergleichen. Zu einer Deutungsfrage
+  gibt es oft mehrere gute Antworten; gut ist eine Antwort, wenn ein Beleg sie wirklich stützt. Erklärt an der
+  Frage „Ist Arion mutig?“ (Kapitel 1: Arīōn timuit, sed nautās ōrāvit …), geübt an der Frage „War Ikarus selbst
+  schuld?“ zum Text „Daedalus et Īcarus“ (frei nach Ovid, Metamorphosen 8,183–235). Belege für Ja: Daedalus warnt
+  Ikarus (Satz 6), Ikarus fliegt aus Freude am Fliegen zur Sonne (Satz 8). Belege für eine Mitschuld des Vaters:
+  Daedalus baut die gefährlichen Flügel (Satz 5) und liebt danach seine Kunst nicht mehr (Satz 13). Vergleich mit
+  heute: Warnungen von Eltern, Mutproben, gefährliche Erfindungen. Die App bewertet die eigene Antwort nicht; die
+  Lernenden vergleichen sie selbst mit den Punkten und den Beispielantworten. Nicht hier: Stilmittel,
+  Erzählperspektive.
+blocks:
+  - type: section
+    id: einstieg
+    title: Eine Frage an den Text
+    blocks:
+      - type: text
+        text: |
+          Ikarus ist ins Meer gestürzt. Menschen erzählen diese Geschichte seit über 2000 Jahren – und streiten
+          darüber: War Ikarus selbst schuld? Bevor du antwortest, schau in den Text.
+
+          Nach dieser Seite kannst du zu einer Aussage eines lateinischen Textes begründet Stellung nehmen und sie mit
+          heute vergleichen. Du brauchst dazu den Text von der Seite davor; er steht unten noch einmal mit seinen
+          Satznummern.
+      - type: single-choice
+        id: deuten-einstieg
+        text: "Welcher Satz zeigt, dass Daedalus seinen Sohn vor der Gefahr gewarnt hat?"
+        options:
+          - text: "Satz 5: Itaque ālās ex pennīs et cērā parāvit."
+            correct: false
+            info: "Hier baut Daedalus die Flügel. Wo spricht er mit Ikarus?"
+          - text: "Satz 11: Daedalus clāmāvit: „Īcare, ubi es?“"
+            correct: false
+            info: "Hier sucht Daedalus seinen Sohn, nach dem Sturz. Wo spricht er vor dem Flug?"
+          - text: "Satz 6: Tum fīlium monuit …"
+            correct: true
+            info: "monuit heißt er warnte: „Wenn du zur Sonne fliegst, zerstört die Sonne deine Flügel.“"
+        explanation: "Eine Stelle, die eine Aussage stützt, heißt Textbeleg."
+  - type: section
+    id: erklaerung
+    title: Eine Meinung braucht einen Beleg
+    blocks:
+      - type: text
+        text: |
+          **Deuten** heißt: zu einer Frage an den Text begründet Stellung nehmen. Dabei gehst du so vor:
+
+          1. **Frage genau lesen.** Was will sie wissen?
+          2. **Textbelege suchen.** Welche Stellen stützen eine Antwort? Notiere Satznummer und Latein.
+          3. **Antwort schreiben.** Erst deine Meinung, dann „denn im Text steht …“.
+          4. **Mit heute vergleichen.** Wie sehen wir das heute?
+      - type: example
+        title: "Beispiel zu Arion: Ist Arion mutig?"
+        blocks:
+          - type: text
+            text: |
+              Antwort A: „Ja, Arion ist mutig. Denn obwohl er Angst hat (Arīōn timuit), bittet er die Seeleute, ein
+              letztes Lied singen zu dürfen (nautās ōrāvit). Heute nennen wir jemanden mutig, der trotz Angst ruhig
+              bleibt.“
+
+              Antwort B: „Arion ist vor allem klug. Er bittet um ein Lied (nautās ōrāvit) und gewinnt damit Zeit.
+              Heute würde man sagen: Er bleibt in einer Notlage überlegt.“
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Beide Antworten sind gut, obwohl sie Verschiedenes sagen: Jede stützt ihre Meinung mit einer Stelle
+              aus dem Text. Eine Meinung ohne Beleg ist keine Deutung. Ein Beleg muss die Aussage wirklich stützen.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: monēre, moneō, monuī
+            source: warnen
+          - target: āla
+            forms: [ālae]
+            gender: f
+            source: der Flügel
+          - target: penna
+            forms: [pennae]
+            gender: f
+            source: die Feder
+          - target: cēra
+            forms: [cērae]
+            gender: f
+            source: das Wachs
+          - target: parāre, parō, parāvī
+            source: vorbereiten, herstellen
+          - target: volāre, volō, volāvī
+            source: fliegen
+          - target: amāre, amō
+            source: lieben
+          - target: sōl
+            forms: [sōlis]
+            gender: m
+            source: die Sonne
+          - target: ars
+            forms: [artis]
+            gender: f
+            source: die Kunst
+          - target: patria
+            forms: [patriae]
+            gender: f
+            source: die Heimat
+          - target: nōn iam
+            source: nicht mehr
+          - target: timēre, timeō, timuī
+            source: fürchten, sich fürchten
+          - target: cupere, cupiō
+            source: wünschen, wollen
+          - target: vidēre, videō
+            source: sehen
+          - target: rēx
+            forms: [rēgis]
+            gender: m
+            source: der König
+          - target: Mīnōs
+            forms: [Mīnōis]
+            gender: m
+            source: Minos (König von Kreta)
+          - target: terra
+            forms: [terrae]
+            gender: f
+            source: das Land
+          - target: tenēre, teneō
+            source: halten, beherrschen
+          - target: mox
+            source: bald
+          - target: Īcarus
+            forms: [Īcarī]
+            gender: m
+            source: Ikarus
+          - target: itaque
+            source: deshalb
+          - target: pater
+            forms: [patris]
+            gender: m
+            source: der Vater
+          - target: per caelum
+            source: durch den Himmel
+          - target: ōrāre, ōrō, ōrāvī
+            source: bitten
+  - type: section
+    id: text
+    title: "Der Text mit Satznummern"
+    blocks:
+      # reading-text
+      - type: text
+        text: |
+          **Daedalus et Īcarus** (frei nach Ovid, Metamorphosen 8,183–235; Übersetzung auf der
+          [Seite davor](/nach-dem-uebersetzen/gliedern/#text))
+
+          (1) Daedalus cum fīliō Īcarō in īnsulā Crētā habitābat. (2) Sed patriam suam vidēre cupiēbat. (3) Rēx
+          Mīnōs terram et mare tenēbat. (4) Tum Daedalus clāmāvit: „Mīnōs caelum nōn tenet!“ (5) Itaque ālās ex
+          pennīs et cērā parāvit. (6) Tum fīlium monuit: „Volā post mē in mediō caelō! Sī ad sōlem volās, sōl ālās
+          tuās dēlet.“ (7) Pater et fīlius per caelum volābant. (8) Mox Īcarus, quod volāre amābat, ad sōlem
+          volāvit. (9) Sōl cēram ālārum mollīvit. (10) Īcarus in undās praecipitāvit. (11) Daedalus clāmāvit:
+          „Īcare, ubi es?“ (12) Tandem pennās in undīs spectāvit. (13) Posteā fīlium sepelīvit et artem suam nōn iam
+          amābat.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: multiple-choice
+        id: deuten-belege
+        text: "Die Aussage heißt: „Ikarus war selbst schuld.“ Welche Stellen stützen sie? Wähle alle passenden."
+        options:
+          - text: "Satz 5: Itaque ālās ex pennīs et cērā parāvit."
+            correct: false
+            info: "Hier baut der Vater die Flügel. Stützt das eine Schuld des Sohnes oder eher eine des Vaters?"
+          - text: "Satz 6: Tum fīlium monuit …"
+            correct: true
+            info: "Ikarus war gewarnt: Er wusste, was passiert, wenn er zur Sonne fliegt."
+          - text: "Satz 13: … artem suam nōn iam amābat."
+            correct: false
+            info: "Hier denkt der Vater über seine Kunst nach. Wessen Schuld zeigt diese Stelle eher?"
+          - text: "Satz 8: Mox Īcarus, quod volāre amābat, ad sōlem volāvit."
+            correct: true
+            info: "Ikarus fliegt aus eigener Freude zur Sonne, gegen die Warnung."
+        explanation: "Ein Beleg stützt eine Aussage nur, wenn er zu ihr passt. Die Sätze 5 und 13 stützen eher eine andere Antwort."
+      - type: matching
+        id: deuten-zuordnen
+        text: Ordne jeder Aussage den Satz zu, der sie belegt.
+        pairs:
+          - left: Nach dem Unglück hat Daedalus keine Freude mehr an seiner Kunst.
+            right: "Satz 13: artem suam nōn iam amābat"
+          - left: Daedalus will nach Hause.
+            right: "Satz 2: patriam suam vidēre cupiēbat"
+          - left: Ikarus hat Freude am Fliegen.
+            right: "Satz 8: quod volāre amābat"
+          - left: Ein König hält Daedalus fest.
+            right: "Satz 3: Rēx Mīnōs terram et mare tenēbat"
+        explanation: "Jede Aussage hat ihren Beleg. Mit solchen Belegen baust du deine eigene Antwort."
+      - type: true-false
+        id: deuten-musterantwort
+        text: "Eine Deutung ist nur dann richtig, wenn sie dasselbe sagt wie die Beispielantwort."
+        answer: false
+        hint: "Denk an die zwei Antworten zu Arion. Sagten sie dasselbe, und waren beide gut?"
+        explanation: "Zu einer Deutungsfrage gibt es oft mehrere gute Antworten. Gut ist eine Antwort, wenn ein Beleg aus dem Text sie stützt."
+      - type: open-task
+        id: deuten-ikarus
+        task: "War Ikarus selbst schuld? Schreib drei bis fünf Sätze: deine Meinung, mindestens einen Textbeleg (Satznummer und Latein) und einen Vergleich mit heute. Danach vergleichst du selbst mit den Punkten und den Beispielantworten."
+        points:
+          - text: Eine klare Meinung zur Frage (ja, nein oder teils).
+            kind: form
+          - text: Mindestens ein Textbeleg, der die Meinung wirklich stützt, mit Satznummer und lateinischem Wortlaut.
+            source: /nach-dem-uebersetzen/deuten/#text
+          - text: Ein Vergleich mit heute, zum Beispiel mit Warnungen von Eltern oder mit gefährlichen Erfindungen.
+            source: /nach-dem-uebersetzen/deuten/#erklaerung
+          - text: Ganze Sätze mit einer Begründung (denn …, weil …).
+            kind: form
+        solution: |
+          Es gibt mehr als eine gute Antwort. Zwei Beispiele:
+
+          Ja: „Ikarus war selbst schuld. Denn sein Vater hat ihn gewarnt (Satz 6: Tum fīlium monuit), und trotzdem
+          flog er zur Sonne, weil er das Fliegen liebte (Satz 8: quod volāre amābat). Heute sagen Eltern auch oft:
+          Pass auf! Wer nicht hört, ist selbst verantwortlich.“
+
+          Nein: „Ikarus war nicht schuld. Sein Vater hat die gefährlichen Flügel gebaut (Satz 5: ālās … parāvit) und
+          ist mit ihm losgeflogen (Satz 7: Pater et fīlius per caelum volābant). Heute sind Eltern verantwortlich,
+          wenn sie Kinder etwas Gefährliches tun lassen.“
+
+          Teils: „Ikarus war nur teilweise schuld. Er flog zwar gegen die Warnung zur Sonne (Satz 8), aber sein Vater
+          hat die gefährlichen Flügel gebaut (Satz 5: ālās … parāvit) und liebt danach seine Kunst nicht mehr
+          (Satz 13). Auch heute fragen wir, ob ein Erfinder für seine Erfindung verantwortlich ist.“
+  - type: section
+    id: werkzeugkasten
+    title: Der Weg ist komplett
+    blocks:
+      - type: vue-component
+        component: Uebersetzungsweg
+        props:
+          werkzeuge: { data: werkzeuge }
+          stationen: { data: stationen }
+          bis: 10
+          neu: [10]
+          aktiv: nach
+          texte:
+            station: Station
+            neu: neu
+            hier: Du bist hier
+            leer: noch leer
+            kasten: Werkzeugkasten
+            wann: "Wann hilft es?"
+        nojs: |
+          Der Übersetzungsweg ist komplett. Station 1 „Vor dem Übersetzen“: Textsorte bestimmen; Überschrift, Bild
+          und Namen lesen; Sachfeld sammeln; sinnbetont vorlesen. Station 2 „Beim Übersetzen“: Prädikat zuerst;
+          Satzbild und Einrückmethode; Werkbank: erst wörtlich, dann gutes Deutsch; Prüfliste: Sinn, Grammatik,
+          Deutsch. Station 3 „Nach dem Übersetzen“ (hier bist du): Gliederungsband und neu: „Deuten mit Textbeleg“
+          (wenn du sagen sollst, was du vom Text hältst: Jede Aussage stützt du mit einer Stelle aus dem Text).
+      - type: matching
+        id: deuten-werkzeug
+        text: Du bekommst einen neuen Text. Zu welcher Station gehört jedes Werkzeug?
+        pairs:
+          - left: Sachfeld sammeln
+            right: Station 1 – vor dem Übersetzen
+          - left: "Prüfliste: Sinn, Grammatik, Deutsch"
+            right: Station 2 – beim Übersetzen
+          - left: Deuten mit Textbeleg
+            right: Station 3 – nach dem Übersetzen
+        explanation: "Jedes Werkzeug hat seinen Platz auf dem Weg: erst erschließen, dann übersetzen, dann deuten."
+      - type: text
+        text: |
+          Rückblick auf den ganzen Weg: Vor dem Übersetzen siehst du dir den Text genau an. Beim Übersetzen gehst du
+          Satz für Satz vor und prüfst. Nach dem Übersetzen fragst du, wie der Text gebaut ist und was er bedeutet.
+          Diese zehn Werkzeuge nimmst du zu jedem neuen lateinischen Text mit.

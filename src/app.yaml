@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+subject: latein
+title: "Der Übersetzungsweg: Texte erschließen und übersetzen"
+intro: |
+  Einen lateinischen Text bearbeitest du am besten in drei Stationen: Vor dem Übersetzen siehst du dir den Text
+  genau an, beim Übersetzen gehst du Satz für Satz vor, nach dem Übersetzen fragst du, wie der Text gebaut ist und
+  was er bedeutet. An jeder Station
+  sammelst du Werkzeuge in einem Werkzeugkasten. Jedes Kapitel arbeitet an einem kurzen Text, frei nach einer
+  Geschichte aus der Antike: Arion und der Delfin, Androclus und der Löwe, Daedalus und Ikarus. Die lateinischen
+  Texte sind für diese App geschrieben. Für Latein als zweite Fremdsprache, erstes und zweites Lernjahr.
+languages: [de]
+chapters: [vor-dem-uebersetzen, satz-fuer-satz, nach-dem-uebersetzen]
+sources:
+  - title: Aulus Gellius, Noctes Atticae 16,19 (Arion, erzählt nach Herodot 1,23–24), lateinischer Text auf Wikisource
+    url: https://la.wikisource.org/wiki/Noctes_Atticae/Liber_XVI
+  - title: Aulus Gellius, Noctes Atticae 5,14 (Androclus), lateinischer Text in The Latin Library
+    url: https://www.thelatinlibrary.com/gellius/gellius5.shtml
+  - title: Ovid, Metamorphosen 8,183–235 (Daedalus und Ikarus), lateinischer Text in The Latin Library
+    url: https://www.thelatinlibrary.com/ovid/ovid.met8.shtml
+  - title: "Satzbild: Baustein aus der App „Sätze bauen und zerlegen“ (MIT)"
+    url: https://rdmueller.github.io/latein-saetze/
+scope:
+  text: |
+    Die App zeigt einen Weg, lateinische Texte zu bearbeiten, in drei Stationen. Vor dem Übersetzen bestimmen die
+    Lernenden die Textsorte (Erzählung, Dialog, Brief, Rede), stellen aus Überschrift, Bild, Namen und Sachfeld
+    eine Vermutung über den Inhalt auf und lesen den Text sinnbetont vor. Beim Übersetzen gehen sie Satz für Satz
+    vor: zuerst das Prädikat suchen, dann Subjekt, Objekte und die übrigen Satzglieder (Konstruktionsmethode),
+    lange Sätze im Satzbild gliedern, erst wörtlich und dann in gutem Deutsch übersetzen und die Übersetzung mit
+    der Prüfliste Sinn, Grammatik, Deutsch prüfen. Nach dem Übersetzen gliedern sie den Text in Abschnitte mit
+    Überschriften, geben ihn wieder und deuten ihn mit Textbelegen. Jede Station hat einen Werkzeugkasten, der
+    Seite für Seite wächst. Die Texte sind eigene Lehrtexte frei nach antiken Stoffen; der Wortschatz kommt aus
+    dem ersten und zweiten Lernjahr, alles andere ist angegeben.
+  out:
+    - "Grammatik selbst (Formen, Fälle, Satzglieder): sie steht in den Schwester-Apps und wird nur verlinkt"
+    - "Stilmittel, Erzählperspektive und Verse"
+    - "Arbeit mit dem Wörterbuch, lineares Dekodieren und der Vergleich fremder Übersetzungen (spätere Kapitel)"

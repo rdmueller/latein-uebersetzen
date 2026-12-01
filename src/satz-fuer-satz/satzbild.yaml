@@ -1,0 +1,302 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Lange Sätze im Satzbild
+description: "Einen langen Satz in Hauptsatz, Nebensatz und AcI gliedern und als Satzbild und mit der Einrückmethode darstellen."
+competencies: [satzbild-zeichnen]
+scope: |
+  Zweite Seite von Station 2. Ein langer Satz besteht oft aus mehreren Sätzen. So gliedert man ihn: 1. alle
+  Verbformen suchen; jede mit Personalendung ist das Prädikat eines eigenen Satzes; 2. die Bindewörter ansehen:
+  Eine Subjunktion wie quod (weil) oder postquam (nachdem) leitet einen Nebensatz ein, eine Konjunktion wie et
+  verbindet gleichrangige Sätze; 3. einen AcI suchen: Akkusativ und Infinitiv nach einem Verb des Sagens, Meinens
+  oder Wahrnehmens; 4. das Satzbild zeichnen: Der Nebensatz und der AcI docken als ein Baustein mit eigenem Kern am
+  Kern des Hauptsatzes an, der Nebensatz mit seiner Frage (zum Beispiel Wann? Warum?), der AcI als Akkusativobjekt
+  (Wen oder was?); im AcI ist der Subjektsakkusativ blau, der Prädikatsinfinitiv der rote Kern; 5. mit der
+  Einrückmethode schreibt man den Hauptsatz links und rückt den Nebensatz eine Stufe ein. Ein Infinitiv allein (etwa
+  bei poterat) ist kein AcI. Text: Androclus pflegt die verletzte Pfote des Löwen; drei Jahre leben beide in der
+  Höhle (frei nach Gellius 5,14). Nicht hier: Nebensätze im Konjunktiv, Partizipien.
+blocks:
+  - type: section
+    id: einstieg
+    title: In der Höhle
+    blocks:
+      - type: text
+        text: |
+          Androclus hat die Pfote des Löwen gesehen. Er hilft ihm. Die Sätze darüber sind länger als auf der Seite
+          davor.
+
+          Nach dieser Seite kannst du einen langen Satz in Hauptsatz, Nebensatz und AcI gliedern und als Satzbild
+          darstellen. Du brauchst dazu die Konstruktionsmethode und die Wiederholung zu Nebensatz und AcI.
+      - type: single-choice
+        id: satzbild-einstieg
+        text: "„Postquam leō Androclum spectāvit, pedem mōnstrāvit.“ (spectāre: anschauen; mōnstrāre: zeigen) Wie viele Verbformen mit Personalendung hat der Satz?"
+        options:
+          - text: Eine
+            correct: false
+            info: "Prüf jedes Wort auf eine Personalendung wie -t. Wie viele findest du?"
+          - text: Drei
+            correct: false
+            info: "leō, Androclum und pedem sind keine Verbformen. Welche Wörter haben eine Personalendung?"
+          - text: Zwei
+            correct: true
+            info: "spectāvit und mōnstrāvit haben die Endung -t: Der Satz besteht aus zwei Sätzen."
+        explanation: "Jede Verbform mit Personalendung ist das Prädikat eines eigenen Satzes."
+  - type: section
+    id: erklaerung
+    title: Jeder Satz im Satz hat seinen eigenen Kern
+    blocks:
+      - type: text
+        text: |
+          So gliederst du einen langen Satz, bevor du ihn konstruierst:
+
+          1. **Verbformen suchen.** Jede Verbform mit Personalendung ist das Prädikat eines eigenen Satzes.
+          2. **Bindewörter ansehen.** Eine Subjunktion wie postquam (nachdem) oder quod (weil) leitet einen
+             Nebensatz ein.
+          3. **AcI suchen.** Ein Akkusativ und ein Infinitiv nach einem Verb wie vidēre (sehen) bilden einen Satz
+             im Satz.
+          4. **Satzbild zeichnen.** Nebensatz und AcI docken als ein Baustein mit eigenem Kern an den Kern des
+             Hauptsatzes an.
+      - type: vue-component
+        component: Satzbild
+        props:
+          rollen: { data: rollen }
+          satz:
+            - text: Postquam Androclus leōnem cūrāvit
+              rolle: adverbiale
+              frage: Wann?
+              nebensatz:
+                - { text: Postquam, rolle: subjunktion }
+                - { text: Androclus, rolle: subjekt }
+                - { text: leōnem, rolle: akkobjekt }
+                - { text: cūrāvit, rolle: praedikat }
+            - { text: leō, rolle: subjekt }
+            - { text: laetus, rolle: praedikatsnomen }
+            - { text: erat, rolle: praedikat }
+          deutsch: Nachdem Androclus den Löwen gepflegt hatte, war der Löwe froh.
+          texte:
+            kern: "Kern:"
+            deutsch: "Deutsch:"
+            legende: Legende
+            nebensatz: Nebensatz
+        nojs: |
+          Satzbild zu „Postquam Androclus leōnem cūrāvit, leō laetus erat.“ (Nachdem Androclus den Löwen gepflegt
+          hatte, war der Löwe froh.): Kern des Hauptsatzes ist laetus erat (Prädikatsnomen und Prädikat, rot). Daran
+          docken an: das Subjekt leō (Wer oder was?) und der ganze Nebensatz (Wann?). Der Nebensatz beginnt mit der
+          Subjunktion postquam (grau umrahmt) und hat einen eigenen Kern cūrāvit mit dem Subjekt Androclus und dem
+          Akkusativobjekt leōnem.
+      - type: vue-component
+        component: Satzbild
+        props:
+          rollen: { data: rollen }
+          satz:
+            - { text: Androclus, rolle: subjekt }
+            - text: leōnem dolēre
+              rolle: akkobjekt
+              nebensatz:
+                - { text: leōnem, rolle: subjekt }
+                - { text: dolēre, rolle: praedikat }
+            - { text: vidēbat, rolle: praedikat }
+          deutsch: Androclus sah, dass der Löwe Schmerzen hatte.
+          texte:
+            kern: "Kern:"
+            deutsch: "Deutsch:"
+            legende: Legende
+            nebensatz: AcI
+        nojs: |
+          Satzbild zu „Androclus leōnem dolēre vidēbat.“ (Androclus sah, dass der Löwe Schmerzen hatte.): Kern ist
+          vidēbat. Daran docken an: das Subjekt Androclus (Wer oder was?) und der AcI leōnem dolēre (Wen oder was?).
+          Der AcI hat einen eigenen Kern, den Prädikatsinfinitiv dolēre (rot); der Subjektsakkusativ leōnem (blau)
+          sagt, wer Schmerzen hat.
+      - type: text
+        text: |
+          Im ersten Bild gehört laetus (froh) als Prädikatsnomen zum Kern: Was ist der Löwe? Froh. Im zweiten Bild
+          dockt der AcI wie ein Akkusativobjekt an: Wen oder was sah Androclus?
+
+          Bei der **Einrückmethode** schreibst du den Hauptsatz links und rückst den Nebensatz eine Stufe ein. So
+          siehst du ohne Bild, was wovon abhängt.
+      - type: table
+        caption: "Einrückmethode zu „Postquam Androclus leōnem cūrāvit, leō laetus erat.“"
+        header: [Ebene, Satzteil]
+        rowHeaders: true
+        rows:
+          - ["→ Nebensatz", "Postquam Androclus leōnem cūrāvit,"]
+          - [Hauptsatz, "leō laetus erat."]
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: cūrāre, cūrō, cūrāvī
+            source: pflegen
+          - target: dolēre, doleō
+            source: "Schmerzen haben; (Körperteil) wehtun"
+          - target: nōn iam
+            source: nicht mehr
+          - target: spectāre, spectō, spectāvī
+            source: anschauen
+          - target: mōnstrāre, mōnstrō, mōnstrāvī
+            source: zeigen
+          - target: laetus, laeta, laetum
+            source: froh
+          - target: postquam
+            source: nachdem
+          - target: quod
+            source: weil
+          - target: leō
+            forms: [leōnis]
+            gender: m
+            source: der Löwe
+          - target: pēs
+            forms: [pedis]
+            gender: m
+            source: der Fuß, beim Tier die Pfote
+          - target: spēlunca
+            forms: [spēluncae]
+            gender: f
+            source: die Höhle
+          - target: dormīre, dormiō
+            source: schlafen
+          - target: clāmāre, clāmō
+            source: schreien, laut rufen
+          - target: timēre, timeō
+            source: fürchten, sich fürchten
+          - target: audīre, audiō
+            source: hören
+          - target: venīre, veniō
+            source: kommen
+          - target: posse, possum
+            source: können
+          - target: servus
+            forms: [servī]
+            gender: m
+            source: der Sklave
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: satzbild-bau
+        text: Wie ist jeder Satz gebaut? Ordne zu.
+        pairs:
+          - left: "Leō dolēbat."
+            right: ein Hauptsatz allein
+          - left: "Leō clāmābat et Androclus timēbat."
+            right: zwei Hauptsätze
+          - left: "Androclus timēbat, quod leō clāmābat."
+            right: Hauptsatz mit Nebensatz
+          - left: "Androclus leōnem clāmāre audiēbat."
+            right: Hauptsatz mit AcI
+        explanation: "et verbindet Gleichrangiges, quod leitet einen Nebensatz ein, Akkusativ und Infinitiv bilden einen AcI."
+      - type: single-choice
+        id: satzbild-aci-frage
+        text: "„Servus leōnem venīre audit.“ Mit welcher Frage dockt leōnem venīre im Satzbild an?"
+        options:
+          - text: Wen oder was hört der Sklave?
+            correct: true
+            info: "Der AcI dockt wie ein Akkusativobjekt an: Der Sklave hört, dass der Löwe kommt."
+          - text: Wer oder was hört?
+            correct: false
+            info: "Diese Frage beantwortet das Subjekt im Nominativ. Welche Form hat leōnem?"
+          - text: Wem hört der Sklave?
+            correct: false
+            info: "Wem? fragt nach einem Dativ. Steht im AcI ein Dativ?"
+        explanation: "Der AcI ist ein Akkusativobjekt mit eigenem Kern."
+      - type: true-false
+        id: satzbild-infinitiv
+        text: "„Androclus dormīre nōn poterat.“ Hier steht ein AcI."
+        answer: false
+        hint: "Ein AcI braucht einen Akkusativ und einen Infinitiv, die zusammen einen Satz bilden. Wo ist hier der Akkusativ?"
+        explanation: "dormīre gehört zu poterat: Er konnte nicht schlafen."
+      - type: single-choice
+        id: satzbild-einruecken
+        text: "„Leō clāmābat, quod pēs dolēbat.“ Welche Zeile rückst du bei der Einrückmethode ein?"
+        options:
+          - text: "Leō clāmābat,"
+            correct: false
+            info: "Links steht, was allein stehen kann. Kann „Leō clāmābat“ allein stehen?"
+          - text: "quod pēs dolēbat."
+            correct: true
+            info: "quod ist eine Subjunktion: Hier beginnt der Nebensatz."
+          - text: "Beide Zeilen gleich weit"
+            correct: false
+            info: "Gleich weit stehen gleichrangige Sätze. Welches Bindewort steht hier?"
+        explanation: "Der Nebensatz hängt vom Hauptsatz ab."
+      - type: language-task
+        id: satzbild-uebersetzen
+        languages: { source: de, target: la }
+        direction: to-source
+        task: "Übersetze. Gliedere zuerst: Wo ist der Hauptsatz, wo der Nebensatz oder der AcI? Groß- und Kleinschreibung und Satzzeichen zählen nicht."
+        form: { case: ok, punctuation: ok }
+        items:
+          - target: "Leō Androclum in spēluncā dormīre vidēbat."
+            source: "Der Löwe sah, (dass Androclus in der Höhle schlief|wie Androclus in der Höhle schlief|Androclus schlief in der Höhle)."
+            accepted:
+              - Der Löwe sah Androclus in der Höhle schlafen.
+              - Der Löwe sah in der Höhle Androclus schlafen.
+              - Der Löwe sah in der Höhle, dass Androclus schlief.
+              - Der Löwe sah in der Höhle, wie Androclus schlief.
+              - In der Höhle sah der Löwe, dass Androclus schlief.
+              - In der Höhle sah der Löwe Androclus schlafen.
+            mistakes:
+              - answer: Androclus sah, dass der Löwe in der Höhle schlief.
+                message: "Androclum ist der Subjektsakkusativ des AcI. Wer schläft, und wer sieht?"
+              - answer: Der Löwe sah Androclus und schlief in der Höhle.
+                message: "Androclum und dormīre gehören zusammen: ein Satz im Satz. Wer schläft also?"
+            examples:
+              accepted: ["der löwe sah, dass androclus in der höhle schlief"]
+              rejected: ["Androclus sah, dass der Löwe in der Höhle schlief."]
+          - target: "Androclus laetus erat, quod leō nōn iam dolēbat."
+            source: "Androclus (war froh|war fröhlich|freute sich), (weil|da) der Löwe keine Schmerzen mehr hatte."
+            accepted:
+              - Weil der Löwe keine Schmerzen mehr hatte, war Androclus froh.
+              - Weil der Löwe keine Schmerzen mehr hatte, freute sich Androclus.
+              - Da der Löwe keine Schmerzen mehr hatte, war Androclus froh.
+              - Da der Löwe keine Schmerzen mehr hatte, freute sich Androclus.
+            mistakes:
+              - answer: Der Löwe war froh, weil Androclus keine Schmerzen mehr hatte.
+                message: "Im Hauptsatz ist Androclus das Subjekt, im Nebensatz leō. Wer ist froh, und wer hat Schmerzen?"
+              - answer: Androclus war froh und der Löwe hatte keine Schmerzen mehr.
+                message: "quod ist eine Subjunktion, kein und. Was heißt quod?"
+            examples:
+              accepted: ["Androclus war froh, weil der Löwe keine Schmerzen mehr hatte"]
+              rejected: ["Der Löwe war froh, weil Androclus keine Schmerzen mehr hatte."]
+        explanation: "Erst gliedern, dann jeden Teil konstruieren."
+  - type: section
+    id: werkzeugkasten
+    title: Ein Werkzeug für lange Sätze
+    blocks:
+      - type: vue-component
+        component: Uebersetzungsweg
+        props:
+          werkzeuge: { data: werkzeuge }
+          stationen: { data: stationen }
+          bis: 6
+          neu: [6]
+          aktiv: beim
+          texte:
+            station: Station
+            neu: neu
+            hier: Du bist hier
+            leer: noch leer
+            kasten: Werkzeugkasten
+            wann: "Wann hilft es?"
+        nojs: |
+          Der Übersetzungsweg: Station 1 hat vier Werkzeuge. Station 2 „Beim Übersetzen“ (hier bist du) hat
+          „Prädikat zuerst“ und neu: „Satzbild und Einrückmethode“ (bei langen Sätzen: Du siehst, was Hauptsatz ist
+          und was als Baustein andockt). Station 3 ist noch leer.
+      - type: matching
+        id: satzbild-werkzeug
+        text: Welches Werkzeug nimmst du zuerst? Ordne zu.
+        pairs:
+          - left: "Ein Satz hat zwei Verbformen mit Personalendung und ein quod."
+            right: Satzbild und Einrückmethode
+          - left: "Ein kurzer Satz beginnt mit einem Akkusativ."
+            right: Prädikat zuerst
+          - left: "In einem neuen Text gehören viele Wörter zum Thema Tiere."
+            right: Sachfeld sammeln
+        explanation: "Bei langen Sätzen gliederst du zuerst; bei jedem Satz suchst du das Prädikat; vor dem Übersetzen hilft das Sachfeld."
+      - type: text
+        text: |
+          Drei Jahre leben Androclus und der Löwe in der Höhle. Dann geht Androclus fort. Auf der nächsten Seite
+          wird es für ihn gefährlich – und du lernst, eine Übersetzung in gutes Deutsch zu bringen.

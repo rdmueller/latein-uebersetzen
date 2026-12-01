@@ -1,0 +1,42 @@
+# Ein Datensatz pro Werkzeug, in der Reihenfolge, in der die App es einführt (nr fortlaufend).
+# station: id aus stationen.yaml. Kap. 4 und 5 hängen ihre Werkzeuge hinten an.
+- nr: 1
+  station: vor
+  name: Textsorte bestimmen
+  wann: "Gleich am Anfang, noch vor dem ersten Satz: Du weißt, welche Formen du erwarten kannst, etwa ich und du im Dialog."
+- nr: 2
+  station: vor
+  name: Überschrift, Bild und Namen lesen
+  wann: "Bevor du den ersten Satz übersetzt: Daraus stellst du eine Vermutung auf, worum es geht."
+- nr: 3
+  station: vor
+  name: Sachfeld sammeln
+  wann: "Wenn viele Wörter zu einem Thema gehören: Sie verraten, wo die Geschichte spielt und worum es geht."
+- nr: 4
+  station: vor
+  name: Sinnbetont vorlesen
+  wann: "Vor dem Übersetzen: Die Pausen zeigen dir, wo Sätze und Wortgruppen enden."
+- nr: 5
+  station: beim
+  name: Prädikat zuerst
+  wann: "Bei jedem Satz: Erst das Prädikat suchen, dann nach Subjekt, Objekten und dem Rest fragen."
+- nr: 6
+  station: beim
+  name: Satzbild und Einrückmethode
+  wann: "Bei langen Sätzen: Du siehst, was Hauptsatz ist und was als Baustein andockt."
+- nr: 7
+  station: beim
+  name: "Werkbank: erst wörtlich, dann gutes Deutsch"
+  wann: "Wenn die Übersetzung holpert: Spur 1 bleibt nah am Latein, Spur 2 klingt wie Deutsch."
+- nr: 8
+  station: beim
+  name: "Prüfliste: Sinn, Grammatik, Deutsch"
+  wann: "Nach jedem Satz und am Ende: Du findest deine Fehler, bevor andere sie finden."
+- nr: 9
+  station: nach
+  name: Gliederungsband
+  wann: "Nach dem Übersetzen: Abschnitte mit Überschriften zeigen, wie die Geschichte gebaut ist."
+- nr: 10
+  station: nach
+  name: Deuten mit Textbeleg
+  wann: "Wenn du sagen sollst, was du vom Text hältst: Jede Aussage stützt du mit einer Stelle aus dem Text."

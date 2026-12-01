@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="sans-serif" font-size="16">
+<title>Skizze Übersetzungsweg: drei Stationen, je ein Werkzeugkasten; Stand nach Kapitel 2, Seite konstruieren</title>
+<path d="M40 70 H680" stroke="#888" stroke-width="6" stroke-dasharray="14 8"/>
+<g><circle cx="120" cy="70" r="26" fill="#ddd" stroke="#333"/><text x="120" y="76" text-anchor="middle" font-weight="bold">1</text>
+<text x="120" y="122" text-anchor="middle" font-weight="bold">Vor dem Übersetzen</text>
+<rect x="20" y="135" width="200" height="140" fill="none" stroke="#333"/>
+<text x="30" y="160">▪ Textsorte bestimmen</text><text x="30" y="185">▪ Überschrift, Bild, Namen</text><text x="30" y="210">▪ Sachfeld sammeln</text><text x="30" y="235">▪ sinnbetont vorlesen</text></g>
+<g><circle cx="360" cy="70" r="30" fill="#ffe08a" stroke="#333" stroke-width="3"/><text x="360" y="76" text-anchor="middle" font-weight="bold">2</text>
+<text x="360" y="122" text-anchor="middle" font-weight="bold">Beim Übersetzen  ◀ du bist hier</text>
+<rect x="260" y="135" width="200" height="140" fill="none" stroke="#333" stroke-width="3"/>
+<rect x="266" y="143" width="188" height="28" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="272" y="163">★ neu: Prädikat zuerst</text><text x="272" y="195" fill="#999">(noch leer)</text></g>
+<g><circle cx="600" cy="70" r="26" fill="#ddd" stroke="#333"/><text x="600" y="76" text-anchor="middle" font-weight="bold">3</text>
+<text x="600" y="122" text-anchor="middle" font-weight="bold">Nach dem Übersetzen</text>
+<rect x="500" y="135" width="200" height="140" fill="none" stroke="#333"/><text x="510" y="160" fill="#999">(kommt in Kapitel 3)</text></g>
+</svg>
