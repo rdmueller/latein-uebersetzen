@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Bevor ich übersetze
+summary: >-
+  Station 1 des Übersetzungswegs: Textsorte bestimmen, den Text vorerschließen und sinnbetont vorlesen – am Text
+  über den Sänger Arion.
+pages: [das-brauchst-du, textsorten]

@@ -1,0 +1,55 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Wiederholung für Kapitel 1: lateinische Wörter aussprechen und betonen, Wörter nach Sachfeldern ordnen."
+recap: [latein/aussprache-und-betonung, latein/wortfelder-und-sachfelder]
+scope: |
+  Wiederholung von zwei Dingen aus der App „Der Wortbaum“, die Kapitel 1 voraussetzt. Aussprache und Betonung:
+  c klingt wie k, v wie w, ae wie „ai“, qu wie „kw“; ein Strich über einem Vokal heißt lang. Die Paenultima ist die
+  vorletzte Silbe. Ein Wort mit zwei Silben wird auf der ersten betont; ist die Paenultima lang (langer Vokal,
+  Doppellaut oder zwei Konsonanten danach), wird sie betont; ist sie kurz, wird die drittletzte Silbe betont.
+  Wortfamilie, Wortfeld und Sachfeld: Ein Sachfeld sind Wörter, oft verschiedener Wortarten, die zu einem Thema
+  gehören.
+  Nicht hier: neue Regeln, Übungen.
+blocks:
+  - type: section
+    id: aussprache
+    title: Aussprache und Betonung
+    blocks:
+      - type: text
+        text: |
+          Kannst du das schon? **Ich kann lateinische Wörter richtig aussprechen und nach der Paenultima-Regel
+          betonen.** Du brauchst es auf der Seite „Sinnbetont vorlesen“.
+
+          c spricht man wie k, v wie w, ae wie „ai“, qu wie „kw“. Ein Strich über einem Vokal (ā, ē, ī, ō, ū) heißt:
+          lang sprechen. Die **Paenultima** ist die vorletzte Silbe eines Wortes.
+      - type: table
+        caption: Die Paenultima-Regel (betonte Silbe groß)
+        header: [Fall, Betonung]
+        rowHeaders: true
+        rows:
+          - [zwei Silben, "die erste: NAU-ta (Seemann)"]
+          - [Paenultima lang, "die Paenultima: a-MĪ-cus (Freund), pu-EL-la (Mädchen)"]
+          - [Paenultima kurz, "die drittletzte: DO-mi-nus (Herr)"]
+      - type: text
+        text: |
+          Lang ist die Paenultima mit einem langen Vokal, einem Doppellaut (ae, au) oder meist, wenn nach ihrem Vokal
+          zwei Konsonanten folgen (x zählt als zwei). Mehr dazu: [Der Wortbaum, Aussprache](https://rdmueller.github.io/latein-wortbaum/lesen-lernen-ordnen/aussprache/).
+  - type: section
+    id: sachfelder
+    title: Wörter ordnen
+    blocks:
+      - type: text
+        text: |
+          Kannst du das schon? **Ich kann Vokabeln nach Wortfamilien, Wortfeldern und Sachfeldern ordnen.** Du
+          brauchst es auf der Seite „Vor dem Übersetzen erschließen“.
+      - type: table
+        caption: Drei Arten, Wörter zu ordnen
+        header: [Ordnung, Was die Wörter verbindet]
+        rowHeaders: true
+        rows:
+          - [Wortfamilie, "dieselbe Wurzel: amāre (lieben), amīcus (Freund), amīcitia (Freundschaft)"]
+          - [Wortfeld, "ähnliche Bedeutung, dieselbe Wortart: vidēre (sehen), spectāre (anschauen)"]
+          - [Sachfeld, "dasselbe Thema, oft verschiedene Wortarten: bellum (Krieg), mīles (Soldat), pugnāre (kämpfen)"]
+      - type: text
+        text: |
+          Mehr dazu: [Der Wortbaum, Wortfamilien und Sachfelder](https://rdmueller.github.io/latein-wortbaum/lesen-lernen-ordnen/wortfamilien-und-sachfelder/).

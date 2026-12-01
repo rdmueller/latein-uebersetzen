@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Plan: latein-uebersetzen, first version
@@ -37,6 +37,7 @@ Lernende bearbeiten kurze lateinische Lehrtexte auf einem Übersetzungsweg mit d
 - Keine Rahmenfiguren aus der Gegenwart (guess): Die Lehrtexte sind die Geschichte; der Übersetzungsweg mit dem Werkzeugkasten führt durch die App. Klasse 6/7 liegt zwischen „gezeichnete Kinder“ und „Dialog“; die antiken Figuren tragen die Szenen.
 - Sprache: nur Deutsch, Latein als Zielsprache; keine Audios (keine Stimme für Latein, creator's words); Vorlesen über Textmarkierungen.
 - Deuten über `open-task` (Antwort schreiben, mit Punkten und Musterantwort selbst vergleichen) plus Belegauswahl und Zuordnungen (creator's words). `open-task` hält den Entwurf nur in `sessionStorage` des Tabs, sendet nichts (Befund aus dem Runtime-Code).
+- `scope` ja: Die App hat `open-task` (Wiedergabe, Deutung); der Tutor braucht den Rahmen jeder Seite.
 - Komponenten: `Uebersetzungsweg` (Anzeige, Daten `src/data/werkzeuge.yaml`), `Satzbild` (Anzeige, nach #532), `Werkbank` (Anzeige, zwei Spuren + Prüfliste), `Gliederungsband` (Anzeige), `Grenzen` (Übung: Grenzen zwischen Wörtern oder Sätzen setzen). Gründe unter „Content method“ (guess bis zur Bestätigung).
 
 ## Notes
@@ -249,14 +250,14 @@ Lernende bearbeiten kurze lateinische Lehrtexte auf einem Übersetzungsweg mit d
       `npx --no -- lernapps create --archetype explainer`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite vor-dem-uebersetzen/textsorten mit Recap Kapitel 1, Komponente Uebersetzungsweg und src/data/werkzeuge.yaml: zeigt den Weg, vier Arion-Stücke, Übungen und den Abschnitt Werkzeugkasten
+- [x] Musterseite vor-dem-uebersetzen/textsorten mit Recap Kapitel 1, Komponente Uebersetzungsweg und src/data/werkzeuge.yaml: zeigt den Weg, vier Arion-Stücke, Übungen und den Abschnitt Werkzeugkasten
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A

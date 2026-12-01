@@ -1,10 +1,31 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+subject: latein
+title: "Der Übersetzungsweg: Texte erschließen und übersetzen"
+intro: |
+  Einen lateinischen Text bearbeitest du am besten in drei Stationen: Vor dem Übersetzen siehst du dir den Text
+  genau an, beim Übersetzen gehst du Satz für Satz vor, nach dem Übersetzen fragst du, wie der Text gebaut ist und
+  was er bedeutet. An jeder Station
+  sammelst du Werkzeuge in einem Werkzeugkasten. Jedes Kapitel arbeitet an einem kurzen Text, frei nach einer
+  Geschichte aus der Antike: Arion und der Delfin, Androclus und der Löwe, Daedalus und Ikarus. Die lateinischen
+  Texte sind für diese App geschrieben. Für Latein als zweite Fremdsprache, erstes und zweites Lernjahr.
 languages: [de]
-chapters: [thema]
+chapters: [vor-dem-uebersetzen]
+sources:
+  - title: Aulus Gellius, Noctes Atticae 16,19 (Arion), lateinischer Text auf Wikisource
+    url: https://la.wikisource.org/wiki/Noctes_Atticae/Liber_XVI
+scope:
+  text: |
+    Die App zeigt einen Weg, lateinische Texte zu bearbeiten, in drei Stationen. Vor dem Übersetzen bestimmen die
+    Lernenden die Textsorte (Erzählung, Dialog, Brief, Rede), stellen aus Überschrift, Bild, Namen und Sachfeld
+    eine Vermutung über den Inhalt auf und lesen den Text sinnbetont vor. Beim Übersetzen gehen sie Satz für Satz
+    vor: zuerst das Prädikat suchen, dann Subjekt, Objekte und die übrigen Satzglieder (Konstruktionsmethode),
+    lange Sätze im Satzbild gliedern, erst wörtlich und dann in gutem Deutsch übersetzen und die Übersetzung mit
+    der Prüfliste Sinn, Grammatik, Deutsch prüfen. Nach dem Übersetzen gliedern sie den Text in Abschnitte mit
+    Überschriften, geben ihn wieder und deuten ihn mit Textbelegen. Jede Station hat einen Werkzeugkasten, der
+    Seite für Seite wächst. Die Texte sind eigene Lehrtexte frei nach antiken Stoffen; der Wortschatz kommt aus
+    dem ersten und zweiten Lernjahr, alles andere ist angegeben.
+  out:
+    - "Grammatik selbst (Formen, Fälle, Satzglieder): sie steht in den Schwester-Apps und wird nur verlinkt"
+    - "Stilmittel, Erzählperspektive und Verse"
+    - "Arbeit mit dem Wörterbuch, lineares Dekodieren und der Vergleich fremder Übersetzungen (spätere Kapitel)"

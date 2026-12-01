@@ -92,8 +92,11 @@ Die Exercise-ids jeder Seite beginnen mit dem Seitennamen (`textsorten-…`), da
 - Aus #528: Paenultima (vorletzte Silbe), Paenultima-Regel, Sachfeld (Wörter verschiedener Wortarten zu einem
   Thema), Wortfeld, Wortfamilie.
 - Textsorten nur die vier der Karte: Erzählung, Dialog, Brief, Rede. Nicht „Fabel“ (Kap. 7-8 der Karte).
-- Vorlesen: `|` kurze Pause (Grenze einer Wortgruppe), `‖` lange Pause (Satzende); betonte Silbe fett und mit
-  Bindestrichen getrennt (a-**MĪ**-cus) – Legende jedes Mal dazuschreiben.
+- Vorlesen: `|` kurze Pause (Grenze einer Wortgruppe), `‖` lange Pause (Satzende); betonte Silbe in
+  Großbuchstaben, Silben mit Bindestrichen getrennt (a-MĪ-cus), wie in #528 (RŌ-ma) – Legende jedes Mal dazuschreiben.
+- Textsorten-Merkmale nie absolut: „meist“, „oft“ (Erzählung spricht meist niemanden an; im Brief steht die
+  Grußformel in der 3. Person). Ōlim, tum, subitō heißen „Zeitangaben“, nie „Zeitwörter“ (Zeitwort = Verb).
+- Brief: immer „Absender“ und „Empfänger“, nicht „Schreiber“.
 - Aussprache restituiert: c = k, ae = „ai“, v = w. Makrons auf allen lateinischen Wörtern. Namen im deutschen Text
   deutsch und ohne Makron (Arion, Periander, Androclus, Daedalus, Ikarus); im lateinischen Text mit Makron
   (Arīōn, Periandrus).
@@ -161,4 +164,13 @@ Die Exercise-ids jeder Seite beginnen mit dem Seitennamen (`textsorten-…`), da
 
 ## Rules learned from mistakes
 
-None yet.
+- Eine Merke-Aussage über die Beispiele („alle handeln von …“) an jedem Beispiel prüfen (Fachprüfung Musterseite: der
+  Brief sprach nicht von Geld).
+- Ein Merkmal nicht als Regel formulieren, das ein eigenes Beispiel bricht (-t/-nt als Zeichen der Erzählung, aber
+  salūtem dīcit im Brief).
+- Richtige Optionen einer Mehrfachauswahl nicht durch ein gemeinsames Wort oder die Tabellenformulierung verraten;
+  alle Optionen mit demselben Subjekt („Der Text …“).
+- subitō nicht mit einem Zustand im Imperfekt (subitō … erat).
+- Jede Meldung einer falschen Option: ein Satz zur Regel + eine Frage.
+- Auch Dialoge und Übungsstücke, die nicht in der Quelle stehen, als erfunden kennzeichnen.
+- Kein Präsens für Zukunft (crās … nāvigō): Futur ist nicht im erlaubten Bestand.
