@@ -115,6 +115,10 @@ Abschnitt `werkzeugkasten`. Übungen wie gebaut:
 - Aus #528: Paenultima (vorletzte Silbe), Paenultima-Regel, Sachfeld (Wörter verschiedener Wortarten zu einem
   Thema), Wortfeld, Wortfamilie.
 - Textsorten nur die vier der Karte: Erzählung, Dialog, Brief, Rede. Nicht „Fabel“ (Kap. 7-8 der Karte).
+- Kapiteltitel und Stationen: Die Kapitel heißen wie im Auftrag, die Stationen des Weges anders. Kapitel 1 „Bevor
+  ich übersetze“ = Station 1 „Vor dem Übersetzen“; Kapitel 2 „Satz für Satz“ = Station 2 „Beim Übersetzen“;
+  Kapitel 3 „Nach dem Übersetzen“ = Station 3 „Nach dem Übersetzen“. Kap. 4 und 5 fügen Werkzeuge zu den
+  bestehenden Stationen hinzu, keine neue Station.
 - Vorlesen: `|` kurze Pause (Grenze einer Wortgruppe), `‖` lange Pause (Satzende); betonte Silbe in
   Großbuchstaben, Silben mit Bindestrichen getrennt (a-MĪ-cus), wie in #528 (RŌ-ma) – Legende jedes Mal dazuschreiben.
 - Textsorten-Merkmale nie absolut: „meist“, „oft“ (Erzählung spricht meist niemanden an; im Brief steht die
@@ -230,7 +234,10 @@ Abschnitt `werkzeugkasten`. Übungen wie gebaut:
 - subitō nicht mit einem Zustand im Imperfekt (subitō … erat).
 - Jede Meldung einer falschen Option: ein Satz zur Regel + eine Frage.
 - Auch Dialoge und Übungsstücke, die nicht in der Quelle stehen, als erfunden kennzeichnen.
-- Kein Präsens für Zukunft (crās … nāvigō): Futur ist nicht im erlaubten Bestand (außer im Realis mit sī).
+- Lateinische Sätze der App: kein Präsens, wo das Latein ein Futur verlangte (der Fehler war „Crās ad tē nāvigō“ in
+  einem lateinischen Brief; das Futur nāvigābō ist nicht im erlaubten Bestand, also den Satz umbauen). Ausnahme: der
+  Realis mit sī im Präsens. Das gilt nur für das Latein. Im Deutschen ist Präsens mit Zeitangabe für die Zukunft
+  richtig („Morgen segle ich zu dir“) und wird in Übersetzungen als Variante akzeptiert.
 - Keine Regel „Fall, Zahl und Zeit bleiben“: Gutes Deutsch ändert oft den Fall (auf Androclus warten). Richtig:
   „Wer was wem tut, Singular oder Plural, Gegenwart oder Vergangenheit bleiben.“
 - Fakten der Quelle vor jedem Satz prüfen: Der Löwe geht bei Gellius langsam auf Androclus zu (nicht eilen); den

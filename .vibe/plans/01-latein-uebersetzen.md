@@ -314,16 +314,17 @@ Lernende bearbeiten kurze lateinische Lehrtexte auf einem Übersetzungsweg mit d
 - [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
       Creator: Creator · Checkpoint (c): Ja, darf online. PR #1 geht an den Menschen zum Squash-Merge. Entry-Entwurf passt. Nach dem Merge im Plan-PR: Rule learned 7 genauer fassen (Präsens mit Zeitangabe für Zukunft gilt als Variante), Kapiteltitel aus dem Auftrag lassen und im Guide die Zuordnung zu den Stationen nennen.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
       the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
+- [x] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
-- [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
+- [x] Fill the retrospective.
+- [x] Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Eintrag im Fork bereit, Listing-Prüfung bestanden; Listing-PR öffnet der Mensch.
+- [x] If the plan changed since its last push, commit it on `main` and push again.
 
 ### Entry draft
 
@@ -362,12 +363,27 @@ fitness:
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+commit; Recherche und Plan bestätigt (Checkpoint a), Musterseite freigegeben (b), Veröffentlichen freigegeben (c);
+PR #1 als Squash-Commit 6c6f309 auf `main` gemergt (vom Menschen), Pages-Lauf grün, live unter
+https://rdmueller.github.io/latein-uebersetzen/ (Live-Prüfung bei 360 px: 7 Seiten 200, kein seitliches Scrollen,
+Komponenten geladen, keine Skriptfehler). Katalogeintrag im Fork des Creators, Listing-Prüfung bestanden; den
+Listing-PR öffnet der Mensch.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+4 Nachrichten nach der Bestätigung des Plans: (1) Checkpoint (b), Musterseite freigegeben, Aussprache v bleibt wie
+in den Schwester-Apps; (2) Checkpoint (c), Veröffentlichen freigegeben, Rule 7 und Kapiteltitel für den Plan-PR;
+(3) Copilot-Befund zu PR #1: Tausch in der Selbsteinschätzung noch in PR #1; (4) nach dem Merge: Pages-Lauf,
+Live-Prüfung bei 360 px, Plan-PR, Antwort zum Checkpoint „list“.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Stoffe der drei Lehrtexte (Arion, Androclus, Daedalus) – vom Creator bestätigt.
+- Keine Rahmenfiguren aus der Gegenwart – bestätigt.
+- Werkbank mit Nummern an den Wörtern statt Verbindungslinien (Lesbarkeit bei 360 px).
+- Gliederungsband am Arion-Text erklärt, damit die Übung am Daedalus-Text nichts verrät.
+- `Grenzen` als eigene Übung, weil kein Block Grenzen zwischen Wörtern setzen lässt; später um `mindestens` und
+  `vorschlag` erweitert, damit mehrere Gliederungen richtig sind.
+- Suchbegriffe des Katalogeintrags.
+- Die Skills-Aufgabe zum Archetyp übersprungen (vom Orchestrator gesetzt); Repo und Pages nicht selbst eingerichtet
+  (vom Orchestrator angelegt, Pages-API über den Proxy nicht lesbar).
