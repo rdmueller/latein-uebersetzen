@@ -27,15 +27,31 @@ correction. The process is in AGENTS.md; this plan holds the method.
 
 ## Goal
 
-<!-- 1–2 sentences: what learners can do after this increment. -->
+Lernende lesen einen lateinischen Satz linear von links nach rechts, bilden an jedem Wort eine Erwartung und prüfen sie; sie vergleichen verschiedene Übersetzungen eines Textes und begründen, welche besser passt (Stufe 7-8, Kapitel 4).
 
 ## Key decisions
 
-<!-- One line each: decision and reason. Your own choice without the creator: mark "(guess)". -->
+- Kapitel 4 „Linear lesen und Übersetzungen vergleichen“ mit zwei Seiten, wie im Auftrag #537; kein Recap, weil beide `requires` in Kapitel 2 stehen.
+- Branch `increment/7-8` statt `increment/<NN>-<name>` (creator's words).
+- Stoff (guess): Midas und das goldene Geschenk, frei nach Ovid, Metamorphosen 11,85–145 (geprüft in thelatinlibrary.com, ovid.met11). Nicht Pyramus und Thisbe (Selbstmord), Alternative Philemon und Baucis (met. 8,611–724).
+- Werkzeuge 11 „Linear lesen“ und 12 „Übersetzungen vergleichen“, beide an Station 2; die Werkbank bekommt Spur 3 „fremde Übersetzung“ (Auftrag #537) (guess für die Station).
+- Neue Anzeige-Komponente `LinearLesen` (guess): Satz Wort für Wort aufdecken, zu jedem Wort Bestimmung und offene Erwartungen; Übungen mit Blöcken.
+- `grades` danach [6, 7, 8, 9] (creator's words).
 
 ## Notes
 
-<!-- New competencies by chapter (ids of the strand), didactic approach, scope, sources and licences, open questions. -->
+### Kapitel 4 `linear-und-vergleichen` (Stufe 7-8)
+
+- `lineares-dekodieren` – „Ich kann einen Satz Wort für Wort von links nach rechts lesen und dabei Erwartungen bilden und prüfen, wie der Satz weitergeht.“ (requires: satz-konstruieren, satzbild-zeichnen – beide Kap. 2)
+- `uebersetzungen-vergleichen` – „Ich kann verschiedene Übersetzungen eines lateinischen Textes vergleichen und begründen, welche besser passt.“ (requires: zielsprachengerecht-uebersetzen – Kap. 2)
+- Quelle der Karte: `map/latein.yaml` (Fundstellen HE 9, BY L9, NW St1/St2, KC Kap. 6).
+
+### Didaktik
+
+- Linear lesen: jedes Wort bestimmen, eine Erwartung bilden („Akkusativ – ein Prädikat kommt noch“, „quod – ein Nebensatz, sein Prädikat steht am Ende“, „Nominativ Sg. – das Prädikat endet auf -t“), beim nächsten Wort prüfen und korrigieren. Abgrenzung zur Konstruktionsmethode: Linear lesen hilft bei langen Sätzen im Lesefluss, Konstruieren bleibt der Weg, wenn man hängt. Fehler: Erwartung nicht korrigieren; mehrdeutige Endung (-ae, -is) zu früh festlegen.
+- Übersetzungen vergleichen: zwei bis drei selbst geschriebene Übersetzungen (als „fremde Übersetzungen“ erfunden und gekennzeichnet) mit der Prüfliste vergleichen; eine kann gutes Deutsch sein und trotzdem falsch, eine wörtlich und richtig, eine frei und richtig. Begründen mit Textstelle. Fehler: die schönste Übersetzung wählen, ohne am Latein zu prüfen.
+- Umfang: 1 Text (Midas, ca. 10 Sätze), 2 Seiten, Selbsteinschätzung für Kap. 4. Draußen: Wörterbuch, Originaltext (Kap. 5), Stilmittel (#538).
+- Offen: Formen- und Wortbestand für Stufe 7-8 (welche Kapitel der Schwester-Apps); „Regel 96“.
 
 ## Explore
 
@@ -46,24 +62,26 @@ correction. The process is in AGENTS.md; this plan holds the method.
 
 ### Tasks
 
-- [ ] Read the README of the archetype's template (its path is in skill `lernapps-app`): what the app can do now.
+- [x] Read the README of the archetype's template (its path is in skill `lernapps-app`): what the app can do now.
       Tell the creator what is new, if it matters for this increment.
-- [ ] Load the content guide `.agents/skills/app-content/SKILL.md` and read the earlier plans in `.vibe/plans/`: what
+- [x] Load the content guide `.agents/skills/app-content/SKILL.md` and read the earlier plans in `.vibe/plans/`: what
       the app teaches, how its content is made, what is open.
-- [ ] Interview, one topic per question, the creator's words under "Answers": which competencies, chapters or rounds,
+- [x] Interview, one topic per question, the creator's words under "Answers": which competencies, chapters or rounds,
       for which school years; hurdles and examples; the amount; any change of look and feel or of terms. No answer:
       ask once more, then write your assumption with "(guess)".
-- [ ] Load skill `lernapps-content-research`. Research what the content guide does not cover. Write under "Notes":
+- [x] Load skill `lernapps-content-research`. Research what the content guide does not cover. Write under "Notes":
       the new competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
-- [ ] The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
+- [x] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
+- [x] The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
       of exercise): load skills `lernapps-explainer-design` and `lernapps-exercise-patterns`. Else skip this task.
 - [ ] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
       scope, every "(guess)", the sources and what is unchecked. Stop and wait. Changes: change them, then ask again.
 
 ### Answers
 
-<!-- The creator's answers, in their words, one bullet each. -->
+- „Go für Kapitel 4 (Stufe 7-8) von latein-uebersetzen.“ „Inhalt: die 7-8-Kompetenzen der Lernlandkarte, die #537 zugeordnet sind. Zuschnitt am Checkpoint Plan vorschlagen.“ „Gemeinsame Regeln gelten weiter (Regel 96; Schulregel „v wie w“; Satzbild aus #532 wiederverwenden statt neuer Bildwörter). grades danach [6,7,8,9].“
+- Auftrag #537: Kap. 4 „Linear lesen und Übersetzungen vergleichen“ (7-8): lineares-dekodieren, uebersetzungen-vergleichen; Werkbank mit dritter Spur „fremde Übersetzung“.
+- Stolpersteine und Menge: keine Angabe (guess, siehe Notes).
 
 ## Plan
 
