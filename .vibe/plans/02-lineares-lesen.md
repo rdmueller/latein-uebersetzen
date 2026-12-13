@@ -179,7 +179,7 @@ vermieden.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Slice lineares-dekodieren (Musterseite): Komponente LinearLesen mit Logik und Tests, Werkzeug 11 in werkzeuge.yaml, Kapitel 4 linear-und-vergleichen in app.yaml, Seite linear-lesen am Midas-Text Teil 1 (Silen, Bacchus, der Wunsch); kein Sub-Agent, weil Komponente und geteilte Dateien
-- [ ] Slice uebersetzungen-vergleichen: Werkbank mit Spur 3 fremde Übersetzung, Werkzeug 12, Seite vergleichen am Midas-Text Teil 2 (Gold, Hunger, Bitte, Paktolos), Selbsteinschätzung Kapitel 4; kein Sub-Agent, weil er auf Slice 1 aufbaut
+- [x] Slice uebersetzungen-vergleichen: Werkbank mit Spur 3 fremde Übersetzung, Werkzeug 12, Seite vergleichen am Midas-Text Teil 2 (Gold, Hunger, Bitte, Paktolos), Selbsteinschätzung Kapitel 4; kein Sub-Agent, weil er auf Slice 1 aufbaut
 <!-- tasks: slices (2 added): one per competency, as written in Plan -->
 - [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
       the creator and go on. A new pattern: load skill `lernapps-learner-check`, do its learner check, fix what it

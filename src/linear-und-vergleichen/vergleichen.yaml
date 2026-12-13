@@ -1,0 +1,397 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Übersetzungen vergleichen
+description: "Mehrere Übersetzungen eines lateinischen Satzes am Latein prüfen und begründen, welche besser passt – und was nur Geschmack ist."
+competencies: [uebersetzungen-vergleichen]
+scope: |
+  Neues Werkzeug für Station 2 (Stufe 7-8). Hat man mehrere Übersetzungen eines Satzes (eigene, von anderen, aus
+  einem Buch), prüft man jede mit der Prüfliste (Sinn, Grammatik, Deutsch) am Latein. Unterschiede sind entweder
+  Geschmack (Wortwahl mit passender Bedeutung, Wortstellung im Deutschen, Präteritum oder Perfekt im Deutschen) oder
+  ein Fehler (Fall, Zahl oder Person passen nicht zum Latein; Bedeutung verändert; etwas weggelassen oder
+  dazuerfunden). Die schönste Übersetzung ist nicht immer die richtige. Begründen heißt: die Stelle im Latein nennen
+  und sagen, ob es ein Fehler ist oder Geschmack. Alle „fremden Übersetzungen“ auf der Seite sind selbst geschrieben.
+  Text: „Midās et aurum“, frei nach Ovid, Metamorphosen 11,85–145, Teil 2: Was Midas berührt, wird Gold (Zweig,
+  Stein, Erdscholle, Ähren, Apfel, das Wasser über seinen Händen); beim Mahl werden Brot und Wein zu Gold; er kann
+  weder essen noch trinken und bittet Bacchus um Hilfe; Bacchus schickt ihn zur Quelle des Paktolos bei Sardes;
+  Midas wäscht sich dort, das Gold geht in den Fluss über, der seitdem Gold führt. Nicht hier: Stilmittel,
+  Originaltext.
+blocks:
+  - type: section
+    id: einstieg
+    title: Drei Übersetzungen, ein Satz
+    blocks:
+      - type: text
+        text: |
+          Midas hat sein Geschenk: Alles, was er berührt, wird Gold. Bald hat er Hunger. Drei Leute haben den Satz
+          dazu übersetzt. Die Übersetzungen auf dieser Seite sind selbst geschrieben, wie sie Lernende schreiben
+          könnten.
+
+          Nach dieser Seite kannst du verschiedene Übersetzungen eines lateinischen Satzes vergleichen und begründen,
+          welche besser passt. Du brauchst dazu die Werkbank und die Prüfliste aus Kapitel 2.
+      - type: single-choice
+        id: vergleichen-einstieg
+        text: "„Nunc Midās nec edere nec bibere poterat.“ (nec … nec: weder … noch; edere: essen; bibere: trinken) Welche Übersetzung ist falsch?"
+        options:
+          - text: "„Jetzt konnte Midas weder essen noch trinken.“"
+            correct: false
+            info: "Prüf jedes Wort am Latein: nunc, nec … nec, edere, bibere, poterat. Passt alles?"
+          - text: "„Nun konnte Midas nichts mehr essen und nichts mehr trinken.“"
+            correct: false
+            info: "Freier gesagt als wörtlich – aber hakt Sinn oder Grammatik am Latein?"
+          - text: "„Nun wollte Midas weder essen noch trinken – so groß war sein Kummer.“"
+            correct: true
+            info: "Der Satz klingt schön, aber poterat ist eine Form von posse (können), nicht wollen. Und den Kummer erfindet er dazu."
+        explanation: "Die schönste Übersetzung ist nicht immer die richtige."
+  - type: section
+    id: erklaerung
+    title: Geschmack ist kein Fehler
+    blocks:
+      - type: text
+        text: |
+          Zwei richtige Übersetzungen können verschieden klingen. Ob eine falsch ist, zeigt nur der Vergleich mit dem
+          Latein. Auf der Werkbank steht dafür eine dritte Spur: die **fremde Übersetzung**.
+      - type: vue-component
+        component: Werkbank
+        props:
+          latein:
+            - { text: Sed, nr: 1 }
+            - { text: pānis, nr: 2 }
+            - { text: quem, nr: 3 }
+            - { text: rēx, nr: 4 }
+            - { text: tetigit, nr: 5 }
+            - { text: aurum erat, nr: 6 }
+          spuren:
+            - name: "Spur 1: wörtlich"
+              teile:
+                - { text: Aber, nr: 1 }
+                - { text: das Brot, nr: 2 }
+                - { text: welches, nr: 3 }
+                - { text: der König, nr: 4 }
+                - { text: berührte, nr: 5 }
+                - { text: war Gold, nr: 6 }
+            - name: "Spur 2: gutes Deutsch"
+              teile:
+                - { text: Doch, nr: 1 }
+                - { text: das Brot, nr: 2 }
+                - { text: das, nr: 3 }
+                - { text: der König, nr: 4 }
+                - { text: anfasste, nr: 5 }
+                - { text: war aus Gold, nr: 6 }
+            - name: "Spur 3: fremde Übersetzung"
+              teile:
+                - { text: Doch, nr: 1 }
+                - { text: das Brot, nr: 2 }
+                - { text: das, nr: 3 }
+                - { text: den König, nr: 4 }
+                - { text: berührte, nr: 5 }
+                - { text: war golden, nr: 6 }
+          pruefliste:
+            - punkt: Sinn
+              ergebnis: "Das Brot berührt den König? Bei Midas ist es umgekehrt: Was er berührt, wird Gold."
+              ok: false
+            - punkt: Grammatik
+              ergebnis: "rēx ist Nominativ, also das Subjekt des Relativsatzes; quem ist der Akkusativ: das Brot, das der König berührte."
+              ok: false
+            - punkt: Deutsch
+              ergebnis: "Der Satz klingt wie Deutsch."
+              ok: true
+          texte:
+            latein: Latein
+            neu: neu im Deutschen
+            pruefliste: "Prüfliste zur fremden Übersetzung"
+            ok: passt
+            nichtOk: hakt
+        nojs: |
+          Werkbank zu „Sed pānis, quem rēx tetigit, aurum erat.“ Latein: Sed (1) pānis (2) quem (3) rēx (4) tetigit
+          (5) aurum erat (6). Spur 1 wörtlich: Aber (1) das Brot (2) welches (3) der König (4) berührte (5) war Gold
+          (6). Spur 2 gutes Deutsch: Doch (1) das Brot (2) das (3) der König (4) anfasste (5) war aus Gold (6). Spur
+          3 fremde Übersetzung: Doch (1) das Brot (2) das (3) den König (4) berührte (5) war golden (6). Prüfliste zur
+          fremden Übersetzung: Sinn hakt (das Brot berührt den König?); Grammatik hakt (rēx ist Nominativ, quem
+          Akkusativ); Deutsch passt.
+      - type: text
+        text: |
+          Spur 1 und Spur 2 sind beide richtig: „Aber“ oder „Doch“, „berührte“ oder „anfasste“ ist Geschmack. Spur 3
+          klingt gut, hat aber einen Fehler im Fall.
+      - type: table
+        caption: Geschmack oder Fehler?
+        header: [Unterschied, Was ist es?]
+        rowHeaders: true
+        rows:
+          - ["Ein anderes Wort mit passender Bedeutung (berührte / fasste an)", Geschmack]
+          - ["Eine andere Wortstellung im Deutschen", Geschmack]
+          - ["Präteritum oder Perfekt im Deutschen (berührte / hat berührt)", Geschmack]
+          - ["Fall, Zahl oder Person passen nicht zum Latein", Fehler]
+          - ["Ein Wort mit anderer Bedeutung (konnte → wollte)", Fehler]
+          - ["Etwas Wichtiges weggelassen oder dazuerfunden", Fehler]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Ein Unterschied ist ein Fehler, wenn Sinn oder Grammatik nicht zum Latein passen. Darum prüfst du jede
+              Übersetzung am Latein – auch die schönste. Begründen heißt: die Stelle im Latein nennen und sagen, ob es ein
+              Fehler ist oder Geschmack.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: Midās
+            forms: [Midae]
+            gender: m
+            source: Midas (König von Phrygien)
+          - target: Bacchus
+            forms: [Bacchī]
+            gender: m
+            source: Bacchus, Gott des Weines und der Feste
+          - target: tangere, tangō, tetigī
+            source: berühren
+          - target: rāmus
+            forms: [rāmī]
+            gender: m
+            source: der Zweig, der Ast
+          - target: statim
+            source: sofort
+          - target: aureus, aurea, aureum
+            source: golden, aus Gold
+          - target: aurum
+            forms: [aurī]
+            gender: n
+            source: das Gold
+          - target: saxum
+            forms: [saxī]
+            gender: n
+            source: der Stein
+          - target: glaeba
+            forms: [glaebae]
+            gender: f
+            source: die Erdscholle
+          - target: spīca
+            forms: [spīcae]
+            gender: f
+            source: die Ähre
+          - target: pōmum
+            forms: [pōmī]
+            gender: n
+            source: der Apfel, das Obst
+          - target: carpere, carpō, carpsī
+            source: pflücken
+          - target: omnia
+            source: alles
+          - target: ubi
+            source: als, sobald
+          - target: aqua
+            forms: [aquae]
+            gender: f
+            source: das Wasser
+          - target: manus
+            forms: [manūs]
+            gender: f
+            source: die Hand
+          - target: fundere, fundō, fūdī
+            source: gießen
+          - target: fluere, fluō
+            source: fließen
+          - target: servus
+            forms: [servī]
+            gender: m
+            source: der Sklave, der Diener
+          - target: mēnsa
+            forms: [mēnsae]
+            gender: f
+            source: der Tisch
+          - target: pōnere, pōnō, posuī
+            source: (hin)stellen, setzen
+          - target: pānis
+            forms: [pānis]
+            gender: m
+            source: das Brot
+          - target: vīnum
+            forms: [vīnī]
+            gender: n
+            source: der Wein
+          - target: rēx
+            forms: [rēgis]
+            gender: m
+            source: der König
+          - target: quī, quae, quod
+            source: der, die, das (Relativpronomen); quem – den
+          - target: ōs
+            forms: [ōris]
+            gender: n
+            source: der Mund
+          - target: eius
+            source: sein, ihr (Genitiv von is, ea)
+          - target: nunc
+            source: jetzt, nun
+          - target: nec … nec
+            source: weder … noch
+          - target: edere
+            source: essen
+          - target: bibere
+            source: trinken
+          - target: posse, possum, potuī
+            source: können
+          - target: itaque
+            source: deshalb
+          - target: ōrāre, ōrō, ōrāvī
+            source: bitten
+          - target: līberāre, līberō, līberāvī
+            source: befreien
+          - target: respondēre, respondeō, respondī
+            source: antworten
+          - target: ī!
+            source: geh! (Imperativ von īre)
+          - target: fōns
+            forms: [fontis]
+            gender: m
+            source: die Quelle
+          - target: Pactōlus
+            forms: [Pactōlī]
+            gender: m
+            source: der Paktolos (ein Fluss in Lydien, heute in der Türkei)
+          - target: prope Sardēs
+            source: bei Sardes (Hauptstadt von Lydien)
+          - target: ibi
+            source: dort
+          - target: corpus
+            forms: [corporis]
+            gender: n
+            source: der Körper
+          - target: lavāre, lavō, lāvī
+            source: waschen
+          - target: trānsīre, trānseō, trānsiī
+            source: hinübergehen, übergehen
+          - target: flūmen
+            forms: [flūminis]
+            gender: n
+            source: der Fluss
+          - target: ex eō tempore
+            source: seit dieser Zeit, seitdem
+          - target: portāre, portō, portāvī
+            source: tragen, mit sich führen
+  - type: section
+    id: text
+    title: "Der Text: Midas, Teil 2"
+    blocks:
+      # reading-text
+      - type: text
+        text: |
+          **Midās et aurum** (frei nach Ovid, Metamorphosen 11,85–145)
+
+          (7) Midās laetus rāmum tetigit: Statim rāmus aureus erat. (8) Tum saxum et glaebam tetigit, spīcās et
+          pōmum carpsit – omnia aurea erant. (9) Ubi aquam in manūs fūdit, etiam aqua aurea fluēbat. (10) Tum servī
+          mēnsam cum pāne et vīnō posuērunt. (11) Sed pānis, quem rēx tetigit, aurum erat, et vīnum in ōre eius aurum
+          erat. (12) Nunc Midās nec edere nec bibere poterat; itaque Bacchum ōrāvit: „Līberā mē!“ (13) Bacchus
+          respondit: „Ī ad fontem Pactōlī prope Sardēs et ibi corpus lavā!“ (14) Midās in fonte corpus lāvit, et
+          aurum ex corpore in flūmen trānsiit. Ex eō tempore Pactōlus aurum portat.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: vergleichen-besser
+        text: "Satz 9: „Ubi aquam in manūs fūdit, etiam aqua aurea fluēbat.“ A: „Als er Wasser über seine Hände goss, floss auch das Wasser golden.“ B: „Als er die Hände ins Wasser tauchte, wurde das Wasser zu Gold.“ Welche passt besser?"
+        options:
+          - text: "B, denn sie klingt lebendiger."
+            correct: false
+            info: "Klang ist Geschmack. Was ist in Satz 9 das Akkusativ-Objekt von fūdit – das Wasser oder die Hände?"
+          - text: "A, denn aquam ist das Objekt von fūdit: Er gießt Wasser über die Hände."
+            correct: true
+            info: "B macht aus „Wasser gießen“ „Hände tauchen“: Das ist ein Fehler am Latein, kein Geschmack."
+          - text: "Beide passen gleich gut, der Unterschied ist Geschmack."
+            correct: false
+            info: "Geschmack ist es nur, wenn Sinn und Grammatik bei beiden stimmen. Was gießt Midas?"
+        explanation: "Besser ist die Übersetzung, die zum Latein passt."
+      - type: multiple-choice
+        id: vergleichen-aussagen
+        text: "Satz 10: „Tum servī mēnsam cum pāne et vīnō posuērunt.“ A: „Dann stellten die Sklaven einen Tisch mit Brot und Wein hin.“ B: „Dann stellte der Diener einen Tisch mit Brot und Wein hin.“ Welche Aussagen stimmen? Wähle alle passenden."
+        options:
+          - text: "A ist falsch, weil sie „Sklaven“ statt „Diener“ sagt."
+            correct: false
+            info: "Schau im Wortblock bei servus nach. Ist das ein Fehler oder Geschmack?"
+          - text: "B hat einen Fehler in der Zahl."
+            correct: true
+            info: "servī und posuērunt (-nt) sind Plural: mehrere Diener."
+          - text: "A hat einen Fehler in der Zeit: posuērunt ist Präsens."
+            correct: false
+            info: "posuērunt hat die Perfekt-Endung -ērunt. Welche Zeit ist das?"
+          - text: "„Sklaven“ oder „Diener“ ist hier Geschmack."
+            correct: true
+            info: "servus kann beides heißen: Beide Wörter treffen den Sinn."
+        explanation: "Die Zahl ist ein Fehler, die Wortwahl Geschmack."
+      - type: matching
+        id: vergleichen-art
+        text: "Satz 7: „Midās laetus rāmum tetigit: Statim rāmus aureus erat.“ Zwei Übersetzungen unterscheiden sich so. Was ist es?"
+        pairs:
+          - left: "„berührte“ oder „fasste an“"
+            right: "Geschmack: Wortwahl"
+          - left: "„Sofort war der Zweig golden.“ oder „Der Zweig war sofort golden.“"
+            right: "Geschmack: Wortstellung"
+          - left: "„der Zweig“ oder „die Zweige“"
+            right: "Fehler: Zahl"
+          - left: "„Midas berührte den Zweig“ oder „Der Zweig berührte Midas“"
+            right: "Fehler: Fall (wer tut was wem)"
+        explanation: "Geschmack ändert nur das Deutsche, ein Fehler den Sinn."
+      - type: open-task
+        id: vergleichen-begruenden
+        task: "Satz 13: „Ī ad fontem Pactōlī prope Sardēs et ibi corpus lavā!“ A: „Geh zur Quelle des Paktolos bei Sardes und wasch dort deinen Körper!“ B: „Geh zum Fluss Paktolos bei Sardes und bade dort!“ Welche passt besser? Begründe in zwei bis drei Sätzen und vergleiche danach mit den Punkten."
+        points:
+          - text: "Du nennst die besser passende Übersetzung: A."
+            kind: form
+          - text: "Du nennst die Stelle im Latein: fontem heißt „die Quelle“, nicht „der Fluss“."
+            source: /linear-und-vergleichen/vergleichen/#woerter
+          - text: "Du sagst, dass das ein Fehler ist und kein Geschmack: B verändert die Bedeutung."
+            source: /linear-und-vergleichen/vergleichen/#erklaerung
+          - text: "Du erkennst: „bade dort“ sagt dasselbe wie „wasch dort deinen Körper“ – das ist Geschmack."
+            source: /linear-und-vergleichen/vergleichen/#erklaerung
+        solution: |
+          Es gibt mehr als eine gute Begründung. Zwei Beispiele:
+
+          „A passt besser. In B steht „zum Fluss“, aber fontem heißt „die Quelle“. Das ist ein Fehler in der
+          Bedeutung. „Bade dort“ ist dagegen nur Geschmack.“
+
+          „A passt besser, weil sie fontem richtig mit „Quelle“ übersetzt. B verändert die Bedeutung: Midas soll zur
+          Quelle gehen, nicht irgendwo in den Fluss. „Wasch deinen Körper“ und „bade“ meinen hier dasselbe.“
+  - type: section
+    id: werkzeugkasten
+    title: Zwei neue Werkzeuge für Station 2
+    blocks:
+      - type: vue-component
+        component: Uebersetzungsweg
+        props:
+          werkzeuge: { data: werkzeuge }
+          stationen: { data: stationen }
+          bis: 12
+          neu: [12]
+          aktiv: beim
+          texte:
+            station: Station
+            neu: neu
+            hier: Du bist hier
+            leer: noch leer
+            kasten: Werkzeugkasten
+            wann: "Wann hilft es?"
+        nojs: |
+          Der Übersetzungsweg: Station 1 hat vier Werkzeuge. Station 2 „Beim Übersetzen“ (hier bist du) hat „Prädikat
+          zuerst“, „Satzbild und Einrückmethode“, „Werkbank“, „Prüfliste“, „Linear lesen“ und neu: „Übersetzungen
+          vergleichen“ (wenn du mehrere Übersetzungen hast: mit der Prüfliste am Latein prüfen, welche passt und was
+          nur Geschmack ist). Station 3 hat „Gliederungsband“ und „Deuten mit Textbeleg“.
+      - type: matching
+        id: vergleichen-werkzeug
+        text: Welches Werkzeug hilft in welcher Lage?
+        pairs:
+          - left: "Du liest einen langen Satz im Fluss und willst nicht springen."
+            right: Linear lesen
+          - left: "Du hängst in einem Satz fest und weißt nicht, wer was tut."
+            right: Prädikat zuerst
+          - left: "Im Buch und bei dir stehen zwei verschiedene Übersetzungen."
+            right: Übersetzungen vergleichen
+        explanation: "Linear lesen für den Fluss, „Prädikat zuerst“, wenn es hakt, Vergleichen, wenn es mehrere Fassungen gibt."
+      - type: text
+        text: |
+          Rückblick auf Kapitel 4: Du liest einen Satz linear und prüfst deine Erwartungen. Du vergleichst
+          Übersetzungen am Latein und trennst Geschmack von Fehlern. Midas ist das goldene Geschenk los – und der
+          Paktolos führt seitdem Gold.
