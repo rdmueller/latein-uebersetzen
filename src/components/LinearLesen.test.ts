@@ -1,5 +1,5 @@
 import { expect, test } from "vite-plus/test";
-import { probleme, schritt, zeile } from "./LinearLesen.ts";
+import { gruppen, probleme, schritt, zeile } from "./LinearLesen.ts";
 
 const schritte = [
   { text: "Midās", bestimmung: "Nom. Sg.", erwartung: "Prädikat auf -t", rolle: "subjekt", fest: 7 },
@@ -38,6 +38,7 @@ test("at the start nothing is shown", () => {
 test("an ambiguous word stays open until the word that settles it", () => {
   const vor = zeile(schritte, 4);
   expect(vor[3]).toMatchObject({ sichtbar: true, offen: true, nebensatz: true });
+  expect(zeile(schritte, 1)[3]).toMatchObject({ sichtbar: false, nebensatz: true });
   expect(vor[3]?.rolle).toBeUndefined();
   expect(vor[1]?.rolle).toBe("akkobjekt");
   expect(vor[4]?.aktuell).toBe(true);
@@ -45,6 +46,16 @@ test("an ambiguous word stays open until the word that settles it", () => {
   expect(nach[3]).toMatchObject({ rolle: "subjekt", offen: false });
   expect(nach[0]?.offen).toBe(true);
   expect(zeile(schritte, 7)[0]?.rolle).toBe("subjekt");
+});
+
+test("consecutive words of a subordinate clause form one group", () => {
+  const g = gruppen(zeile(schritte, 7));
+  expect(g.map((x) => [x.nebensatz, x.woerter.map((w) => w.text)])).toEqual([
+    [false, ["Midās", "Sīlēnum"]],
+    [true, ["quem", "agricolae", "ad eum", "dūxerant"]],
+    [false, ["benignē", "accēpit"]],
+  ]);
+  expect(gruppen(zeile(schritte, 1)).map((x) => x.nebensatz)).toEqual([false, true, false]);
 });
 
 test("the step stays within the sentence", () => {

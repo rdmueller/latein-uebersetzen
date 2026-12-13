@@ -5,7 +5,7 @@
 // certain; before that they stand in a dotted grey frame ("offen"). Words of a subordinate clause stand in a grey
 // frame. Display only; the model is in LinearLesen.ts.
 import { computed, ref } from "vue";
-import { schritt, zeile } from "./LinearLesen.ts";
+import { gruppen, schritt, zeile } from "./LinearLesen.ts";
 
 const props = defineProps<{
   /** One step per word: text, Bestimmung, Erwartung, optional geklaert, rolle, fest (index), nebensatz. */
@@ -28,8 +28,10 @@ const props = defineProps<{
     linie: string;
   }[];
   deutsch: string;
-  /** The labels: weiter, zurueck, neu, start, wort ("Wort {n} von {m}"), bestimmung, erwartung, geklaert, deutsch, legende, offen, nebensatz. */
+  /** The labels: weiter, zurueck, neu, aufloesen, denk ("Was ist das Wort, was erwartest du?"), start, wort ("Wort {n} von {m}"), bestimmung, erwartung, geklaert, deutsch, legende, offen, nebensatz. */
   texte: {
+    aufloesen: string;
+    denk: string;
     weiter: string;
     zurueck: string;
     neu: string;
@@ -46,13 +48,16 @@ const props = defineProps<{
 }>();
 
 const index = ref(-1);
+const offen = ref(false);
 const woerter = computed(() => zeile(props.schritte, index.value));
+const teile = computed(() => gruppen(woerter.value));
 const aktuell = computed(() => (index.value >= 0 ? props.schritte[index.value] : undefined));
 const ende = computed(() => index.value === props.schritte.length - 1);
 const benutzt = computed(() => props.rollen.filter((r) => props.schritte.some((s) => s.rolle === r.id)));
 
 function gehe(richtung: number): void {
   index.value = richtung === 0 ? -1 : schritt(index.value, richtung, props.schritte.length);
+  offen.value = richtung < 0;
 }
 
 function stil(id: string | undefined): Record<string, string> {
@@ -66,16 +71,20 @@ const linie = (id: string | undefined) => `ll-linie-${props.rollen.find((x) => x
   <div class="ll">
     <p class="ll-zeile" lang="la">
       <span
-        v-for="(w, i) in woerter"
-        :key="i"
-        class="ll-wort"
-        :class="[
-          w.sichtbar ? (w.rolle ? linie(w.rolle) : 'll-offen') : 'll-verdeckt',
-          { 'll-aktuell': w.aktuell, 'll-ns': w.nebensatz },
-        ]"
-        :style="stil(w.rolle)"
-        >{{ w.sichtbar ? w.text : "···" }}</span
+        v-for="(g, k) in teile"
+        :key="k"
+        class="ll-gruppe"
+        :class="{ 'll-ns': g.nebensatz && g.woerter.some((w) => w.sichtbar) }"
       >
+        <span
+          v-for="w in g.woerter"
+          :key="w.i"
+          class="ll-wort"
+          :class="[w.sichtbar ? (w.rolle ? linie(w.rolle) : 'll-offen') : 'll-verdeckt', { 'll-aktuell': w.aktuell }]"
+          :style="stil(w.rolle)"
+          >{{ w.sichtbar ? w.text : "···" }}</span
+        >
+      </span>
     </p>
     <div class="ll-knoepfe">
       <button type="button" :disabled="index < 0" @click="gehe(-1)">◀ {{ texte.zurueck }}</button>
@@ -88,18 +97,24 @@ const linie = (id: string | undefined) => `ll-linie-${props.rollen.find((x) => x
           {{ texte.wort.replace("{n}", String(index + 1)).replace("{m}", String(schritte.length)) }}:
           <span lang="la">{{ aktuell.text }}</span>
         </p>
-        <p>
-          <strong>{{ texte.bestimmung }}</strong> {{ aktuell.bestimmung }}
-        </p>
-        <p v-if="aktuell.geklaert">
-          <strong>{{ texte.geklaert }}</strong> {{ aktuell.geklaert }}
-        </p>
-        <p>
-          <strong>{{ texte.erwartung }}</strong> {{ aktuell.erwartung }}
-        </p>
-        <p v-if="ende" class="ll-deutsch">
-          <strong>{{ texte.deutsch }}</strong> {{ deutsch }}
-        </p>
+        <template v-if="!offen">
+          <p>{{ texte.denk }}</p>
+          <button type="button" class="ll-aufloesen" @click="offen = true">{{ texte.aufloesen }}</button>
+        </template>
+        <template v-else>
+          <p>
+            <strong>{{ texte.bestimmung }}</strong> {{ aktuell.bestimmung }}
+          </p>
+          <p v-if="aktuell.geklaert">
+            <strong>{{ texte.geklaert }}</strong> {{ aktuell.geklaert }}
+          </p>
+          <p>
+            <strong>{{ texte.erwartung }}</strong> {{ aktuell.erwartung }}
+          </p>
+          <p v-if="ende" class="ll-deutsch">
+            <strong>{{ texte.deutsch }}</strong> {{ deutsch }}
+          </p>
+        </template>
       </template>
       <p v-else>{{ texte.start }}</p>
     </div>
@@ -140,6 +155,23 @@ const linie = (id: string | undefined) => `ll-linie-${props.rollen.find((x) => x
     --rolle: var(--rolle-dunkel, var(--page-muted));
   }
 }
+.ll-gruppe {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 0.7rem;
+  padding: 0 0.3rem;
+  border-radius: 0.4rem;
+}
+.ll-aufloesen {
+  min-height: 44px;
+  padding: 0.3rem 0.9rem;
+  border: 2px solid var(--page-accent);
+  border-radius: 0.4rem;
+  background: var(--page-accent);
+  color: var(--page-on-accent);
+  font: inherit;
+  cursor: pointer;
+}
 .ll-zeile {
   display: flex;
   flex-wrap: wrap;
@@ -156,8 +188,7 @@ const linie = (id: string | undefined) => `ll-linie-${props.rollen.find((x) => x
   border-radius: 0.3rem;
 }
 .ll-ns {
-  outline: 2px solid var(--page-border);
-  outline-offset: 2px;
+  border: 2px solid var(--page-muted);
   background: var(--page-background);
 }
 .ll-aktuell {

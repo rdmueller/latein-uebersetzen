@@ -8,7 +8,7 @@ scope: |
   und korrigiert sie. Signale: ein Nominativ – wenn er das Subjekt ist, passt das Prädikat in der Zahl (-t, -nt);
   ein Akkusativ – wenn das Prädikat noch nicht da war, kommt es noch; quī, quae, quem – ein Relativsatz, sein
   Prädikat steht meist an seinem Ende; quod – Relativpronomen (Neutrum) oder Subjunktion „weil“ (auch „dass“), erst
-  das nächste Wort klärt es; postquam, sī – ein Nebensatz; ein Verb des Sagens, Meinens, Wissens oder Wahrnehmens mit
+  ein späteres Wort klärt es, oft das Prädikat des Nebensatzes; postquam, sī – ein Nebensatz; ein Verb des Sagens, Meinens, Wissens oder Wahrnehmens mit
   einem Akkusativ – vielleicht ein AcI, ein Infinitiv kommt. Mehrdeutige Endungen (agricolae: Gen. Sg., Dat. Sg., Nom.
   Pl., Vok. Pl.) bleiben offen, bis ein späteres Wort sie klärt. Linear lesen hilft im Lesefluss; wer festhängt,
   konstruiert (Prädikat zuerst). Text: „Midās et aurum“, frei nach Ovid, Metamorphosen 11,85–145, Teil 1: Phrygische
@@ -28,10 +28,10 @@ blocks:
           hier sind frei danach geschrieben.
 
           Nach dieser Seite kannst du einen Satz Wort für Wort von links nach rechts lesen und dabei Erwartungen bilden
-          und prüfen. Du brauchst dazu die Konstruktionsmethode und das Satzbild aus Kapitel 2.
+          und prüfen. Du brauchst dazu die Konstruktionsmethode („Prädikat zuerst“) und das Satzbild aus Kapitel 2.
       - type: single-choice
         id: linear-lesen-einstieg
-        text: "Ein Satz beginnt so: „Ōlim agricolae Phrygiī …“ (ōlim: einst; agricola: der Bauer; Phrygius: aus Phrygien). Angenommen, agricolae ist das Subjekt: Auf welche Endung muss das Prädikat dann enden?"
+        text: "Ein Satz beginnt so: „Ōlim agricolae Phrygiī …“ (ōlim: einst; agricola: der Bauer; Phrygius: aus Phrygien). Angenommen, agricolae ist das Subjekt: Auf welche Endung endet das Prädikat dann meist?"
         options:
           - text: "-t"
             correct: false
@@ -39,10 +39,10 @@ blocks:
           - text: "-nt"
             correct: true
             info: "Als Subjekt ist agricolae Nominativ Plural: Das Prädikat endet auf -nt."
-          - text: "-mus"
+          - text: "-ae, wie agricolae"
             correct: false
-            info: "-mus heißt wir. Spricht hier jemand von sich selbst?"
-        explanation: "Schon vor dem Prädikat weißt du, wie es aussehen muss, wenn deine Annahme stimmt."
+            info: "Das Prädikat hat eine Personalendung. Welche zeigt die 3. Person Plural?"
+        explanation: "Schon vor dem Prädikat weißt du, wie es meist aussieht."
   - type: section
     id: erklaerung
     title: Jedes Wort weckt eine Erwartung
@@ -61,14 +61,16 @@ blocks:
               erwartung: "Wenn Midās das Subjekt ist, endet das Prädikat auf -t. Es kommt noch."
               rolle: subjekt
               fest: 7
-            - text: Sīlēnum
+            - text: Sīlēnum,
               bestimmung: "Akkusativ Sg.: Wen oder was?"
-              erwartung: "Das Prädikat war noch nicht da: Es kommt noch und sagt, was Midas mit Silen tut."
+              erwartung: "Wenn Sīlēnum das Akk.-Objekt ist: Das Prädikat kommt noch und sagt, was Midas mit Silen tut."
               rolle: akkobjekt
+              fest: 7
             - text: quem
-              bestimmung: "Relativpronomen, Akkusativ Sg. m.: Es bezieht sich auf Sīlēnum."
+              bestimmung: "Relativpronomen, m. Sg., Akk.: bezieht sich wohl auf das Wort davor, Sīlēnum. Der Akkusativ gilt im Relativsatz."
               erwartung: "Ein Relativsatz beginnt. Er hat ein eigenes Subjekt und ein Prädikat, meist an seinem Ende."
               rolle: akkobjekt
+              fest: 5
               nebensatz: true
             - text: agricolae
               bestimmung: "a-Deklination: Gen. Sg., Dat. Sg., Nom. Pl. oder Vok. Pl. – noch offen."
@@ -77,23 +79,23 @@ blocks:
               fest: 5
               nebensatz: true
             - text: ad eum
-              bestimmung: "Präposition mit Akkusativ: zu ihm, also zu Midas."
+              bestimmung: "ad mit Akkusativ; eum: Akk. Sg. m. von is – zu ihm, also zu Midas."
               erwartung: "Das Prädikat des Relativsatzes fehlt noch."
               rolle: adverbiale
               nebensatz: true
-            - text: dūxerant
+            - text: dūxerant,
               bestimmung: "3. Person Pl. Plusquamperfekt: sie hatten gebracht."
-              geklaert: "-nt passt zu agricolae: Es ist Nominativ Plural, das Subjekt des Relativsatzes. Der Relativsatz ist zu Ende."
+              geklaert: "-nt passt zu agricolae: Es ist Nominativ Plural, das Subjekt des Relativsatzes, und quem ist sein Objekt. Wer agricolae als Genitiv (der Bauern) erwartet hat, korrigiert jetzt. Das Komma zeigt: Der Relativsatz ist zu Ende."
               erwartung: "Jetzt geht der Hauptsatz weiter. Sein Prädikat fehlt noch."
               rolle: praedikat
               nebensatz: true
             - text: benignē
               bestimmung: "Adverb: freundlich. Wie?"
-              erwartung: "Gleich kommt das Prädikat des Hauptsatzes."
+              erwartung: "Das Prädikat des Hauptsatzes fehlt noch."
               rolle: adverbiale
-            - text: accēpit
+            - text: accēpit.
               bestimmung: "3. Person Sg. Perfekt: er nahm auf."
-              geklaert: "-t passt zu Midās: Midās ist das Subjekt, Sīlēnum das Objekt. Der Satz ist zu Ende."
+              geklaert: "-t passt zu Midās: Midās ist das Subjekt, Sīlēnum das Akk.-Objekt. Der Punkt zeigt das Satzende."
               erwartung: "Keine offene Erwartung mehr."
               rolle: praedikat
           rollen: { data: rollen }
@@ -102,6 +104,8 @@ blocks:
             weiter: Nächstes Wort
             zurueck: Zurück
             neu: Von vorn
+            aufloesen: Auflösen
+            denk: "Was ist das Wort? Was erwartest du jetzt? Überleg erst selbst, dann tippe auf „Auflösen“."
             start: "Tippe auf „Nächstes Wort“: Der Satz erscheint Wort für Wort."
             wort: "Wort {n} von {m}"
             bestimmung: "Bestimmung:"
@@ -125,26 +129,25 @@ blocks:
         header: [Signal, Erwartung]
         rowHeaders: true
         rows:
-          - [Nominativ, "Wenn er das Subjekt ist: Das Prädikat passt in der Zahl (-t oder -nt)."]
+          - [Nominativ, "Wenn er das Subjekt ist: Das Prädikat passt in der Zahl (Endung -t oder ‑nt)."]
           - [Akkusativ, "Wenn das Prädikat noch nicht da war: Es kommt noch."]
           - ["quī, quae, quem …", "Ein Relativsatz beginnt. Sein Prädikat steht meist an seinem Ende."]
           - [
               quod,
-              "Zwei Möglichkeiten: Relativpronomen (Neutrum) oder Subjunktion „weil“ (auch „dass“). Das nächste Wort klärt es.",
+              "Zwei Möglichkeiten: Relativpronomen (Neutrum) oder Subjunktion „weil“ (auch „dass“). Erst ein späteres Wort klärt es, oft das Prädikat des Nebensatzes: Hat es schon ein Objekt, ist quod wohl die Subjunktion.",
             ]
           - ["postquam, sī …", "Ein Nebensatz beginnt. Sein Prädikat steht meist an seinem Ende."]
           - [
-              "Verb des Sagens, Meinens, Wissens oder Wahrnehmens + Akkusativ",
-              "Vielleicht ein AcI: Ein Infinitiv kommt noch, der Akkusativ ist dann der Subjektsakkusativ.",
+              "Verb des Sagens, Meinens, Wissens oder Wahrnehmens (auch des Wünschens: optāre, cupere) + Akkusativ",
+              "Vielleicht ein AcI: Ein Prädikatsinfinitiv kommt noch, der Akkusativ ist dann der Subjektsakkusativ.",
             ]
       - type: note
         title: Merke
         blocks:
           - type: text
             text: |
-              Halte eine mehrdeutige Endung offen, bis ein späteres Wort sie klärt: agricolae kann Gen. Sg., Dat. Sg.,
-              Nom. Pl. oder Vok. Pl. sein. Linear lesen hilft im Lesefluss; wenn du festhängst, nimm wieder das
-              Werkzeug „Prädikat zuerst“.
+              Halte eine mehrdeutige Endung offen, bis ein späteres Wort sie klärt. Stimmt eine Erwartung nicht,
+              korrigierst du sie – das ist kein Fehler, sondern der Weg.
   - type: section
     id: woerter
     title: Wörter für die Übungen
@@ -195,8 +198,12 @@ blocks:
             source: die Hand
           - target: aureus, aurea, aureum
             source: golden
-          - target: omnia aurea facere
-            source: alles zu Gold machen
+          - target: facere, faciō, fēcī
+            source: machen
+          - target: aurum
+            forms: [aurī]
+            gender: n
+            source: das Gold
           - target: dōnum
             forms: [dōnī]
             gender: n
@@ -207,6 +214,44 @@ blocks:
             source: Besseres (Steigerung von bonus)
           - target: ōlim
             source: einst
+          - target: audīre, audiō, audīvī
+            source: hören
+          - target: cupere, cupiō
+            source: wünschen, wollen
+          - target: omnia
+            source: alles
+          - target: rēx
+            forms: [rēgis]
+            gender: m
+            source: der König
+          - target: meus, mea, meum
+            source: mein
+          - target: is, ea, id
+            source: er, sie, es; eum = ihn
+          - target: quī, quae, quod
+            source: der, die, das (Relativpronomen)
+          - target: ager
+            forms: [agrī]
+            gender: m
+            source: der Acker, das Feld
+          - target: laetus, laeta, laetum
+            source: froh
+          - target: dīcere, dīcō, dīxī
+            source: sagen
+          - target: respondēre, respondeō, respondī
+            source: antworten
+          - target: dare, dō, dedī
+            source: geben
+          - target: post
+            source: nach (mit Akkusativ)
+          - target: diēs
+            forms: [diēī]
+            gender: m
+            source: der Tag
+          - target: sed
+            source: aber
+          - target: nōn
+            source: nicht
   - type: section
     id: text
     title: "Der Text: Midas, Teil 1"
@@ -230,14 +275,14 @@ blocks:
         options:
           - text: "eum ist das Subjekt des Satzes."
             correct: false
-            info: "eum ist ein Akkusativ (ihn). Kann ein Akkusativ das Subjekt eines Satzes sein?"
-          - text: "Der Satz ist schon vollständig."
+            info: "eum ist ein Akkusativ (ihn). Kann ein Akkusativ das Subjekt einer Verbform mit Personalendung sein?"
+          - text: "Midam ist vielleicht das Subjekt."
             correct: false
-            info: "Ein Satz braucht ein Prädikat. Hast du schon eine Verbform mit Personalendung gelesen?"
+            info: "Midam ist Akkusativ nach ad. Welcher Fall ist das Subjekt?"
           - text: "Das Prädikat fehlt noch; das Subjekt steckt vielleicht in seiner Endung."
             correct: true
-            info: "Kein Nominativ, kein Prädikat bisher: Erst dūxērunt (-nt) zeigt, dass die Bauern von Satz 1 gemeint sind."
-        explanation: "Ein Akkusativ am Anfang heißt: Das Prädikat und vielleicht auch das Subjekt kommen noch."
+            info: "Erst dūxērunt (-nt) zeigt: Die Bauern von Satz 1 sind gemeint."
+        explanation: "Prädikat und vielleicht Subjekt kommen noch."
       - type: matching
         id: linear-lesen-erwartung
         text: Du hast einen Satzanfang gelesen. Was erwartest du als Nächstes? Ordne zu.
@@ -245,35 +290,35 @@ blocks:
           - left: "Bacchus rēgī …"
             right: Ein Prädikat im Singular kommt noch.
           - left: "Midās, quī …"
-            right: Ein Relativsatz zu Midās beginnt.
+            right: Ein Satz im Satz beginnt, der etwas über Midas sagt.
           - left: "Bacchus Midam audīvit …"
             right: Vielleicht ein AcI – ein Infinitiv kann noch kommen.
           - left: "Bacchus dolēbat, quod …"
-            right: Ein Relativsatz oder ein Nebensatz mit weil – das nächste Wort klärt es.
+            right: Zwei Möglichkeiten sind offen – erst ein späteres Wort entscheidet.
         explanation: "Jedes Signal weckt eine andere Erwartung."
       - type: multiple-choice
         id: linear-lesen-offen
-        text: "In Satz 1 steht agricolae. Welche Möglichkeiten sind offen, solange kein späteres Wort sie klärt? Wähle alle."
+        text: "In Satz 5 steht manūs. Welche Möglichkeiten sind offen, bevor du das nächste Wort liest? Wähle alle."
         options:
           - text: Genitiv Singular
             correct: true
-            info: "Die Endung -ae kann Genitiv Singular sein: des Bauern."
-          - text: Akkusativ Plural
-            correct: false
-            info: "Der Akkusativ Plural der a-Deklination endet auf -ās. Passt -ae dazu?"
+            info: "-ūs: Genitiv Singular, der Hand."
           - text: Dativ Singular
-            correct: true
-            info: "Die Endung -ae kann Dativ Singular sein: dem Bauern."
+            correct: false
+            info: "Der Dativ Singular endet auf -uī. Passt -ūs?"
           - text: Nominativ Plural
             correct: true
-            info: "Die Endung -ae kann Nominativ Plural sein: die Bauern."
+            info: "-ūs: Nominativ Plural, die Hände."
+          - text: Akkusativ Plural
+            correct: true
+            info: "-ūs: Akkusativ Plural, die Hände."
           - text: Ablativ Singular
             correct: false
-            info: "Der Ablativ Singular der a-Deklination endet auf -ā. Passt -ae dazu?"
+            info: "Der Ablativ Singular endet auf -ū. Passt -ūs?"
           - text: Vokativ Plural
             correct: true
-            info: "Die Endung -ae kann Vokativ Plural sein: ihr Bauern!"
-        explanation: "Erst invēnērunt (-nt) klärt: agricolae ist Nominativ Plural, das Subjekt."
+            info: "-ūs: Vokativ Plural, ihr Hände!"
+        explanation: "Erst meās klärt: Akkusativ Plural."
       - type: ordering
         id: linear-lesen-schritte
         text: In welcher Reihenfolge gehst du bei jedem Wort vor?
@@ -282,7 +327,7 @@ blocks:
           - Eine Erwartung bilden
           - Die Erwartung am nächsten Wort prüfen
           - Die Erwartung korrigieren, wenn sie nicht stimmt
-        explanation: "Bestimmen, erwarten, prüfen, korrigieren – Wort für Wort bis zum Satzende."
+        explanation: "Wort für Wort bis zum Satzende."
       - type: language-task
         id: linear-lesen-uebersetzen
         languages: { source: de, target: la }
@@ -291,21 +336,29 @@ blocks:
         form: { case: ok, punctuation: ok }
         items:
           - target: "Optō manūs meās omnia aurea facere."
-            source: "Ich wünsche (mir |), dass meine Hände alles (zu Gold|golden) machen."
+            source: "Ich (wünsche mir|wünsche|möchte), dass meine Hände alles (zu Gold|golden) machen."
             accepted:
               - Ich wünsche mir, meine Hände sollen alles zu Gold machen.
               - Ich wünsche, meine Hände sollen alles zu Gold machen.
               - Ich wünsche mir, dass meine Hände alles in Gold verwandeln.
               - Ich wünsche, dass meine Hände alles in Gold verwandeln.
+              - Ich wünsche mir, dass meine Hände alles zu Gold verwandeln.
+              - Ich wünsche, dass meine Hände alles zu Gold verwandeln.
+              - Ich wünsche mir, dass meine Hände alles zu Gold werden lassen.
+              - Ich wünsche, dass meine Hände alles zu Gold werden lassen.
+              - Ich wünsche mir, meine Hände machen alles zu Gold.
+              - Ich wünsche, meine Hände machen alles zu Gold.
+              - Ich wünsche mir, meine Hände sollen alles golden machen.
+              - Ich wünsche mir, dass meine Hände alles golden werden lassen.
             mistakes:
               - answer: Ich wünsche, dass alles meine Hände zu Gold macht.
-                message: "manūs meās ist der Subjektsakkusativ des AcI, omnia das Objekt. Wer macht hier was zu Gold?"
+                message: "Im AcI ist ein Akkusativ das Subjekt des Infinitivs; aurea passt nur zu einem Wort. Zu welchem passt es – und wer macht dann was zu Gold?"
               - answer: Meine Hände wünschen, dass alles zu Gold wird.
                 message: "optō hat die Endung -ō. Wer wünscht also?"
             examples:
               accepted: ["ich wünsche mir, dass meine hände alles zu gold machen"]
               rejected: ["Meine Hände wünschen, dass alles zu Gold wird."]
-        explanation: "optō – ich wünsche: Verb des Wünschens; manūs meās – Akkusativ: Subjektsakkusativ; omnia aurea – das Objekt mit Ergänzung; facere – der Prädikatsinfinitiv."
+        explanation: "optō – ich wünsche; manūs meās – Subjektsakkusativ; omnia aurea – alles zu Gold; facere – Prädikatsinfinitiv."
   - type: section
     id: werkzeugkasten
     title: Ein neues Werkzeug für Station 2
@@ -330,17 +383,20 @@ blocks:
           zuerst“, „Satzbild und Einrückmethode“, „Werkbank“, „Prüfliste“ und neu: „Linear lesen“ (bei langen Sätzen
           im Lesefluss: Wort für Wort eine Erwartung bilden und prüfen; hängst du fest, hilft wieder „Prädikat
           zuerst“). Station 3 hat „Gliederungsband“ und „Deuten mit Textbeleg“.
-      - type: matching
+      - type: single-choice
         id: linear-lesen-werkzeug
-        text: Welches Werkzeug von Station 2 nimmst du? Ordne zu.
-        pairs:
-          - left: "Du willst einen langen Satz im Lesefluss verstehen, ohne hin und her zu springen."
-            right: Linear lesen
-          - left: "Du hängst fest und weißt nicht mehr, wer was tut."
-            right: Prädikat zuerst
-          - left: "Du willst sehen, wie Hauptsatz, Nebensatz und AcI ineinanderstecken."
-            right: Satzbild und Einrückmethode
-        explanation: "Jedes Werkzeug hilft in einer anderen Lage."
+        text: "Du liest einen langen Satz und kommst nach dem fünften Wort nicht weiter: Du weißt nicht mehr, wer was tut. Was hilft dir jetzt am besten?"
+        options:
+          - text: "Einfach weiter linear lesen, bis der Satz zu Ende ist."
+            correct: false
+            info: "Linear lesen hilft im Lesefluss. Was tust du, wenn der Fluss abreißt?"
+          - text: "Zum Werkzeug „Prädikat zuerst“ wechseln: das Prädikat suchen, dann fragen."
+            correct: true
+            info: "Wer festhängt, konstruiert."
+          - text: "Die Textsorte noch einmal bestimmen."
+            correct: false
+            info: "Die Textsorte gilt für den ganzen Text. Hilft sie bei einem Satz?"
+        explanation: "Linear lesen für den Fluss, „Prädikat zuerst“, wenn es hakt."
       - type: text
         text: |
           Midas hat sein Geschenk. Auf der nächsten Seite erfährst du, was daraus wird – und du vergleichst

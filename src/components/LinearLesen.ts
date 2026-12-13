@@ -36,9 +36,20 @@ export function zeile(schritte: readonly Schritt[], index: number): Wort[] {
       aktuell: i === index,
       ...(bekannt ? { rolle: s.rolle } : {}),
       offen: sichtbar && !bekannt,
-      nebensatz: sichtbar && (s.nebensatz ?? false),
+      nebensatz: s.nebensatz ?? false,
     };
   });
+}
+
+/** The words in runs: consecutive words of a subordinate clause form one group (one frame). */
+export function gruppen(woerter: readonly Wort[]): { nebensatz: boolean; woerter: (Wort & { i: number })[] }[] {
+  const out: { nebensatz: boolean; woerter: (Wort & { i: number })[] }[] = [];
+  woerter.forEach((w, i) => {
+    const letzte = out[out.length - 1];
+    if (letzte && letzte.nebensatz === w.nebensatz) letzte.woerter.push({ ...w, i });
+    else out.push({ nebensatz: w.nebensatz, woerter: [{ ...w, i }] });
+  });
+  return out;
 }
 
 /** The next index, kept within -1 … last. */
