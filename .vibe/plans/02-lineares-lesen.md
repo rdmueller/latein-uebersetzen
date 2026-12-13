@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: plan
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -74,8 +74,9 @@ Lernende lesen einen lateinischen Satz linear von links nach rechts, bilden an j
 - [x] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
 - [x] The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
       of exercise): load skills `lernapps-explainer-design` and `lernapps-exercise-patterns`. Else skip this task.
-- [ ] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
+- [x] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
       scope, every "(guess)", the sources and what is unchecked. Stop and wait. Changes: change them, then ask again.
+      Creator: Recherche bestätigt. Formenbestand ohne Glosse: alles aus 5-6; #529 Kap. 2–3; #531 Kap. 3; #533 Kap. 2; #530 Kap. 1–3 inkl. Relativpronomen. Partizipien noch nicht live, glossieren; #532 7-8 noch nicht live. Regel 96: Aufgaben der Selbsteinschätzung ohne Wortblock, Glossen und Übersetzung der Seite lösbar. Midas (met. 11,85–145) einverstanden, ohne Eselsohren; Darstellung aus #541 übernehmen. Beide Werkzeuge an Station 2. LinearLesen mit Rollenfarben aus #532, mehrdeutige Endungen offen mit allen Möglichkeiten. Fremde Übersetzungen als selbst geschrieben kennzeichnen, die falsche am Latein eindeutig falsch. exercise-needs-the-page auch für Einstiege. Go für den Plan.
 
 ### Answers
 
@@ -92,12 +93,12 @@ Lernende lesen einen lateinischen Satz linear von links nach rechts, bilden an j
 
 ### Tasks
 
-- [ ] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
+- [x] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
       order, one call each: `npx --no -- lernapps plan add --at slices "<task>"`. Say in each which sub-agent may
       write it in parallel, if any.
-- [ ] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
+- [x] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
       `lernapps-explainer-design` says, and say why the guide's patterns do not fit.
-- [ ] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
+- [x] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
 - [ ] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
       what is new. At most 2 questions.
 - [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
@@ -105,11 +106,53 @@ Lernende lesen einen lateinischen Satz linear von links nach rechts, bilden an j
 
 ### Content method
 
-<!-- One line each: the guide's patterns, figures and components used, and where; anything new, what it does and
-cannot. Something new goes into the guide in the slice that adds it. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+**Kapitel 4 `linear-und-vergleichen` „Linear lesen und Übersetzungen vergleichen“** – Seitenaufbau wie im Guide
+(einstieg → erklaerung → woerter → uebung → werkzeugkasten), Text „Midās et aurum“ frei nach Ovid, met. 11,85–145,
+ohne die Eselsohren. Bacchus wie in #541: „Bacchus (Dionysos), Gott des Weines und der Feste“, lat. auch Līber.
+Formenbestand ohne Glosse: alles aus 5-6, #529 Kap. 2–3, #531 Kap. 3 (alle Perfektbildungen, Plusquamperfekt),
+#533 Kap. 2, #530 Kap. 1–3 (auch Relativpronomen); Partizipien, Passiv, Konjunktiv, Steigerung glossiert oder
+vermieden.
+
+- Slice 1, Seite `linear-lesen` (`lineares-dekodieren`), Sätze 1–6: Bauern bringen Silen zu Midas; Midas gibt ihn
+  Bacchus zurück; Bacchus gewährt einen Wunsch; „Optō omnia, quae tangō, aurea esse.“ (AcI mit Relativsatz);
+  Bacchus ist traurig, quod rēx nōn meliōra optāverat.
+  - Einstieg: ein Satz Wort für Wort, nach dem dritten Wort „Was kommt wahrscheinlich noch?“ (single-choice; nur
+    mit der Endung lösbar).
+  - Erklärung: Komponente `LinearLesen` an einem Erklärsatz; Tabelle „Signal → Erwartung“ (Nominativ → Prädikat
+    passend in Zahl; Akkusativ → Prädikat kommt noch; quod/postquam/quī → Nebensatz, Prädikat am Ende; Verb des
+    Sagens/Wahrnehmens + Akkusativ → vielleicht AcI, Infinitiv kommt); Merke: mehrdeutige Endungen offen halten.
+  - Übungen: single-choice Erwartung nach einem Wort; matching Signal → Erwartung; multiple-choice „Welche
+    Möglichkeiten sind nach -ae noch offen?“; ordering der Schritte (bestimmen → erwarten → prüfen → korrigieren);
+    language-task Übersetzung eines linear gelesenen Satzes; Werkzeug: matching (Situation → Linear lesen /
+    Prädikat zuerst / Satzbild).
+- Slice 2, Seite `vergleichen` (`uebersetzungen-vergleichen`), Sätze 7–14: Zweig und Stein werden Gold; Brot und
+  Wasser auch; Midas kann nichts essen; Bitte an Bacchus; Bad in der Quelle des Paktolos bei Sardes; bis heute
+  führt der Fluss Gold.
+  - Einstieg: drei Übersetzungen eines Satzes, „Welche ist falsch?“ – die schönste ist am Latein falsch.
+  - Erklärung: `Werkbank` mit drei Spuren (Spur 1 wörtlich, Spur 2 gutes Deutsch, Spur 3 „fremde Übersetzung“, als
+    selbst geschrieben gekennzeichnet) und Prüfliste; Tabelle „Was Übersetzungen unterscheidet“ (frei/wörtlich,
+    richtig/falsch, Geschmack/Fehler). Merke: Geschmack ist kein Fehler; ein Fehler ist es, wenn Sinn oder
+    Grammatik nicht zum Latein passen.
+  - Übungen: single-choice welche Übersetzung passt besser (mit Grund); multiple-choice welche Aussagen über zwei
+    Übersetzungen stimmen; matching Unterschied → Art (Geschmack / Fehler); open-task „Begründe, welche
+    Übersetzung besser passt“ mit Punkten (Textstelle, Prüflistenpunkt) – mehrere Begründungen gelten;
+    Werkzeug: single-choice.
+- Die falsche „fremde“ Übersetzung ist immer am Latein eindeutig falsch (Fall, Zahl, Zeit oder Bezug), nie nur
+  Geschmackssache (creator's words).
+
+**Komponenten**
+
+- Neu `LinearLesen` (Anzeige; kein Block kann einen Satz schrittweise aufdecken und die offenen Erwartungen
+  mitführen): Props `schritte` (je Wort: `text`, `bestimmung` – bei mehrdeutiger Endung alle Möglichkeiten,
+  `erwartung` – was jetzt kommen müsste, `geklaert` – was dieses Wort festlegt, `rolle` – Rolle aus
+  `src/data/rollen.yaml`, sobald sie feststeht), `rollen` (`{ data: rollen }`), `deutsch`, `texte`. Steuerung:
+  „Nächstes Wort ▶“, „◀ Zurück“, „Von vorn“ (Tastatur, ≥ 44 px); die schon gelesenen Wörter stehen mit Farbe **und**
+  Linie ihrer Rolle (#532), das aktuelle Wort mit Rahmen; darunter „Bestimmung“ (offene Möglichkeiten mit „oder“)
+  und „Ich erwarte jetzt …“; `aria-live` liest den Schritt vor. Ohne JavaScript: die ganze Schrittfolge als Liste.
+- `Werkbank`: dritte Spur nur als weiterer Eintrag in `spuren` (schon so gebaut); keine Codeänderung erwartet.
+- `Uebersetzungsweg`: Werkzeuge 11 „Linear lesen“, 12 „Übersetzungen vergleichen“ (Station `beim`).
+- Selbsteinschätzung Kap. 4 nach Regel 96: nur Aufgaben ohne Wortblock und Glossen lösbar (Signal → Erwartung,
+  Schritte, Geschmack/Fehler mit deutscher Begründung).
 
 ## Code
 
@@ -132,7 +175,9 @@ page, which a link. -->
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: slices: one per competency, as written in Plan -->
+- [ ] Slice lineares-dekodieren (Musterseite): Komponente LinearLesen mit Logik und Tests, Werkzeug 11 in werkzeuge.yaml, Kapitel 4 linear-und-vergleichen in app.yaml, Seite linear-lesen am Midas-Text Teil 1 (Silen, Bacchus, der Wunsch); kein Sub-Agent, weil Komponente und geteilte Dateien
+- [ ] Slice uebersetzungen-vergleichen: Werkbank mit Spur 3 fremde Übersetzung, Werkzeug 12, Seite vergleichen am Midas-Text Teil 2 (Gold, Hunger, Bitte, Paktolos), Selbsteinschätzung Kapitel 4; kein Sub-Agent, weil er auf Slice 1 aufbaut
+<!-- tasks: slices (2 added): one per competency, as written in Plan -->
 - [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
       the creator and go on. A new pattern: load skill `lernapps-learner-check`, do its learner check, fix what it
       finds, then ask the creator whether the others may follow it, and wait.
