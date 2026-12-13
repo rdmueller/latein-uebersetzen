@@ -8,8 +8,9 @@ scope: |
   und korrigiert sie. Signale: ein Nominativ – wenn er das Subjekt ist, passt das Prädikat in der Zahl (-t, -nt);
   ein Akkusativ – wenn das Prädikat noch nicht da war, kommt es noch; quī, quae, quem – ein Relativsatz, sein
   Prädikat steht meist an seinem Ende; quod – Relativpronomen (Neutrum) oder Subjunktion „weil“ (auch „dass“), erst
-  ein späteres Wort klärt es, oft das Prädikat des Nebensatzes; postquam, sī – ein Nebensatz; ein Verb des Sagens, Meinens, Wissens oder Wahrnehmens mit
-  einem Akkusativ – vielleicht ein AcI, ein Infinitiv kommt. Mehrdeutige Endungen (agricolae: Gen. Sg., Dat. Sg., Nom.
+  ein späteres Wort klärt es, oft das Prädikat des Nebensatzes; postquam, sī – ein Nebensatz; ein Verb des Sagens, Meinens, Wissens oder Wahrnehmens (auch
+  des Wünschens) mit einem Akkusativ – vielleicht ein AcI, ein Infinitiv kommt; stehen dort zwei Akkusative, klärt der
+  Sinn, welcher der Subjektsakkusativ ist, nicht die Wortstellung. Mehrdeutige Endungen (agricolae: Gen. Sg., Dat. Sg., Nom.
   Pl., Vok. Pl.) bleiben offen, bis ein späteres Wort sie klärt. Linear lesen hilft im Lesefluss; wer festhängt,
   konstruiert (Prädikat zuerst). Text: „Midās et aurum“, frei nach Ovid, Metamorphosen 11,85–145, Teil 1: Phrygische
   Bauern finden Silen, den Begleiter des Bacchus, und bringen ihn zu König Midas; Midas nimmt ihn auf und gibt ihn
@@ -139,7 +140,7 @@ blocks:
           - ["postquam, sī …", "Ein Nebensatz beginnt. Sein Prädikat steht meist an seinem Ende."]
           - [
               "Verb des Sagens, Meinens, Wissens oder Wahrnehmens (auch des Wünschens: optāre, cupere) + Akkusativ",
-              "Vielleicht ein AcI: Ein Prädikatsinfinitiv kommt noch, der Akkusativ ist dann der Subjektsakkusativ.",
+              "Vielleicht ein AcI: Ein Prädikatsinfinitiv kommt noch. Ein Akkusativ ist dann der Subjektsakkusativ; welcher, klärt der Sinn.",
             ]
       - type: note
         title: Merke
@@ -352,13 +353,13 @@ blocks:
               - Ich wünsche mir, dass meine Hände alles golden werden lassen.
             mistakes:
               - answer: Ich wünsche, dass alles meine Hände zu Gold macht.
-                message: "Im AcI ist ein Akkusativ das Subjekt des Infinitivs; aurea passt nur zu einem Wort. Zu welchem passt es – und wer macht dann was zu Gold?"
+                message: "Welcher Akkusativ im AcI das Subjekt ist, klärt der Sinn, nicht die Wortstellung. Was macht sinnvoll was zu Gold?"
               - answer: Meine Hände wünschen, dass alles zu Gold wird.
                 message: "optō hat die Endung -ō. Wer wünscht also?"
             examples:
               accepted: ["ich wünsche mir, dass meine hände alles zu gold machen"]
               rejected: ["Meine Hände wünschen, dass alles zu Gold wird."]
-        explanation: "optō – ich wünsche; manūs meās – Subjektsakkusativ; omnia aurea – alles zu Gold; facere – Prädikatsinfinitiv."
+        explanation: "optō – ich wünsche; manūs meās – Subjektsakkusativ (Hände machen Dinge zu Gold); omnia aurea – alles zu Gold; facere – Prädikatsinfinitiv."
   - type: section
     id: werkzeugkasten
     title: Ein neues Werkzeug für Station 2

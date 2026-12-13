@@ -84,6 +84,7 @@ Lernende lesen einen lateinischen Satz linear von links nach rechts, bilden an j
 - „Go für Kapitel 4 (Stufe 7-8) von latein-uebersetzen.“ „Inhalt: die 7-8-Kompetenzen der Lernlandkarte, die #537 zugeordnet sind. Zuschnitt am Checkpoint Plan vorschlagen.“ „Gemeinsame Regeln gelten weiter (Regel 96; Schulregel „v wie w“; Satzbild aus #532 wiederverwenden statt neuer Bildwörter). grades danach [6,7,8,9].“
 - Auftrag #537: Kap. 4 „Linear lesen und Übersetzungen vergleichen“ (7-8): lineares-dekodieren, uebersetzungen-vergleichen; Werkbank mit dritter Spur „fremde Übersetzung“.
 - Stolpersteine und Menge: keine Angabe (guess, siehe Notes).
+- Musterseite: „Ja, die Seite `vergleichen` darf diesem Muster folgen.“ „Was Subjekt ist, klärt hier der Sinn (Hände machen Dinge zu Gold, nicht umgekehrt), nicht die Wortstellung. … nie „der erste Akkusativ ist das Subjekt“. Prüf das auch in der Signaltabelle (Subjektsakkusativ).“ Umgesetzt in Signaltabelle, Meldung, Erklärung und scope.
 
 ## Plan
 
