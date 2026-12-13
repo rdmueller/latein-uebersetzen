@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Linear lesen und Übersetzungen vergleichen
+summary: >-
+  Zwei neue Werkzeuge für Station 2: einen Satz linear von links nach rechts lesen und Übersetzungen vergleichen –
+  am Text über König Midas und sein goldenes Geschenk.
+pages: [linear-lesen]

@@ -10,7 +10,7 @@ intro: |
   Geschichte aus der Antike: Arion und der Delfin, Androclus und der Löwe, Daedalus und Ikarus. Die lateinischen
   Texte sind für diese App geschrieben. Für Latein als zweite Fremdsprache, erstes und zweites Lernjahr.
 languages: [de]
-chapters: [vor-dem-uebersetzen, satz-fuer-satz, nach-dem-uebersetzen]
+chapters: [vor-dem-uebersetzen, satz-fuer-satz, nach-dem-uebersetzen, linear-und-vergleichen]
 sources:
   - title: Aulus Gellius, Noctes Atticae 16,19 (Arion, erzählt nach Herodot 1,23–24), lateinischer Text auf Wikisource
     url: https://la.wikisource.org/wiki/Noctes_Atticae/Liber_XVI

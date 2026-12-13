@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: plan
+phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -37,6 +37,7 @@ Lernende lesen einen lateinischen Satz linear von links nach rechts, bilden an j
 - Werkzeuge 11 „Linear lesen“ und 12 „Übersetzungen vergleichen“, beide an Station 2; die Werkbank bekommt Spur 3 „fremde Übersetzung“ (Auftrag #537) (guess für die Station).
 - Neue Anzeige-Komponente `LinearLesen` (guess): Satz Wort für Wort aufdecken, zu jedem Wort Bestimmung und offene Erwartungen; Übungen mit Blöcken.
 - `grades` danach [6, 7, 8, 9] (creator's words).
+- `scope` bleibt: die App hat ihn auf jeder Seite (open-task); die neuen Seiten bekommen ihn auch.
 
 ## Notes
 
@@ -99,10 +100,11 @@ Lernende lesen einen lateinischen Satz linear von links nach rechts, bilden an j
 - [x] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
       `lernapps-explainer-design` says, and say why the guide's patterns do not fit.
 - [x] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
+- [x] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
       what is new. At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Ja, mit Änderungen: Wunsch-Satz ohne Gliedsatz im AcI (Konjunktiv nicht verfügbar), z. B. einfacher AcI mit fierī und danach erzählend im Indikativ; Skizze auf einen anderen Satz umstellen. Signaltabelle mit wenn-Erwartungen, quod mehrdeutig (Relativpronomen oder weil/dass), Prädikat meist am Ende des Nebensatzes, AcI-Verben des Sagens, Meinens, Wissens und Wahrnehmens wie in #534. meliōra glossieren, Bacchus betrübt. -ae vollständig: Gen. Sg., Dat. Sg., Nom. Pl., Vok. Pl. Fakten nur aus Ovid: Zweig, Stein, Erdscholle, Ähren, Apfel, Wasser über den Händen; dann Brot und Wein. Rest bestätigt. Go für Code mit der Musterseite linear-lesen.
 
 ### Content method
 
@@ -165,17 +167,17 @@ vermieden.
 
 ### Tasks
 
-- [ ] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
-- [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
+- [x] (skipped: Branch increment/7-8 nach Vorgabe des Creators schon angelegt) `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
+- [x] (skipped: Update schon zu Beginn ausgeführt und allein committet (94e833d)) Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-explainer` and the content guide.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Slice lineares-dekodieren (Musterseite): Komponente LinearLesen mit Logik und Tests, Werkzeug 11 in werkzeuge.yaml, Kapitel 4 linear-und-vergleichen in app.yaml, Seite linear-lesen am Midas-Text Teil 1 (Silen, Bacchus, der Wunsch); kein Sub-Agent, weil Komponente und geteilte Dateien
+- [x] Slice lineares-dekodieren (Musterseite): Komponente LinearLesen mit Logik und Tests, Werkzeug 11 in werkzeuge.yaml, Kapitel 4 linear-und-vergleichen in app.yaml, Seite linear-lesen am Midas-Text Teil 1 (Silen, Bacchus, der Wunsch); kein Sub-Agent, weil Komponente und geteilte Dateien
 - [ ] Slice uebersetzungen-vergleichen: Werkbank mit Spur 3 fremde Übersetzung, Werkzeug 12, Seite vergleichen am Midas-Text Teil 2 (Gold, Hunger, Bitte, Paktolos), Selbsteinschätzung Kapitel 4; kein Sub-Agent, weil er auf Slice 1 aufbaut
 <!-- tasks: slices (2 added): one per competency, as written in Plan -->
 - [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
