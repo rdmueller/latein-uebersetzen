@@ -98,7 +98,7 @@ blocks:
               "Latein hat keinen Artikel. Deutsch braucht oft einen oder ein anderes Begleitwort: zu seinem Herrn.",
             ]
           - [
-              Attribut,
+              Beifügung (Attribut),
               "Ein lateinisches Attribut steht oft hinter seinem Nomen, ein deutsches davor: der zornige Herr.",
             ]
           - [Feste Wendung, "ad bēstiās damnāre heißt auf Deutsch: zum Kampf gegen die Tiere verurteilen."]
@@ -224,7 +224,7 @@ blocks:
           - left: "„sie trugen den Sklaven zum Herrn“ → „sie brachten den Sklaven zum Herrn“"
             right: passende Bedeutung gewählt
           - left: "„den Löwen riesigen“ → „den riesigen Löwen“"
-            right: Attribut vor das Nomen gestellt
+            right: Beifügung (Attribut) vor das Nomen gestellt
         explanation: "Jeder Umbau macht den Satz deutscher, ohne den Sinn zu ändern."
       - type: single-choice
         id: zielsprachengerecht-fassung
@@ -235,10 +235,10 @@ blocks:
             info: "Gutes Deutsch, aber der Sinn stimmt nicht. Welches Wort steht im Akkusativ?"
           - text: "Den Löwen riesigen Soldaten in den Circus führten."
             correct: false
-            info: "Das ist noch Spur 1. Wo steht das Prädikat, wo das Attribut?"
+            info: "Das ist noch Spur 1. Wo steht das Prädikat, wo die Beifügung (das Attribut)?"
           - text: "Soldaten führten einen riesigen Löwen in den Circus."
             correct: true
-            info: "Subjekt mīlitēs, Prädikat an zweiter Stelle, Attribut vor dem Nomen."
+            info: "Subjekt mīlitēs, Prädikat an zweiter Stelle, Beifügung (Attribut) vor dem Nomen."
         explanation: "Spur 2 klingt wie Deutsch und behält, wer was tut."
       - type: true-false
         id: zielsprachengerecht-sinn
@@ -284,7 +284,7 @@ blocks:
             examples:
               accepted: ["Androclus hatte Angst, weil er einen riesigen Löwen sah."]
               rejected: ["Androclus fürchtete sich, weil der riesige Löwe ihn sah."]
-        explanation: "Prädikat im Hauptsatz an die zweite Stelle, im Nebensatz ans Ende; Attribut vor das Nomen; Artikel ergänzen."
+        explanation: "Prädikat im Hauptsatz an die zweite Stelle, im Nebensatz ans Ende; Beifügung (Attribut) vor das Nomen; Artikel ergänzen."
   - type: section
     id: werkzeugkasten
     title: Die Werkbank kommt in den Kasten

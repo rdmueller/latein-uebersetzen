@@ -23,7 +23,7 @@ blocks:
           kurze Pause, ‖ eine lange Pause am Satzende.
 
           Nach dieser Seite kannst du einen lateinischen Text so vorlesen, dass man hört, wo Sätze enden und welche
-          Wörter zusammengehören. Du brauchst dazu die Paenultima-Regel und den Text von der Seite davor.
+          Wörter zusammengehören. Du brauchst dazu die Regel der vorletzten Silbe (Paenultima-Regel) und den Text von der Seite davor.
       - type: single-choice
         id: vorlesen-einstieg
         text: "Bei welcher Fassung versteht ein Zuhörer den Satz leichter?"
@@ -51,11 +51,11 @@ blocks:
           - ["| Pause", "bei einem Komma und vor wörtlicher Rede (meist kurz); zwischen zwei Wortgruppen erlaubt"]
           - [
               "keine Pause",
-              "in einer Wortgruppe: Präposition + Nomen (in Italiā), Nomen + Attribut (cantor clārus, rēgī Periandrō), Nomen + Genitiv, et oder sed + was folgt",
+              "in einer Wortgruppe: Präposition + Nomen (in Italiā), Nomen + Beifügung (Attribut: cantor clārus, rēgī Periandrō), Nomen + Genitiv, et oder sed + was folgt",
             ]
       - type: text
         text: |
-          Dazu betonst du jedes Wort nach der Paenultima-Regel. Hier steht die betonte Silbe in Großbuchstaben, die
+          Dazu betonst du jedes Wort nach der Regel der vorletzten Silbe (Paenultima-Regel). Hier steht die betonte Silbe in Großbuchstaben, die
           Silben sind mit Bindestrichen getrennt.
       - type: example
         title: Die ersten zwei Sätze, zum Vorlesen gesetzt
@@ -163,13 +163,13 @@ blocks:
         options:
           - text: "dē-SI-lu-it"
             correct: true
-            info: "Die Paenultima lu ist kurz, also betonst du die drittletzte Silbe si."
+            info: "Die vorletzte Silbe (Paenultima) lu ist kurz, also betonst du die drittletzte Silbe si."
           - text: "DĒ-si-lu-it"
             correct: false
-            info: "Die Paenultima-Regel schaut nur auf die vorletzte Silbe. Welche ist das, und ist sie lang?"
+            info: "Die Regel der vorletzten Silbe (Paenultima-Regel) schaut nur auf die vorletzte Silbe. Welche ist das, und ist sie lang?"
           - text: "dē-si-LU-it"
             correct: false
-            info: "Betont wird die Paenultima nur, wenn sie lang ist. Hat lu einen Strich oder zwei Konsonanten danach?"
+            info: "Betont wird die vorletzte Silbe (Paenultima) nur, wenn sie lang ist. Hat lu einen Strich oder zwei Konsonanten danach?"
         explanation: "Ist die vorletzte Silbe kurz, wandert die Betonung eine Silbe nach vorn."
       - type: true-false
         id: vorlesen-praeposition
@@ -207,7 +207,7 @@ blocks:
           stufen: 2
           anleitung: "Tippe auf die Lücken und setze die Pausen: einmal tippen | (kurz), zweimal ‖ (lang am Satzende), dreimal wieder keine. Setze nur Pausen, die nötig sind."
           meldungen:
-            getrennt: "Präposition und Nomen, Nomen und Attribut (auch rēgī Periandrō), et oder sed und was folgt bleiben ohne Pause zusammen. Wo hast du eine Wortgruppe zerschnitten?"
+            getrennt: "Präposition und Nomen, Nomen und Beifügung (Attribut, auch rēgī Periandrō), et oder sed und was folgt bleiben ohne Pause zusammen. Wo hast du eine Wortgruppe zerschnitten?"
             fehlt: "Bei einem Komma und vor wörtlicher Rede machst du eine Pause. Hast du an jedem Komma und Doppelpunkt eine gesetzt?"
             ende: "Am Satzende machst du eine lange Pause ‖. Wo steht in der Mitte ein Punkt?"
             stufe: "Die lange Pause ‖ gehört ans Satzende. Steht dort, wo du sie gesetzt hast, ein Punkt?"
@@ -270,7 +270,7 @@ blocks:
         options:
           - text: "Sie zeigt, welches Wort betont wird."
             correct: false
-            info: "Die Betonung zeigt die Paenultima-Regel. Was zeigt eine Pause?"
+            info: "Die Betonung zeigt die Regel der vorletzten Silbe (Paenultima-Regel). Was zeigt eine Pause?"
           - text: "Sie zeigt, wo ein Satz endet und ein neuer mit eigenem Prädikat beginnt."
             correct: true
             info: "Nach der langen Pause beginnt ein neuer Satz; sein Prädikat ist dēsiluit."

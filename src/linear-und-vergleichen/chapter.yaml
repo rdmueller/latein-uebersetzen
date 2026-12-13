@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Linear lesen und Übersetzungen vergleichen
+summary: >-
+  Zwei neue Werkzeuge für Station 2: einen Satz linear von links nach rechts lesen und Übersetzungen vergleichen –
+  am Text über König Midas und sein goldenes Geschenk.
+pages: [linear-lesen, vergleichen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /linear-und-vergleichen/linear-lesen/#linear-lesen-erwartung
+        - /linear-und-vergleichen/linear-lesen/#linear-lesen-offen
+        - /linear-und-vergleichen/linear-lesen/#linear-lesen-schritte
+    - exercises:
+        - /linear-und-vergleichen/vergleichen/#vergleichen-art
+        - /linear-und-vergleichen/vergleichen/#vergleichen-werkzeug

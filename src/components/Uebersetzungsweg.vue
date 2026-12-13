@@ -154,7 +154,7 @@ const weg = computed(() => kaesten(props.stationen, props.werkzeuge, props.bis, 
 }
 
 .weg-werkzeug::before {
-  content: "▪ ";
+  content: "▪\00a0";
 }
 
 .weg-neu {

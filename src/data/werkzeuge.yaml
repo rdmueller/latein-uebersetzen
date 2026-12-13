@@ -40,3 +40,11 @@
   station: nach
   name: Deuten mit Textbeleg
   wann: "Wenn du sagen sollst, was du vom Text hältst: Jede Aussage stützt du mit einer Stelle aus dem Text."
+- nr: 11
+  station: beim
+  name: Linear lesen
+  wann: "Bei langen Sätzen im Lesefluss: Wort für Wort eine Erwartung bilden und prüfen. Hängst du fest, hilft wieder „Prädikat zuerst“."
+- nr: 12
+  station: beim
+  name: Übersetzungen vergleichen
+  wann: "Wenn du mehrere Übersetzungen hast: Mit der Prüfliste am Latein prüfen, welche passt und was nur Geschmack ist."

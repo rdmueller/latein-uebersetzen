@@ -257,7 +257,7 @@ blocks:
         explanation: "Zeit und Zahl stehen in den Endungen: -ba- zeigt das Imperfekt, -t einen, -nt viele."
   - type: section
     id: werkzeugkasten
-    title: Station 2 ist komplett
+    title: Vier Werkzeuge für Station 2
     blocks:
       - type: vue-component
         component: Uebersetzungsweg
