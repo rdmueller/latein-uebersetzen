@@ -23,8 +23,8 @@ blocks:
           Androclus hat die Pfote des Löwen gesehen. Er hilft ihm. Die Sätze darüber sind länger als auf der Seite
           davor.
 
-          Nach dieser Seite kannst du einen langen Satz in Hauptsatz, Nebensatz und AcI gliedern und als Satzbild
-          darstellen. Du brauchst dazu die Konstruktionsmethode und die Wiederholung zu Nebensatz und AcI.
+          Nach dieser Seite kannst du einen langen Satz in Hauptsatz, Nebensatz und Akkusativ mit Infinitiv (AcI) gliedern und als Satzbild
+          darstellen. Du brauchst dazu „Prädikat zuerst“ (Konstruktionsmethode) und die Wiederholung zu Nebensatz und AcI.
       - type: single-choice
         id: satzbild-einstieg
         text: "„Postquam leō Androclum spectāvit, pedem mōnstrāvit.“ (spectāre: anschauen; mōnstrāre: zeigen) Wie viele Verbformen mit Personalendung hat der Satz?"
@@ -48,7 +48,7 @@ blocks:
           So gliederst du einen langen Satz, bevor du ihn konstruierst:
 
           1. **Verbformen suchen.** Jede Verbform mit Personalendung ist das Prädikat eines eigenen Satzes.
-          2. **Bindewörter ansehen.** Eine Subjunktion wie postquam (nachdem) oder quod (weil) leitet einen
+          2. **Bindewörter ansehen.** Ein Bindewort für einen Nebensatz (Subjunktion) wie postquam (nachdem) oder quod (weil) leitet einen
              Nebensatz ein.
           3. **AcI suchen.** Ein Akkusativ und ein Infinitiv nach einem Verb wie vidēre (sehen) bilden einen Satz
              im Satz.
@@ -103,7 +103,7 @@ blocks:
         nojs: |
           Satzbild zu „Androclus leōnem dolēre vidēbat.“ (Androclus sah, dass der Löwe Schmerzen hatte.): Kern ist
           vidēbat. Daran docken an: das Subjekt Androclus (Wer oder was?) und der AcI leōnem dolēre (Wen oder was?).
-          Der AcI hat einen eigenen Kern, den Prädikatsinfinitiv dolēre (rot); der Subjektsakkusativ leōnem (blau)
+          Der AcI hat einen eigenen Kern, den Infinitiv als Prädikat (Prädikatsinfinitiv) dolēre (rot); der Akkusativ als Subjekt (Subjektsakkusativ) leōnem (blau)
           sagt, wer Schmerzen hat.
       - type: text
         text: |
@@ -187,26 +187,26 @@ blocks:
             right: Hauptsatz mit Nebensatz
           - left: "Androclus leōnem clāmāre audiēbat."
             right: Hauptsatz mit AcI
-        explanation: "et verbindet Gleichrangiges, quod leitet einen Nebensatz ein, Akkusativ und Infinitiv bilden einen AcI."
+        explanation: "et verbindet Gleichrangiges, quod leitet einen Nebensatz ein, Akkusativ und Infinitiv bilden einen Akkusativ mit Infinitiv (AcI)."
       - type: single-choice
         id: satzbild-aci-frage
         text: "„Servus leōnem venīre audit.“ Mit welcher Frage dockt leōnem venīre im Satzbild an?"
         options:
           - text: Wen oder was hört der Sklave?
             correct: true
-            info: "Der AcI dockt wie ein Akkusativobjekt an: Der Sklave hört, dass der Löwe kommt."
+            info: "Der Akkusativ mit Infinitiv (AcI) dockt wie ein Akkusativobjekt an: Der Sklave hört, dass der Löwe kommt."
           - text: Wer oder was hört?
             correct: false
             info: "Diese Frage beantwortet das Subjekt im Nominativ. Welche Form hat leōnem?"
           - text: Wem hört der Sklave?
             correct: false
             info: "Wem? fragt nach einem Dativ. Steht im AcI ein Dativ?"
-        explanation: "Der AcI ist ein Akkusativobjekt mit eigenem Kern."
+        explanation: "Der Akkusativ mit Infinitiv (AcI) ist ein Akkusativobjekt mit eigenem Kern."
       - type: true-false
         id: satzbild-infinitiv
-        text: "„Androclus dormīre nōn poterat.“ Hier steht ein AcI."
+        text: "„Androclus dormīre nōn poterat.“ Hier steht ein Akkusativ mit Infinitiv (AcI)."
         answer: false
-        hint: "Ein AcI braucht einen Akkusativ und einen Infinitiv, die zusammen einen Satz bilden. Wo ist hier der Akkusativ?"
+        hint: "Ein Akkusativ mit Infinitiv (AcI) braucht einen Akkusativ und einen Infinitiv, die zusammen einen Satz bilden. Wo ist hier der Akkusativ?"
         explanation: "dormīre gehört zu poterat: Er konnte nicht schlafen."
       - type: single-choice
         id: satzbild-einruecken
@@ -217,7 +217,7 @@ blocks:
             info: "Links steht, was allein stehen kann. Kann „Leō clāmābat“ allein stehen?"
           - text: "quod pēs dolēbat."
             correct: true
-            info: "quod ist eine Subjunktion: Hier beginnt der Nebensatz."
+            info: "quod ist ein Bindewort für einen Nebensatz (Subjunktion): Hier beginnt der Nebensatz."
           - text: "Beide Zeilen gleich weit"
             correct: false
             info: "Gleich weit stehen gleichrangige Sätze. Welches Bindewort steht hier?"
@@ -226,7 +226,7 @@ blocks:
         id: satzbild-uebersetzen
         languages: { source: de, target: la }
         direction: to-source
-        task: "Übersetze. Gliedere zuerst: Wo ist der Hauptsatz, wo der Nebensatz oder der AcI? Groß- und Kleinschreibung und Satzzeichen zählen nicht."
+        task: "Übersetze. Gliedere zuerst: Wo ist der Hauptsatz, wo der Nebensatz oder der Akkusativ mit Infinitiv (AcI)? Groß- und Kleinschreibung und Satzzeichen zählen nicht."
         form: { case: ok, punctuation: ok }
         items:
           - target: "Leō Androclum in spēluncā dormīre vidēbat."
@@ -240,7 +240,7 @@ blocks:
               - In der Höhle sah der Löwe Androclus schlafen.
             mistakes:
               - answer: Androclus sah, dass der Löwe in der Höhle schlief.
-                message: "Androclum ist der Subjektsakkusativ des AcI. Wer schläft, und wer sieht?"
+                message: "Androclum ist im Akkusativ mit Infinitiv (AcI) der Akkusativ als Subjekt (Subjektsakkusativ). Wer schläft, und wer sieht?"
               - answer: Der Löwe sah Androclus und schlief in der Höhle.
                 message: "Androclum und dormīre gehören zusammen: ein Satz im Satz. Wer schläft also?"
             examples:
@@ -257,7 +257,7 @@ blocks:
               - answer: Der Löwe war froh, weil Androclus keine Schmerzen mehr hatte.
                 message: "Im Hauptsatz ist Androclus das Subjekt, im Nebensatz leō. Wer ist froh, und wer hat Schmerzen?"
               - answer: Androclus war froh und der Löwe hatte keine Schmerzen mehr.
-                message: "quod ist eine Subjunktion, kein und. Was heißt quod?"
+                message: "quod ist ein Bindewort für einen Nebensatz (Subjunktion), kein und. Was heißt quod?"
             examples:
               accepted: ["Androclus war froh, weil der Löwe keine Schmerzen mehr hatte"]
               rejected: ["Der Löwe war froh, weil Androclus keine Schmerzen mehr hatte."]

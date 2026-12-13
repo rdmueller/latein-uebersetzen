@@ -7,8 +7,9 @@ intro: |
   genau an, beim Übersetzen gehst du Satz für Satz vor, nach dem Übersetzen fragst du, wie der Text gebaut ist und
   was er bedeutet. An jeder Station
   sammelst du Werkzeuge in einem Werkzeugkasten. Jedes Kapitel arbeitet an einem kurzen Text, frei nach einer
-  Geschichte aus der Antike: Arion und der Delfin, Androclus und der Löwe, Daedalus und Ikarus. Die lateinischen
-  Texte sind für diese App geschrieben. Für Latein als zweite Fremdsprache, erstes und zweites Lernjahr.
+  Geschichte aus der Antike: Arion und der Delfin, Androclus und der Löwe, Daedalus und Ikarus, König Midas. Die
+  lateinischen Texte sind für diese App geschrieben. Für Latein als zweite Fremdsprache: Kapitel 1 bis 3 im ersten
+  und zweiten Lernjahr, Kapitel 4 danach.
 languages: [de]
 chapters: [vor-dem-uebersetzen, satz-fuer-satz, nach-dem-uebersetzen, linear-und-vergleichen]
 sources:
@@ -18,6 +19,8 @@ sources:
     url: https://www.thelatinlibrary.com/gellius/gellius5.shtml
   - title: Ovid, Metamorphosen 8,183–235 (Daedalus und Ikarus), lateinischer Text in The Latin Library
     url: https://www.thelatinlibrary.com/ovid/ovid.met8.shtml
+  - title: Ovid, Metamorphosen 11,85–145 (Midas), lateinischer Text in The Latin Library
+    url: https://www.thelatinlibrary.com/ovid/ovid.met11.shtml
   - title: "Satzbild: Baustein aus der App „Sätze bauen und zerlegen“ (MIT)"
     url: https://rdmueller.github.io/latein-saetze/
 scope:
@@ -28,10 +31,12 @@ scope:
     vor: zuerst das Prädikat suchen, dann Subjekt, Objekte und die übrigen Satzglieder (Konstruktionsmethode),
     lange Sätze im Satzbild gliedern, erst wörtlich und dann in gutem Deutsch übersetzen und die Übersetzung mit
     der Prüfliste Sinn, Grammatik, Deutsch prüfen. Nach dem Übersetzen gliedern sie den Text in Abschnitte mit
-    Überschriften, geben ihn wieder und deuten ihn mit Textbelegen. Jede Station hat einen Werkzeugkasten, der
+    Überschriften, geben ihn wieder und deuten ihn mit Textbelegen. Kapitel 4 bringt zwei Werkzeuge für das
+    Übersetzen dazu: einen Satz linear von links nach rechts lesen und dabei Erwartungen bilden und prüfen, und
+    mehrere Übersetzungen am Latein vergleichen und Geschmack von Fehlern trennen. Jede Station hat einen Werkzeugkasten, der
     Seite für Seite wächst. Die Texte sind eigene Lehrtexte frei nach antiken Stoffen; der Wortschatz kommt aus
-    dem ersten und zweiten Lernjahr, alles andere ist angegeben.
+    dem ersten und zweiten Lernjahr (Kapitel 4 auch dem dritten), alles andere ist angegeben.
   out:
     - "Grammatik selbst (Formen, Fälle, Satzglieder): sie steht in den Schwester-Apps und wird nur verlinkt"
     - "Stilmittel, Erzählperspektive und Verse"
-    - "Arbeit mit dem Wörterbuch, lineares Dekodieren und der Vergleich fremder Übersetzungen (spätere Kapitel)"
+    - "Arbeit mit dem Wörterbuch und mit Originaltexten (späteres Kapitel)"

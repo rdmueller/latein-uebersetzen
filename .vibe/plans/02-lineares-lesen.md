@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Increment: lineares-lesen
@@ -181,11 +181,12 @@ vermieden.
 - [x] Slice lineares-dekodieren (Musterseite): Komponente LinearLesen mit Logik und Tests, Werkzeug 11 in werkzeuge.yaml, Kapitel 4 linear-und-vergleichen in app.yaml, Seite linear-lesen am Midas-Text Teil 1 (Silen, Bacchus, der Wunsch); kein Sub-Agent, weil Komponente und geteilte Dateien
 - [x] Slice uebersetzungen-vergleichen: Werkbank mit Spur 3 fremde Übersetzung, Werkzeug 12, Seite vergleichen am Midas-Text Teil 2 (Gold, Hunger, Bitte, Paktolos), Selbsteinschätzung Kapitel 4; kein Sub-Agent, weil er auf Slice 1 aufbaut
 <!-- tasks: slices (2 added): one per competency, as written in Plan -->
-- [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
+- [x] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
       the creator and go on. A new pattern: load skill `lernapps-learner-check`, do its learner check, fix what it
       finds, then ask the creator whether the others may follow it, and wait.
-- [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
+      Creator: Ja, die Seite vergleichen darf diesem Muster folgen. Musterseite, Auflösen, die manūs-Übung und die korrigierte quod-Zeile sind gut. Was Subjekt ist, klärt hier der Sinn (Hände machen Dinge zu Gold, nicht umgekehrt), nicht die Wortstellung.
+- [x] Update the content guide so that it describes the app as it is now (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
 
 ## Commit

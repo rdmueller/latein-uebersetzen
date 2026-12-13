@@ -29,7 +29,7 @@ blocks:
           hier sind frei danach geschrieben.
 
           Nach dieser Seite kannst du einen Satz Wort für Wort von links nach rechts lesen und dabei Erwartungen bilden
-          und prüfen. Du brauchst dazu die Konstruktionsmethode („Prädikat zuerst“) und das Satzbild aus Kapitel 2.
+          und prüfen. Du brauchst dazu „Prädikat zuerst“ (Konstruktionsmethode) und das Satzbild aus Kapitel 2.
       - type: single-choice
         id: linear-lesen-einstieg
         text: "Ein Satz beginnt so: „Ōlim agricolae Phrygiī …“ (ōlim: einst; agricola: der Bauer; Phrygius: aus Phrygien). Angenommen, agricolae ist das Subjekt: Auf welche Endung endet das Prädikat dann meist?"
@@ -50,7 +50,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Bei der Konstruktionsmethode springst du zum Prädikat. Beim **linearen Lesen** liest du den Satz so, wie er
+          Bei „Prädikat zuerst“ springst du zum Prädikat. Beim **linearen Lesen** liest du den Satz so, wie er
           dasteht: von links nach rechts. Zu jedem Wort fragst du: Was ist es? Was erwarte ich jetzt? Beim nächsten
           Wort prüfst du die Erwartung. Probier es mit den Knöpfen unter dem Satz aus.
       - type: vue-component
@@ -68,13 +68,13 @@ blocks:
               rolle: akkobjekt
               fest: 7
             - text: quem
-              bestimmung: "Relativpronomen, m. Sg., Akk.: bezieht sich wohl auf das Wort davor, Sīlēnum. Der Akkusativ gilt im Relativsatz."
-              erwartung: "Ein Relativsatz beginnt. Er hat ein eigenes Subjekt und ein Prädikat, meist an seinem Ende."
+              bestimmung: "Bezügliches Fürwort (Relativpronomen), m. Sg., Akk.: bezieht sich wohl auf das Wort davor, Sīlēnum. Der Akkusativ gilt im Relativsatz."
+              erwartung: "Ein Nebensatz zu einem Wort davor (Relativsatz) beginnt. Er hat ein eigenes Subjekt und ein Prädikat, meist an seinem Ende."
               rolle: akkobjekt
               fest: 5
               nebensatz: true
             - text: agricolae
-              bestimmung: "a-Deklination: Gen. Sg., Dat. Sg., Nom. Pl. oder Vok. Pl. – noch offen."
+              bestimmung: "a-Deklination: Gen. Sg., Dat. Sg., Nom. Pl. oder Vok. Pl. (Anredefall) – noch offen."
               erwartung: "Wenn agricolae Nominativ Plural ist, ist es das Subjekt des Relativsatzes. Dann endet sein Prädikat auf -nt."
               rolle: subjekt
               fest: 5
@@ -132,15 +132,18 @@ blocks:
         rows:
           - [Nominativ, "Wenn er das Subjekt ist: Das Prädikat passt in der Zahl (Endung -t oder ‑nt)."]
           - [Akkusativ, "Wenn das Prädikat noch nicht da war: Es kommt noch."]
-          - ["quī, quae, quem …", "Ein Relativsatz beginnt. Sein Prädikat steht meist an seinem Ende."]
+          - [
+              "quī, quae, quem …",
+              "Ein Nebensatz zu einem Wort davor (Relativsatz) beginnt. Sein Prädikat steht meist an seinem Ende.",
+            ]
           - [
               quod,
-              "Zwei Möglichkeiten: Relativpronomen (Neutrum) oder Subjunktion „weil“ (auch „dass“). Erst ein späteres Wort klärt es, oft das Prädikat des Nebensatzes: Hat es schon ein Objekt, ist quod wohl die Subjunktion.",
+              "Zwei Möglichkeiten: bezügliches Fürwort (Relativpronomen, Neutrum) oder Bindewort eines Nebensatzes (Subjunktion) „weil“ (auch „dass“). Erst ein späteres Wort klärt es, oft das Prädikat des Nebensatzes: Hat es schon ein Objekt, ist quod wohl die Subjunktion.",
             ]
           - ["postquam, sī …", "Ein Nebensatz beginnt. Sein Prädikat steht meist an seinem Ende."]
           - [
               "Verb des Sagens, Meinens, Wissens oder Wahrnehmens (auch des Wünschens: optāre, cupere) + Akkusativ",
-              "Vielleicht ein AcI: Ein Prädikatsinfinitiv kommt noch. Ein Akkusativ ist dann der Subjektsakkusativ; welcher, klärt der Sinn.",
+              "Vielleicht ein Akkusativ mit Infinitiv (AcI): Ein Infinitiv als Prädikat (Prädikatsinfinitiv) kommt noch. Ein Akkusativ ist dann das Subjekt (Subjektsakkusativ); welcher, klärt der Sinn.",
             ]
       - type: note
         title: Merke
@@ -230,7 +233,9 @@ blocks:
           - target: is, ea, id
             source: er, sie, es; eum = ihn
           - target: quī, quae, quod
-            source: der, die, das (Relativpronomen)
+            source: der, die, das (bezügliches Fürwort, Relativpronomen)
+          - target: quod
+            source: "auch: weil, dass (Bindewort für einen Nebensatz, Subjunktion)"
           - target: ager
             forms: [agrī]
             gender: m
@@ -293,13 +298,22 @@ blocks:
           - left: "Midās, quī …"
             right: Ein Satz im Satz beginnt, der etwas über Midas sagt.
           - left: "Bacchus Midam audīvit …"
-            right: Vielleicht ein AcI – ein Infinitiv kann noch kommen.
+            right: Vielleicht ein Akkusativ mit Infinitiv (AcI) – ein Infinitiv kann noch kommen.
           - left: "Bacchus dolēbat, quod …"
             right: Zwei Möglichkeiten sind offen – erst ein späteres Wort entscheidet.
         explanation: "Jedes Signal weckt eine andere Erwartung."
+      - type: ordering
+        id: linear-lesen-schritte
+        text: In welcher Reihenfolge gehst du bei jedem Wort vor?
+        items:
+          - Das Wort bestimmen
+          - Eine Erwartung bilden
+          - Die Erwartung am nächsten Wort prüfen
+          - Die Erwartung korrigieren, wenn sie nicht stimmt
+        explanation: "Wort für Wort bis zum Satzende."
       - type: multiple-choice
         id: linear-lesen-offen
-        text: "In Satz 5 steht manūs. Welche Möglichkeiten sind offen, bevor du das nächste Wort liest? Wähle alle."
+        text: "Midas sagt: „Optō manūs …“. Welche Möglichkeiten sind offen, bevor du das nächste Wort liest? Wähle alle."
         options:
           - text: Genitiv Singular
             correct: true
@@ -320,15 +334,6 @@ blocks:
             correct: true
             info: "-ūs: Vokativ Plural, ihr Hände!"
         explanation: "Erst meās klärt: Akkusativ Plural."
-      - type: ordering
-        id: linear-lesen-schritte
-        text: In welcher Reihenfolge gehst du bei jedem Wort vor?
-        items:
-          - Das Wort bestimmen
-          - Eine Erwartung bilden
-          - Die Erwartung am nächsten Wort prüfen
-          - Die Erwartung korrigieren, wenn sie nicht stimmt
-        explanation: "Wort für Wort bis zum Satzende."
       - type: language-task
         id: linear-lesen-uebersetzen
         languages: { source: de, target: la }
@@ -351,15 +356,28 @@ blocks:
               - Ich wünsche, meine Hände machen alles zu Gold.
               - Ich wünsche mir, meine Hände sollen alles golden machen.
               - Ich wünsche mir, dass meine Hände alles golden werden lassen.
+              - Ich wünsche, meine Hände sollen alles golden machen.
+              - Ich wünsche, dass meine Hände alles golden werden lassen.
+              - Ich wünsche, meine Hände machen alles golden.
+              - Ich wünsche mir, meine Hände machen alles golden.
+              - Ich will, dass meine Hände alles zu Gold machen.
             mistakes:
               - answer: Ich wünsche, dass alles meine Hände zu Gold macht.
-                message: "Welcher Akkusativ im AcI das Subjekt ist, klärt der Sinn, nicht die Wortstellung. Was macht sinnvoll was zu Gold?"
+                message: "Welcher Akkusativ das Subjekt ist, klärt der Sinn, nicht die Wortstellung. Was macht sinnvoll was zu Gold?"
+              - answer: Ich wünsche, meine Hände zu Gold zu machen.
+                message: "Nach optō ist ein Akkusativ das Subjekt des Infinitivs (Subjektsakkusativ). Wer soll etwas zu Gold machen?"
+              - answer: Ich wünsche, dass alles meine Hände golden macht.
+                message: "Welcher Akkusativ das Subjekt ist, klärt der Sinn, nicht die Wortstellung. Was macht sinnvoll was zu Gold?"
+              - answer: Ich wünsche meine Hände alles golden zu machen.
+                message: "Nach optō wird der Akkusativ mit Infinitiv (AcI) im Deutschen ein dass-Satz. Wie heißt er hier?"
+              - answer: Ich wünsche, dass meine Hände golden werden.
+                message: "aurea hat dieselbe Endung wie omnia. Zu welchem Wort gehört es also?"
               - answer: Meine Hände wünschen, dass alles zu Gold wird.
-                message: "optō hat die Endung -ō. Wer wünscht also?"
+                message: "Die Endung -ō zeigt die 1. Person Singular. Wer wünscht also?"
             examples:
               accepted: ["ich wünsche mir, dass meine hände alles zu gold machen"]
               rejected: ["Meine Hände wünschen, dass alles zu Gold wird."]
-        explanation: "optō – ich wünsche; manūs meās – Subjektsakkusativ (Hände machen Dinge zu Gold); omnia aurea – alles zu Gold; facere – Prädikatsinfinitiv."
+        explanation: "manūs meās ist das Subjekt (Subjektsakkusativ), denn Hände machen Dinge zu Gold; facere ist das Prädikat (Prädikatsinfinitiv)."
   - type: section
     id: werkzeugkasten
     title: Ein neues Werkzeug für Station 2

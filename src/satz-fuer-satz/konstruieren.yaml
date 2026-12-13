@@ -24,7 +24,7 @@ blocks:
           Norden Afrikas. Sein Herr schlug ihn oft, darum floh Androclus in die Wüste. Der Römer Gellius hat die
           Geschichte aufgeschrieben; die lateinischen Sätze hier sind frei danach geschrieben.
 
-          Nach dieser Seite kannst du einen Satz mit der Konstruktionsmethode übersetzen: erst das Prädikat, dann das
+          Nach dieser Seite kannst du einen Satz mit „Prädikat zuerst“ (Konstruktionsmethode) übersetzen: erst das Prädikat, dann das
           Subjekt, dann die übrigen Satzglieder. Du brauchst dazu die Fälle und die Objekte aus der Wiederholung.
       - type: single-choice
         id: konstruieren-einstieg
@@ -59,7 +59,7 @@ blocks:
               3. **Ergänzungen suchen:** Was braucht mōnstrāre? Wen oder was? pedem (Akk.), die Pfote. Wem?
                  Androclō (Dat.), dem Androclus.
               4. **Den Rest zuordnen:** aegrum passt in Fall, Zahl und Geschlecht zu pedem. Was für eine Pfote? Eine
-                 verletzte. Es ist ein Attribut.
+                 verletzte. Es ist eine Beifügung (Attribut).
       - type: vue-component
         component: Satzbild
         props:
@@ -80,7 +80,7 @@ blocks:
           Satzbild zu „Leō pedem aegrum Androclō mōnstrāvit.“ (Der Löwe zeigte Androclus die verletzte Pfote.): Kern
           ist das Prädikat mōnstrāvit (rot, doppelt unterstrichen). Am Kern docken an: das Subjekt leō (blau,
           einfach; Wer oder was?), das Akkusativobjekt pedem (grün, gestrichelt; Wen oder was?) und das Dativobjekt
-          Androclō (türkis, gepunktet; Wem?). An pedem hängt das Attribut aegrum (violett, gewellt; Was für ein …?).
+          Androclō (türkis, gepunktet; Wem?). An pedem hängt die Beifügung (das Attribut) aegrum (violett, gewellt; Was für ein …?).
       - type: text
         text: |
           Im **Satzbild** siehst du dasselbe: Das Prädikat ist der **Kern**, an dem die **Bausteine** mit ihrer
@@ -156,12 +156,12 @@ blocks:
     blocks:
       - type: ordering
         id: konstruieren-reihenfolge
-        text: Bring die Schritte der Konstruktionsmethode in die richtige Reihenfolge.
+        text: Bring die Schritte von „Prädikat zuerst“ (Konstruktionsmethode) in die richtige Reihenfolge.
         items:
           - Das Prädikat suchen
           - "Das Subjekt suchen: Wer oder was?"
           - "Die Ergänzungen suchen: Wen oder was? Wem?"
-          - Adverbiale Bestimmungen und Attribute zuordnen
+          - Umstandsbestimmungen (adverbiale Bestimmungen) und Beifügungen (Attribute) zuordnen
         explanation: "Das Prädikat ist der Kern. Erst wenn du es kennst, kannst du nach den anderen Satzgliedern fragen."
       - type: single-choice
         id: konstruieren-subjekt
@@ -186,15 +186,15 @@ blocks:
           - left: leō
             right: Subjekt
           - left: ingēns
-            right: Attribut
+            right: Beifügung (Attribut)
           - left: subitō
-            right: adverbiale Bestimmung
+            right: Umstandsbestimmung (adverbiale Bestimmung)
         explanation: "appāruit ist der Kern. Wer erschien? leō. Was für ein Löwe? ingēns. Wie oder wann? subitō."
       - type: language-task
         id: konstruieren-uebersetzen
         languages: { source: de, target: la }
         direction: to-source
-        task: "Übersetze mit der Konstruktionsmethode: erst das Prädikat, dann das Subjekt, dann die Objekte. Groß- und Kleinschreibung und Satzzeichen zählen nicht."
+        task: "Übersetze mit „Prädikat zuerst“ (Konstruktionsmethode): erst das Prädikat, dann das Subjekt, dann die Objekte. Groß- und Kleinschreibung und Satzzeichen zählen nicht."
         form: { case: ok, punctuation: ok }
         items:
           - target: "Leōnem Androclus nōn iam timuit."
@@ -272,7 +272,7 @@ blocks:
             info: "Erst das Prädikat, dann fragst du: Wer oder was? Wen oder was?"
           - text: "Ich übersetze weiter von links, Wort für Wort."
             correct: false
-            info: "Von links übersetzt, vertauschst du leicht Subjekt und Objekt. Womit beginnt die Konstruktionsmethode?"
+            info: "Von links übersetzt, vertauschst du leicht Subjekt und Objekt. Womit beginnt „Prädikat zuerst“?"
         explanation: "Ein Akkusativ ist nie das Subjekt des Satzes; meist ist er ein Objekt. Das Werkzeug „Prädikat zuerst“ schützt dich vor dem Fehler."
       - type: text
         text: |
